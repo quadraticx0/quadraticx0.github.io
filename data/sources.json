@@ -1,0 +1,40 @@
+{
+ "generated": "2026-11-29T18:47:57Z",
+ "sources": {
+  "AKMNOV24": {
+   "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
+   "tag": "Adžaga et al. 2024",
+   "cite": "N. Adžaga, T. Keller, P. Michaud-Jacobs, F. Najman, E. Ozman, B. Vukorepa, Computing quadratic points on modular curves X_0(N), Math. Comp. 93 (2024), 1371-1397.",
+   "url": "https://arxiv.org/abs/2303.12566",
+   "code": "https://github.com/TimoKellerMath/QuadraticPoints",
+   "theorem": "Theorem 1.2 and the tables in Section 4",
+   "errata": "https://web.math.pmf.unizg.hr/~fnajman/errata_computing_quadratic_points.txt"
+  },
+  "NN26": {
+   "short": "Najman, Novak (2026)",
+   "tag": "Najman–Novak 2026",
+   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23.",
+   "url": "https://arxiv.org/abs/2508.14480",
+   "code": "https://github.com/F-Najman/q100",
+   "theorem": "Section 4 and the tables in Section 5"
+  },
+  "NN26-93": {
+   "short": "Najman, Novak (2026), level 93",
+   "tag": "Najman–Novak 2026, 93.m",
+   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; the level N = 93, missing from the paper, is done in the file 93.m of the paper's repository.",
+   "url": "https://github.com/F-Najman/q100/blob/501d421d7ebc26d8129d3fc4e4b1121e67688881/93.m",
+   "code": "https://github.com/F-Najman/q100",
+   "theorem": "the file 93.m"
+  },
+  "HS91": {
+   "short": "Harris, Silverman (1991)",
+   "cite": "J. Harris, J. H. Silverman, Bielliptic curves and symmetric products, Proc. Amer. Math. Soc. 112 (1991), 347-356.",
+   "url": "https://doi.org/10.2307/2048726"
+  },
+  "BELOV19": {
+   "short": "Bourdon, Ejder, Liu, Odumodu, Viray (2019)",
+   "cite": "A. Bourdon, Ö. Ejder, Y. Liu, F. Odumodu, B. Viray, On the level of modular curves that give rise to isolated j-invariants, Adv. Math. 357 (2019), 106824.",
+   "url": "https://doi.org/10.1016/j.aim.2019.106824"
+  }
+ }
+}

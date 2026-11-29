@@ -1,0 +1,27 @@
+{
+ "label": "113.-1.a",
+ "N": 113,
+ "genus": 9,
+ "field": {
+  "d": -1,
+  "disc": -4,
+  "lmfdb": "2.0.4.1",
+  "display": "Q(√-1)"
+ },
+ "j": {
+  "a": "1728",
+  "b": "0",
+  "display": "1728"
+ },
+ "cm": -4,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "AKMNOV24",
+   "where": "X_0(113), $P_2$"
+  }
+ ],
+ "verification": null
+}

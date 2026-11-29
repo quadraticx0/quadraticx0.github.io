@@ -1,0 +1,30 @@
+name: Submit a point, a level or a correction
+description: An isolated quadratic point on X_0(N), all quadratic points on a level, or a correction
+labels: ["submission"]
+body:
+  - type: input
+    id: level
+    attributes:
+      label: Level N
+      placeholder: "e.g. 103"
+    validations:
+      required: true
+  - type: textarea
+    id: points
+    attributes:
+      label: Points
+      description: "One line per point up to Galois conjugation: d (the field is Q(sqrt(d)), d squarefree), j = a + b*sqrt(d), CM discriminant or 'no'."
+      placeholder: "2885  35982263935929364331785036841779200 - 669908635472124980731701532753920*sqrt(2885)  no"
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: "Paper, preprint or code that determines the quadratic points on X_0(N), or that proves the point is isolated."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (coordinates on a model, corrections)

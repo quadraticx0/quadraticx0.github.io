@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · isolated quadratic points on X₀(N)</title>
+  <meta name="description" content="Definitions, sources, conventions and rechecks of the list of isolated quadratic points on X0(N).">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23172554'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23eef2fb' text-anchor='middle'%3EX%3Ctspan font-size='10' dy='4'%3E0%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body data-page="about">
+<main>
+  <h2>About</h2>
+  <p>This site lists the isolated quadratic points on the modular curves <span class="m">X₀(N)</span>, for the levels <span class="m">N</span> on which all quadratic points
+    are known. It is maintained by Filip Najman. For each point it gives the <span class="m">j</span>-invariant, the field of definition, the level <span class="m">N</span>
+    and the genus of <span class="m">X₀(N)</span>, together with the source and the result of a recheck in Magma.</p>
+
+  <h3>Quadratic points</h3>
+  <p>A <i>quadratic point</i> on <span class="m">X₀(N)</span> is a closed point of degree 2, i.e. a pair <span class="m">{P, P<sup>σ</sup>}</span> of Galois conjugate points
+    <span class="m">P ∈ X₀(N)(K) \ X₀(N)(ℚ)</span>, where <span class="m">K</span> is a quadratic field and <span class="m">σ</span> generates
+    <span class="m">Gal(K/ℚ)</span>. Its field of definition is <span class="m">K</span>. A non-cuspidal point <span class="m">P ∈ X₀(N)(K)</span> corresponds to an elliptic
+    curve <span class="m">E</span> with a cyclic subgroup <span class="m">C</span> of order <span class="m">N</span>, both defined over <span class="m">K</span> (up to twist when
+    <span class="m">j(E) ∈ {0, 1728}</span>), up to isomorphism. Cusps are not listed.</p>
+
+  <h3 id="isolated">Isolated points</h3>
+  <p>Following Bourdon, Ejder, Liu, Odumodu and Viray [BELOV19], a closed point <span class="m">x</span> of degree <span class="m">d</span> on a curve <span class="m">C/ℚ</span> is
+    <i>ℙ¹-parametrized</i> if there is a morphism <span class="m">f: C → ℙ¹</span> of degree <span class="m">d</span> with <span class="m">x = f<sup>*</sup>(f(x))</span>
+    (equivalently, <span class="m">dim |x| ≥ 1</span>), and <i>AV-parametrized</i> if there is an abelian subvariety <span class="m">A</span> of the Jacobian of
+    <span class="m">C</span> of positive rank over <span class="m">ℚ</span> with <span class="m">[x] + A ⊆ W<sub>d</sub>(C)</span>. The point is <i>isolated</i> if it is neither.</p>
+  <p>Every level on this site has the following property: the source proves that <span class="m">X₀(N)</span> has only finitely many quadratic points. This is enough.</p>
+  <p class="wide"><b>Lemma.</b> Let <span class="m">C/ℚ</span> be a curve of genus <span class="m">≥ 2</span> with <span class="m">C(ℚ) ≠ ∅</span> and with only finitely many quadratic points.
+    Then every quadratic point on <span class="m">C</span> is isolated.</p>
+  <p class="wide"><i>Proof.</i> Let <span class="m">x</span> be a quadratic point. If <span class="m">x = f<sup>*</sup>(f(x))</span> for some <span class="m">f: C → ℙ¹</span> of degree 2, then by
+    Hilbert's irreducibility theorem the fibre <span class="m">f<sup>*</sup>(t)</span> is irreducible over <span class="m">ℚ</span>, i.e. a quadratic point, for infinitely many
+    <span class="m">t ∈ ℙ¹(ℚ)</span>. If <span class="m">[x] + A ⊆ W<sub>2</sub>(C)</span> with <span class="m">A(ℚ)</span> infinite, then <span class="m">W<sub>2</sub>(C)(ℚ)</span>
+    is infinite. Since <span class="m">C(ℚ) ≠ ∅</span>, every class in <span class="m">W<sub>2</sub>(C)(ℚ)</span> contains a <span class="m">ℚ</span>-rational effective divisor of degree 2,
+    and distinct classes give distinct divisors. Only finitely many of these divisors are sums of two rational points, as <span class="m">C(ℚ)</span> is finite by Faltings' theorem;
+    all the others are quadratic points. In both cases <span class="m">C</span> has infinitely many quadratic points, which is a contradiction.</p>
+  <p>By Harris and Silverman [HS91], a curve <span class="m">X₀(N)</span> of genus <span class="m">≥ 2</span> has infinitely many quadratic points if and only if it is hyperelliptic,
+    or bielliptic with a degree 2 map to an elliptic curve of positive rank over <span class="m">ℚ</span>. On such levels the isolated quadratic points are the ones outside these
+    infinite families. No such level has been entered yet.</p>
+
+  <h3>Sources and coverage</h3>
+  <p>The levels entered so far are those of Adžaga, Keller, Michaud-Jacobs, Najman, Ozman and Vukorepa [AKMNOV24]
+    (<span class="m">N = 58, 68, 74, 76, 80, 85, 97, 98, 100, 103, 107, 109, 113, 121, 127</span>) and of Najman and Novak [NN26]
+    (<span class="m">N = 66, 70, 78, 82, 84, 86, 87, 88, 90, 96, 99</span>, and <span class="m">N = 93</span>, which is missing from the paper and was done afterwards in the file
+    <code>93.m</code> of its repository). The quadratic points on the other <span class="m">X₀(N)</span> with <span class="m">N ≤ 100</span> were determined earlier by Bruin–Najman,
+    Ozman–Siksek, Box, Najman–Vukorepa and others (see the overview in [AKMNOV24]); they have not been entered yet. A level that is not on the
+    <a href="levels.html">levels page</a> is simply not covered yet.</p>
+  <p>The data were copied from the tables of the papers (from their arXiv sources, by the script <code>pipeline/extract_tex_tables.py</code>; the extracted tables are kept in
+    <code>pipeline/sources/</code>). Where a paper lists one row with a multiplicity <span class="m">m</span>, the site has <span class="m">m</span> points.</p>
+
+  <h3>Conventions</h3>
+  <p class="wide"><b>Labels.</b> A point has the label <code>N.d.x</code>: it lies on <span class="m">X₀(N)</span>, its field of definition is <span class="m">ℚ(√d)</span>
+    with <span class="m">d</span> squarefree, and <code>x = a, b, c, …</code> numbers the points of <span class="m">X₀(N)</span> over that field, sorted by <span class="m">j</span>-invariant.
+    Labels are never reused or changed.<br>
+    <b>j-invariant.</b> For a point with <span class="m">j ∉ ℚ</span> we give the <span class="m">j</span>-invariant of one of the two conjugate points, as printed in the source;
+    the other point has the conjugate value.<br>
+    <b>CM.</b> The discriminant of the endomorphism ring of the elliptic curve, or "no".<br>
+    <b>Same j.</b> Several points of one curve, over one field, can have the same <span class="m">j</span>-invariant (they differ in the cyclic subgroup of order
+    <span class="m">N</span>). This happens often for CM points; the column gives their number.<br>
+    <b>Genus.</b> Computed with the usual formula and checked against the canonical model.</p>
+
+  <h3>Rechecks</h3>
+  <p>For every level with points we rechecked the following with Magma (V2.30-1), using the canonical models of <span class="m">X₀(N)</span> and the equations of the
+    <span class="m">j</span>-map computed with the code of [AKMNOV24], in the copy shipped with the repository of [NN26] (a git submodule at a fixed revision):</p>
+  <ul>
+    <li>the genus of the model;</li>
+    <li>for every field <span class="m">K</span> and <span class="m">j</span>-invariant occurring among the points of the level, the number of quadratic points of
+      <span class="m">X₀(N)</span> with that field and <span class="m">j</span>-invariant, which must equal the number of points listed (the script
+      <code>pipeline/magma/fibre_counts.m</code> computes all <span class="m">K</span>-points of the fibre of the <span class="m">j</span>-map, including those in the base locus of its
+      defining equations);</li>
+    <li>the CM discriminants, with <code>HasComplexMultiplication</code> (<code>pipeline/magma/cm_check.m</code>).</li>
+  </ul>
+  <p>The logs are in <code>pipeline/logs/</code> and the results in <code>data/verification/</code>. That no other quadratic points exist on a level is the theorem of the
+    source and is not rechecked here.</p>
+
+  <h3>Corrections to the sources</h3>
+  <ul id="corrections"></ul>
+
+  <h3>How to cite</h3>
+  <p>Please cite the original reference of a point (given on its page) and, for the list itself, the repository
+    <a href="https://github.com/quadraticx0/quadraticx0.github.io">github.com/quadraticx0/quadraticx0.github.io</a> at the revision you used.</p>
+
+  <h3>References</h3>
+  <ul id="sources"></ul>
+</main>
+<script src="assets/app.js?v=2"></script>
+</body>
+</html>

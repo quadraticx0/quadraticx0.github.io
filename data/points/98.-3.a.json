@@ -1,0 +1,31 @@
+{
+ "label": "98.-3.a",
+ "N": 98,
+ "genus": 7,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "0",
+  "b": "0",
+  "display": "0"
+ },
+ "cm": -3,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "AKMNOV24",
+   "where": "X_0(98), $P_2$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(98) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/98.log"
+ }
+}

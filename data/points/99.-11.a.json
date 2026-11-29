@@ -1,0 +1,38 @@
+{
+ "label": "99.-11.a",
+ "N": 99,
+ "genus": 9,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "-32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NN26",
+   "where": "X_0(99), $P_2$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/99.log"
+ },
+ "corrections": [
+  {
+   "column": "j_printed",
+   "printed": "-32678",
+   "note": "The table for X_0(99) in [NN26] prints j = −32678, a misprint: that j-invariant has no CM, while the CM discriminant −11 printed in the same row belongs to j = −32768. The Magma recheck finds exactly one point of X_0(99) over Q(√−11) with j = −32768 and none with j = −32678."
+  }
+ ]
+}

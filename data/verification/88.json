@@ -1,0 +1,37 @@
+{
+ "N": 88,
+ "status": "verified",
+ "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+ "date": "2026-11-29",
+ "magma": "V2.30-1",
+ "genus_of_model": 9,
+ "groups": [
+  {
+   "d": -7,
+   "a": "-3375",
+   "b": "0",
+   "listed": 4,
+   "found": 4,
+   "labels": [
+    "88.-7.a",
+    "88.-7.b",
+    "88.-7.c",
+    "88.-7.d"
+   ]
+  },
+  {
+   "d": -7,
+   "a": "16581375",
+   "b": "0",
+   "listed": 4,
+   "found": 4,
+   "labels": [
+    "88.-7.e",
+    "88.-7.f",
+    "88.-7.g",
+    "88.-7.h"
+   ]
+  }
+ ],
+ "log": "pipeline/logs/88.log"
+}

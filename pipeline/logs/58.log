@@ -1,0 +1,10 @@
+Loading "models_and_maps.m"
+GENUS 58 6
+BASESCHEME 58 0 10
+FIBRE 58 -1 1728 0 4 0 2 0
+FIBRE 58 -1 287496 0 2 0 1 0
+FIBRE 58 -7 -3375 0 6 0 3 0
+FIBRE 58 -7 16581375 0 2 0 1 0
+NOTE 58 base point [ 0, 5/29*r, 1/29*r, 1, 0, 0 ]: j evaluated at the conjugate point
+FIBRE 58 29 302364978924945672000 -56147767009798464000 1 0 1 2
+DONE 58

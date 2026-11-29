@@ -1,0 +1,31 @@
+{
+ "label": "107.-67.a",
+ "N": 107,
+ "genus": 9,
+ "field": {
+  "d": -67,
+  "disc": -67,
+  "lmfdb": "2.0.67.1",
+  "display": "Q(√-67)"
+ },
+ "j": {
+  "a": "-147197952000",
+  "b": "0",
+  "display": "-147197952000"
+ },
+ "cm": -67,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "AKMNOV24",
+   "where": "X_0(107), $P_5$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(107) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/107.log"
+ }
+}

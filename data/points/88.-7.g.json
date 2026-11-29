@@ -1,0 +1,38 @@
+{
+ "label": "88.-7.g",
+ "N": 88,
+ "genus": 9,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "16581375",
+  "b": "0",
+  "display": "16581375"
+ },
+ "cm": -28,
+ "points_with_this_j": 4,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NN26",
+   "where": "X_0(88), $P_2$ (multiplicity 4)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/88.log"
+ },
+ "corrections": [
+  {
+   "column": "multiplicity",
+   "printed": "2",
+   "note": "The table for X_0(88) in [NN26] gives multiplicity 2 for j = 16581375. There are 4 such points (8 points over Q(√−7), in conjugate pairs): the Magma recheck finds them, and so does the file 88.m of the paper's repository (assert #CMpts eq 8). The cyclic subgroups of order 8 rational over Q(√−7) on a curve with j = 16581375 are the kernels of the 2-power isogenies through the curve with j = −3375 that do not backtrack (4 of them), and there are 2 choices of the 11-part."
+  }
+ ]
+}

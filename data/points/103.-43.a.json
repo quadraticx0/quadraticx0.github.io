@@ -1,0 +1,31 @@
+{
+ "label": "103.-43.a",
+ "N": 103,
+ "genus": 8,
+ "field": {
+  "d": -43,
+  "disc": -43,
+  "lmfdb": "2.0.43.1",
+  "display": "Q(√-43)"
+ },
+ "j": {
+  "a": "-884736000",
+  "b": "0",
+  "display": "-884736000"
+ },
+ "cm": -43,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "AKMNOV24",
+   "where": "X_0(103), $P_6$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(103) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/103.log"
+ }
+}

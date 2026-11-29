@@ -1,0 +1,38 @@
+{
+ "label": "86.-3.b",
+ "N": 86,
+ "genus": 10,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "54000",
+  "b": "0",
+  "display": "54000"
+ },
+ "cm": -12,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NN26",
+   "where": "X_0(86), $P_2$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(86) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/86.log"
+ },
+ "corrections": [
+  {
+   "column": "cm_printed",
+   "printed": "-3",
+   "note": "The table for X_0(86) in [NN26] prints CM discriminant −3; the j-invariant 54000 has CM by the order of discriminant −12."
+  }
+ ]
+}

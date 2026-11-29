@@ -1,0 +1,31 @@
+{
+ "label": "84.-3.b",
+ "N": 84,
+ "genus": 11,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "54000",
+  "b": "0",
+  "display": "54000"
+ },
+ "cm": -12,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NN26",
+   "where": "X_0(84), $P_1$ (multiplicity 2)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 closed points of X_0(84) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/84.log"
+ }
+}

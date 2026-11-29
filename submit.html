@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit · isolated quadratic points on X₀(N)</title>
+  <meta name="description" content="How to submit an isolated quadratic point on X0(N), a new level, or a correction.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23172554'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23eef2fb' text-anchor='middle'%3EX%3Ctspan font-size='10' dy='4'%3E0%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body data-page="submit">
+<main>
+  <h2>Submit a point, a level or a correction</h2>
+  <p>Submissions are GitHub issues. Please open one with the
+    <a href="https://github.com/quadraticx0/quadraticx0.github.io/issues/new?template=submission.yml&amp;labels=submission">submission form</a> and give:</p>
+  <ul>
+    <li>the level <span class="m">N</span>;</li>
+    <li>the field of definition <span class="m">ℚ(√d)</span>, with <span class="m">d</span> squarefree;</li>
+    <li>the <span class="m">j</span>-invariant, written as <span class="m">a + b√d</span> with integers or rationals <span class="m">a, b</span>;</li>
+    <li>the reference: a paper, a preprint or a script that determines all quadratic points on <span class="m">X₀(N)</span>, or that shows why the point is isolated
+      (for a level with infinitely many quadratic points, the point must lie outside the hyperelliptic and bielliptic families);</li>
+    <li>optionally, the coordinates of the point on a model of <span class="m">X₀(N)</span>.</li>
+  </ul>
+  <p>A whole level can be submitted in one issue, as a table. Each point is rechecked with Magma (the number of quadratic points above its field and
+    <span class="m">j</span>-invariant, and its CM discriminant) before it is added; the issue gets the result. Corrections to the data are welcome in the same way.</p>
+</main>
+<script src="assets/app.js?v=2"></script>
+</body>
+</html>

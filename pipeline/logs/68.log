@@ -1,0 +1,8 @@
+Loading "models_and_maps.m"
+GENUS 68 7
+BASESCHEME 68 0 12
+NOTE 68 base point [ 0, 0, 0, 0, 1/2*r, 1/4*r, 1 ]: j evaluated at the conjugate point
+FIBRE 68 -1 1728 0 2 0 1 2
+NOTE 68 base point [ 0, 0, 0, 0, 1/2*r, 1/4*r, 1 ]: j evaluated at the conjugate point
+FIBRE 68 -1 287496 0 4 0 2 2
+DONE 68

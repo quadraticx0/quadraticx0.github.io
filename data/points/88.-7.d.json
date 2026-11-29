@@ -1,0 +1,31 @@
+{
+ "label": "88.-7.d",
+ "N": 88,
+ "genus": 9,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "-3375",
+  "b": "0",
+  "display": "-3375"
+ },
+ "cm": -7,
+ "points_with_this_j": 4,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NN26",
+   "where": "X_0(88), $P_1$ (multiplicity 4)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/88.log"
+ }
+}

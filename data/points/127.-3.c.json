@@ -1,0 +1,31 @@
+{
+ "label": "127.-3.c",
+ "N": 127,
+ "genus": 10,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "-12288000",
+  "b": "0",
+  "display": "-12288000"
+ },
+ "cm": -27,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "AKMNOV24",
+   "where": "X_0(127), $P_3$"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 closed point of X_0(127) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/127.log"
+ }
+}
