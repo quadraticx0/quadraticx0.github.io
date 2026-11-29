@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:47:57Z",
+ "generated": "2026-11-29T19:26:37Z",
  "levels": [
   {
    "N": 58,
@@ -7,6 +7,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -26,6 +28,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -43,6 +47,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 3,
    "n_noncm": 0,
    "fields": [
@@ -60,6 +66,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -71,6 +79,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 10,
    "n_noncm": 0,
    "fields": [
@@ -91,6 +101,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -108,6 +120,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -125,6 +139,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -136,6 +152,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 4,
    "n_noncm": 0,
    "fields": [
@@ -154,6 +172,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -171,6 +191,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 6,
    "n_noncm": 0,
    "fields": [
@@ -189,6 +211,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [
@@ -208,6 +232,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -219,6 +245,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -236,6 +264,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -247,6 +277,8 @@
    "source": "NN26-93",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 6,
    "n_noncm": 0,
    "fields": [
@@ -265,6 +297,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -276,6 +310,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 9,
    "n_noncm": 0,
    "fields": [
@@ -298,6 +334,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -315,6 +353,8 @@
    "source": "NN26",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 4,
    "n_noncm": 0,
    "fields": [
@@ -334,6 +374,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 3,
    "n_noncm": 0,
    "fields": [
@@ -351,6 +393,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 7,
    "n_noncm": 1,
    "fields": [
@@ -372,6 +416,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 5,
    "n_noncm": 0,
    "fields": [
@@ -392,6 +438,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -412,6 +460,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [
@@ -421,7 +471,11 @@
     -11,
     -163
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
   },
   {
    "N": 121,
@@ -429,6 +483,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 5,
    "n_noncm": 0,
    "fields": [
@@ -449,6 +505,8 @@
    "source": "AKMNOV24",
    "complete": true,
    "isolation": "finite",
+   "families": [],
+   "families_text": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [

@@ -27,7 +27,8 @@
     <i>ℙ¹-parametrized</i> if there is a morphism <span class="m">f: C → ℙ¹</span> of degree <span class="m">d</span> with <span class="m">x = f<sup>*</sup>(f(x))</span>
     (equivalently, <span class="m">dim |x| ≥ 1</span>), and <i>AV-parametrized</i> if there is an abelian subvariety <span class="m">A</span> of the Jacobian of
     <span class="m">C</span> of positive rank over <span class="m">ℚ</span> with <span class="m">[x] + A ⊆ W<sub>d</sub>(C)</span>. The point is <i>isolated</i> if it is neither.</p>
-  <p>Every level on this site has the following property: the source proves that <span class="m">X₀(N)</span> has only finitely many quadratic points. This is enough.</p>
+  <p>Each level on the site records why its listed points are exactly its isolated quadratic points. There are four cases.</p>
+  <p class="wide"><b>1. Finitely many quadratic points.</b> When the source proves that <span class="m">X₀(N)</span> has only finitely many quadratic points, all of them are isolated, by the following lemma.</p>
   <p class="wide"><b>Lemma.</b> Let <span class="m">C/ℚ</span> be a curve of genus <span class="m">≥ 2</span> with <span class="m">C(ℚ) ≠ ∅</span> and with only finitely many quadratic points.
     Then every quadratic point on <span class="m">C</span> is isolated.</p>
   <p class="wide"><i>Proof.</i> Let <span class="m">x</span> be a quadratic point. If <span class="m">x = f<sup>*</sup>(f(x))</span> for some <span class="m">f: C → ℙ¹</span> of degree 2, then by
@@ -36,9 +37,16 @@
     is infinite. Since <span class="m">C(ℚ) ≠ ∅</span>, every class in <span class="m">W<sub>2</sub>(C)(ℚ)</span> contains a <span class="m">ℚ</span>-rational effective divisor of degree 2,
     and distinct classes give distinct divisors. Only finitely many of these divisors are sums of two rational points, as <span class="m">C(ℚ)</span> is finite by Faltings' theorem;
     all the others are quadratic points. In both cases <span class="m">C</span> has infinitely many quadratic points, which is a contradiction.</p>
-  <p>By Harris and Silverman [HS91], a curve <span class="m">X₀(N)</span> of genus <span class="m">≥ 2</span> has infinitely many quadratic points if and only if it is hyperelliptic,
-    or bielliptic with a degree 2 map to an elliptic curve of positive rank over <span class="m">ℚ</span>. On such levels the isolated quadratic points are the ones outside these
-    infinite families. No such level has been entered yet.</p>
+  <p class="wide"><b>2. Infinitely many quadratic points.</b> By Harris and Silverman [HS91], a curve <span class="m">X₀(N)</span> of genus <span class="m">≥ 2</span> has infinitely many quadratic
+    points if and only if it is hyperelliptic, or bielliptic with a degree 2 map to an elliptic curve of positive rank over <span class="m">ℚ</span>. The fibres of the hyperelliptic map, and the
+    fibres above rational points of a degree 2 map to an elliptic curve of positive rank, are not isolated. The other quadratic points are: such a point <span class="m">x</span> is not
+    ℙ¹-parametrized, as a degree 2 map to <span class="m">ℙ¹</span> on a curve of genus <span class="m">≥ 2</span> is the hyperelliptic map; and it is not AV-parametrized, since a translate of an
+    abelian variety of positive dimension in <span class="m">W₂(C)</span> comes from a degree 2 map to an elliptic curve [HS91]. On <span class="m">X₀(N)</span> with
+    <span class="m">N ≠ 37, 63, 108</span>, every involution is an Atkin–Lehner involution <span class="m">w<sub>d</sub></span>, and a point is a fibre of <span class="m">X₀(N) → X₀(N)/w<sub>d</sub></span> if and only if
+    <span class="m">w<sub>d</sub>(P) = P<sup>σ</sup></span>. The level pages say which maps carry the infinite families; the sources list the quadratic points outside them.</p>
+  <p class="wide"><b>3. Genus 2 and positive rank.</b> If <span class="m">X₀(N)</span> has genus 2 and <span class="m">J₀(N)(ℚ)</span> has positive rank (this happens only for <span class="m">N = 37</span>), then
+    <span class="m">W₂ = Pic²</span> contains <span class="m">[x] + J₀(N)</span>, so every quadratic point is AV-parametrized and none is isolated.</p>
+  <p class="wide"><b>4. Genus 0 or 1.</b> By Riemann–Roch an effective divisor of degree 2 on a curve of genus <span class="m">≤ 1</span> moves in a pencil, so no quadratic point is isolated.</p>
 
   <h3>Sources and coverage</h3>
   <p>The levels entered so far are those of Adžaga, Keller, Michaud-Jacobs, Najman, Ozman and Vukorepa [AKMNOV24]
@@ -85,6 +93,6 @@
   <h3>References</h3>
   <ul id="sources"></ul>
 </main>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>

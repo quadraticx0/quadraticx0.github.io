@@ -6,6 +6,7 @@ Usage:
   python3 -I pipeline/build.py --check   # check the data and that the built files are up to date (CI)
 """
 import datetime, glob, json, os, re, sys
+from fractions import Fraction
 from collections import OrderedDict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -40,7 +41,7 @@ def check_and_collect():
             errors.append('%s: genus %s, formula gives %s' % (lab, p['genus'], genus_X0(N)))
         if p['field'] != field_info(d):
             errors.append('%s: field data inconsistent' % lab)
-        a, b = int(p['j']['a']), int(p['j']['b'])
+        a, b = Fraction(p['j']['a']), Fraction(p['j']['b'])
         if p['j']['display'] != j_display(a, b, d):
             errors.append('%s: j display inconsistent' % lab)
         if N not in knowledge.LEVELS:
@@ -52,7 +53,7 @@ def check_and_collect():
     # points_with_this_j must count the points with the same (N, field, j up to conjugation)
     for p in points:
         same = [q for q in points if q['N'] == p['N'] and q['field']['d'] == p['field']['d']
-                and q['j']['a'] == p['j']['a'] and abs(int(q['j']['b'])) == abs(int(p['j']['b']))]
+                and Fraction(q['j']['a']) == Fraction(p['j']['a']) and abs(Fraction(q['j']['b'])) == abs(Fraction(p['j']['b']))]
         if p['points_with_this_j'] != len(same):
             errors.append('%s: points_with_this_j = %s, but %d such points' % (p['label'], p['points_with_this_j'], len(same)))
     levels = []
@@ -73,7 +74,8 @@ def check_and_collect():
             ver = OrderedDict([('status', v['status']), ('note', v['note']), ('date', v['date'])])
         levels.append(OrderedDict([
             ('N', N), ('genus', lv['genus']), ('source', lv['source']), ('complete', lv['complete']),
-            ('isolation', lv['isolation']), ('n_points', len(mine)),
+            ('isolation', lv['isolation']), ('families', knowledge.LEVELS[N].get('families', [])),
+            ('families_text', knowledge.LEVELS[N].get('families_text', '')), ('n_points', len(mine)),
             ('n_noncm', len([p for p in mine if p['cm'] is None])),
             ('fields', sorted({p['field']['d'] for p in mine}, key=lambda d: (abs(d), d))),
             ('verification', ver)]))

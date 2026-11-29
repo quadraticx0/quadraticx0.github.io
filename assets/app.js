@@ -57,6 +57,16 @@
     return el("span", { class: "chip bad", title: v.note || "" }, v.status);
   }
 
+  // why the listed points of a level are isolated (data/levels.json: isolation, families_text, genus)
+  function isolationText(lv) {
+    const C = X0(lv.N);
+    if (lv.isolation === "finite") return ["The source proves that ", C, " has only finitely many quadratic points, so every quadratic point on it is isolated (", el("a", { href: "about.html#isolated" }, "why"), ")."];
+    if (lv.isolation === "families") return [C, " has infinitely many quadratic points: ", lv.families_text || "", ". The isolated quadratic points are the ones outside these families (", el("a", { href: "about.html#isolated" }, "why"), ")."];
+    if (lv.isolation === "genus") return [C, " has genus " + lv.genus + ", so every quadratic point moves in a pencil (Riemann–Roch) and none is isolated."];
+    if (lv.isolation === "rank") return [C, " has genus 2 and its Jacobian has positive rank over ℚ, so every quadratic point is AV-parametrized and none is isolated (", el("a", { href: "about.html#isolated" }, "why"), ")."];
+    return [lv.isolation];
+  }
+
   // ---------------------------------------------------------------- header / footer
   function chrome() {
     const page = document.body.dataset.page;
@@ -163,13 +173,12 @@
     const S0 = S.sources[lv.source] || {};
     const pts = P.points.filter((p) => p.N === N);
     main.append(el("p", { class: "page-nav" }, [el("a", { href: "levels.html" }, "← all levels")]),
-      el("h2", null, ["Quadratic points on ", X0(N)]),
+      el("h2", null, ["Isolated quadratic points on ", X0(N)]),
       el("dl", { class: "facts" }, [
         el("dt", null, "genus"), el("dd", null, String(lv.genus)),
-        el("dt", null, "quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : "none (no non-cuspidal quadratic points)"),
+        el("dt", null, "isolated quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : (lv.isolation === "finite" ? "none (no non-cuspidal quadratic points at all)" : "none")),
         el("dt", null, "source"), el("dd", null, [el("a", { href: S0.url }, S0.cite || lv.source), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.replace("https://", ""))]) : null]),
-        el("dt", null, "isolation"), el("dd", null, ["The source proves that ", X0(N), " has only finitely many quadratic points, so every quadratic point on it is isolated (",
-          el("a", { href: "about.html#isolated" }, "why"), ")."]),
+        el("dt", null, "isolation"), el("dd", null, isolationText(lv)),
         el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, lv.verification.note || "") : null] : "—"),
       ]));
     if (!pts.length) return;
@@ -181,8 +190,9 @@
   // ---------------------------------------------------------------- one point
   async function renderPoint() {
     const label = new URLSearchParams(location.search).get("label");
-    const [P, S] = await Promise.all([load("points"), load("sources")]);
+    const [P, L, S] = await Promise.all([load("points"), load("levels"), load("sources")]);
     const p = P.points.find((x) => x.label === label);
+    const lv = p ? L.levels.find((x) => x.N === p.N) : null;
     const main = document.querySelector("main");
     if (!p) { main.append(el("p", null, "No point with label " + label + ".")); return; }
     document.title = p.label + " · isolated quadratic points on X₀(N)";
@@ -195,7 +205,7 @@
         el("dt", null, "field of definition"), el("dd", null, fieldCell(p.field)),
         el("dt", null, "j-invariant"), el("dd", { class: "poly" }, [jText(p), p.j.b !== "0" ? el("span", { class: "muted" }, " (the Galois conjugate point has the conjugate j-invariant)") : null]),
         el("dt", null, "CM"), el("dd", null, p.cm === null ? "no" : ["yes, by the order of discriminant ", minus(p.cm)]),
-        el("dt", null, "isolated"), el("dd", null, ["yes: ", X0(p.N), " has only finitely many quadratic points (", el("a", { href: "about.html#isolated" }, "why"), ")"]),
+        el("dt", null, "isolated"), el("dd", null, ["yes. ", ...isolationText(lv)]),
         el("dt", null, "same j-invariant"), el("dd", null, same.length > 1
           ? [String(same.length) + " closed points of ", X0(p.N), " over this field have this j-invariant: ",
              ...same.map((q, i) => [i ? ", " : "", el("a", { href: "point.html?label=" + q.label }, q.label)]).flat(),

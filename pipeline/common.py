@@ -64,14 +64,22 @@ def field_info(d):
 
 
 def j_display(a, b, d):
-    """Plain-text j = a + b*sqrt(d), with the sqrt term first as in the source tables when b != 0."""
+    """Plain-text j = a + b*sqrt(d) (a, b rational): "B√d + A" or "(B√d + A)/D" over a common denominator D,
+    with the sqrt term first as in the source tables."""
+    from math import lcm
+    a, b = Fraction(a), Fraction(b)
     if b == 0:
-        return str(a)
-    s = ('%d√%d' % (b, d)) if abs(b) != 1 else ('%s√%d' % ('-' if b < 0 else '', d))
-    if a > 0:
-        s += ' + %d' % a
-    elif a < 0:
-        s += ' − %d' % (-a)
+        s = str(a)
+    else:
+        D = lcm(a.denominator, b.denominator)
+        A, B = int(a * D), int(b * D)
+        s = ('%d√%d' % (B, d)) if abs(B) != 1 else ('%s√%d' % ('-' if B < 0 else '', d))
+        if A > 0:
+            s += ' + %d' % A
+        elif A < 0:
+            s += ' − %d' % (-A)
+        if D > 1:
+            s = '(%s)/%d' % (s, D)
     return s.replace('-', '−')
 
 

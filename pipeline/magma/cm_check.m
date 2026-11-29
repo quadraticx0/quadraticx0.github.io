@@ -4,7 +4,7 @@
 SetColumns(0);
 for l in [ l : l in Split(Read(Groups), "\n") | #l gt 0 ] do
     s := Split(l, " ");
-    d := StringToInteger(s[1]); a := StringToInteger(s[2]); b := StringToInteger(s[3]);
+    d := StringToInteger(s[1]); a := Rationals()!eval s[2]; b := Rationals()!eval s[3];
     if b eq 0 then
         jinv := Rationals()!a;
     else

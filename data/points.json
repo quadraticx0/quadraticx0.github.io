@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:47:57Z",
+ "generated": "2026-11-29T19:26:37Z",
  "points": [
   {
    "label": "58.-1.a",
@@ -28,7 +28,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "2 closed points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "2 points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -59,7 +59,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "2 closed points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "2 points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -90,7 +90,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "1 closed point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "1 point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -107,7 +107,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -121,7 +121,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "3 closed points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "3 points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -138,7 +138,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -152,7 +152,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "3 closed points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "3 points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -169,7 +169,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -183,7 +183,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "3 closed points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "3 points of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -214,7 +214,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "1 closed point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "1 point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -245,7 +245,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "1 closed point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "1 point of X_0(58) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/58.log"
    }
   },
@@ -572,7 +572,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -603,7 +603,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -634,7 +634,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -1161,7 +1161,7 @@
    "j": {
     "a": "-884736",
     "b": "0",
-    "display": "-884736"
+    "display": "−884736"
    },
    "cm": -19,
    "points_with_this_j": 2,
@@ -1192,7 +1192,7 @@
    "j": {
     "a": "-884736",
     "b": "0",
-    "display": "-884736"
+    "display": "−884736"
    },
    "cm": -19,
    "points_with_this_j": 2,
@@ -1323,7 +1323,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -1354,7 +1354,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -1385,7 +1385,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 3,
@@ -1447,7 +1447,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 4,
@@ -1478,7 +1478,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 4,
@@ -1509,7 +1509,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 4,
@@ -1540,7 +1540,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 4,
@@ -1816,7 +1816,7 @@
    "j": {
     "a": "-12288000",
     "b": "0",
-    "display": "-12288000"
+    "display": "−12288000"
    },
    "cm": -27,
    "points_with_this_j": 1,
@@ -1847,7 +1847,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 2,
@@ -1878,7 +1878,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 2,
@@ -2064,7 +2064,7 @@
    "j": {
     "a": "-12288000",
     "b": "0",
-    "display": "-12288000"
+    "display": "−12288000"
    },
    "cm": -27,
    "points_with_this_j": 1,
@@ -2095,7 +2095,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 1,
@@ -2126,7 +2126,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -2157,7 +2157,7 @@
    "j": {
     "a": "-262537412640768000",
     "b": "0",
-    "display": "-262537412640768000"
+    "display": "−262537412640768000"
    },
    "cm": -163,
    "points_with_this_j": 1,
@@ -2264,7 +2264,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "2 closed points of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "2 points of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
    }
   },
@@ -2295,7 +2295,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "2 closed points of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "2 points of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
    }
   },
@@ -2312,7 +2312,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 1,
@@ -2326,7 +2326,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "1 closed point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "1 point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
    },
    "corrections": [
@@ -2364,7 +2364,7 @@
    ],
    "verification": {
     "status": "verified",
-    "note": "1 closed point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "note": "1 point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
    },
    "corrections": [
@@ -2543,7 +2543,7 @@
    "j": {
     "a": "-12288000",
     "b": "0",
-    "display": "-12288000"
+    "display": "−12288000"
    },
    "cm": -27,
    "points_with_this_j": 1,
@@ -2574,7 +2574,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 1,
@@ -2605,7 +2605,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -2636,7 +2636,7 @@
    "j": {
     "a": "-147197952000",
     "b": "0",
-    "display": "-147197952000"
+    "display": "−147197952000"
    },
    "cm": -67,
    "points_with_this_j": 1,
@@ -2729,7 +2729,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 1,
@@ -2791,7 +2791,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -2822,7 +2822,7 @@
    "j": {
     "a": "-147197952000",
     "b": "0",
-    "display": "-147197952000"
+    "display": "−147197952000"
    },
    "cm": -67,
    "points_with_this_j": 1,
@@ -2977,7 +2977,7 @@
    "j": {
     "a": "-12288000",
     "b": "0",
-    "display": "-12288000"
+    "display": "−12288000"
    },
    "cm": -27,
    "points_with_this_j": 1,
@@ -3008,7 +3008,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 1,
@@ -3070,7 +3070,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -3113,7 +3113,11 @@
      "where": "X_0(113), $P_2$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-1.b",
@@ -3140,7 +3144,11 @@
      "where": "X_0(113), $P_1$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-2.a",
@@ -3167,7 +3175,11 @@
      "where": "X_0(113), $P_7$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-7.a",
@@ -3182,7 +3194,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 1,
@@ -3194,7 +3206,11 @@
      "where": "X_0(113), $P_4$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-7.b",
@@ -3221,7 +3237,11 @@
      "where": "X_0(113), $P_3$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-11.a",
@@ -3236,7 +3256,7 @@
    "j": {
     "a": "-32768",
     "b": "0",
-    "display": "-32768"
+    "display": "−32768"
    },
    "cm": -11,
    "points_with_this_j": 1,
@@ -3248,7 +3268,11 @@
      "where": "X_0(113), $P_5$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "113.-163.a",
@@ -3263,7 +3287,7 @@
    "j": {
     "a": "-262537412640768000",
     "b": "0",
-    "display": "-262537412640768000"
+    "display": "−262537412640768000"
    },
    "cm": -163,
    "points_with_this_j": 1,
@@ -3275,7 +3299,11 @@
      "where": "X_0(113), $P_6$"
     }
    ],
-   "verification": null
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(113) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/113.log"
+   }
   },
   {
    "label": "121.-2.a",
@@ -3321,7 +3349,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 1,
@@ -3383,7 +3411,7 @@
    "j": {
     "a": "-884736",
     "b": "0",
-    "display": "-884736"
+    "display": "−884736"
    },
    "cm": -19,
    "points_with_this_j": 1,
@@ -3414,7 +3442,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -3507,7 +3535,7 @@
    "j": {
     "a": "-12288000",
     "b": "0",
-    "display": "-12288000"
+    "display": "−12288000"
    },
    "cm": -27,
    "points_with_this_j": 1,
@@ -3538,7 +3566,7 @@
    "j": {
     "a": "-3375",
     "b": "0",
-    "display": "-3375"
+    "display": "−3375"
    },
    "cm": -7,
    "points_with_this_j": 1,
@@ -3600,7 +3628,7 @@
    "j": {
     "a": "-884736000",
     "b": "0",
-    "display": "-884736000"
+    "display": "−884736000"
    },
    "cm": -43,
    "points_with_this_j": 1,
@@ -3631,7 +3659,7 @@
    "j": {
     "a": "-147197952000",
     "b": "0",
-    "display": "-147197952000"
+    "display": "−147197952000"
    },
    "cm": -67,
    "points_with_this_j": 1,

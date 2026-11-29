@@ -17,10 +17,14 @@ points on a level is NOT rechecked; it is the theorem of the source.
 """
 import glob, json, os, re, subprocess, sys, datetime
 from collections import OrderedDict
+from fractions import Fraction
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from common import write_json  # noqa: E402
+import knowledge  # noqa: E402
+
+SCRIPT = 'fibre_counts_v2.m'   # fibre_counts.m (v1, no family test) produced the first logs of 2026-11-29
 
 Q100 = os.environ.get('Q100', os.path.join(ROOT, 'pipeline', 'external', 'q100'))
 MAGMA = os.environ.get('MAGMA', 'magma')
@@ -40,7 +44,7 @@ def groups(N):
     """(d, a, b) -> list of point labels, j taken up to conjugation (first occurrence fixes the sign of b)."""
     g = OrderedDict()
     for _, p in points_of(N):
-        d, a, b = p['field']['d'], int(p['j']['a']), int(p['j']['b'])
+        d, a, b = p['field']['d'], Fraction(p['j']['a']), Fraction(p['j']['b'])
         key = next((k for k in g if k[0] == d and k[1] == a and abs(k[2]) == abs(b)), (d, a, b))
         g.setdefault(key, []).append(p['label'])
     return g
@@ -50,14 +54,15 @@ def write_groups(N):
     path = os.path.join(ROOT, 'pipeline', 'work', 'groups_%d.txt' % N)
     with open(path, 'w') as f:
         for (d, a, b) in groups(N):
-            f.write('%d %d %d\n' % (d, a, b))
+            f.write('%d %s %s\n' % (d, a, b))
     return path
 
 
 def run(N):
     gpath = write_groups(N)
     log = os.path.join(ROOT, 'pipeline', 'logs', '%d.log' % N)
-    cmd = [MAGMA, '-b', 'N:=%d' % N, 'Groups:=%s' % gpath, 'Q100:=%s' % Q100, 'fibre_counts.m']
+    fams = ','.join(knowledge.LEVELS[N].get('families', []))
+    cmd = [MAGMA, '-b', 'N:=%d' % N, 'Groups:=%s' % gpath, 'Q100:=%s' % Q100, 'Families:=%s' % fams, SCRIPT]
     with open(log, 'w') as f:
         subprocess.run(cmd, cwd=os.path.join(ROOT, 'pipeline', 'magma'), stdout=f, stderr=subprocess.STDOUT, check=False)
 
@@ -76,9 +81,13 @@ def record(N, version):
     text = open(log).read()
     g = groups(N)
     found = {}
-    for m in re.finditer(r'^FIBRE (\d+) (-?\d+) (-?\d+) (-?\d+) (\d+) (\d+) (\d+) (\d+)$', text, re.M):
-        d, a, b = int(m.group(2)), int(m.group(3)), int(m.group(4))
+    for m in re.finditer(r'^FIBRE (\d+) (-?\d+) (\S+) (\S+) (\d+) (\d+) (\d+) (\d+)$', text, re.M):
+        d, a, b = int(m.group(2)), Fraction(m.group(3)), Fraction(m.group(4))
         found[(d, a, b)] = int(m.group(7))
+    # with fibre_counts_v2.m: the number of points above (K, j) outside the infinite families
+    for m in re.finditer(r'^ISOLATED (\d+) (-?\d+) (\S+) (\S+) (\d+) (\d+)$', text, re.M):
+        d, a, b = int(m.group(2)), Fraction(m.group(3)), Fraction(m.group(4))
+        found[(d, a, b)] = int(m.group(5))
     genus = re.search(r'^GENUS %d (\d+)$' % N, text, re.M)
     done = re.search(r'^DONE %d$' % N, text, re.M) is not None
     undetermined = re.findall(r'^UNDETERMINED .*$', text, re.M)
@@ -104,8 +113,8 @@ def record(N, version):
         row = next(r for r in rows if p['label'] in r['labels'])
         p['verification'] = OrderedDict([
             ('status', 'verified' if ok else status),
-            ('note', ('%d closed point%s of X_0(%d) over this field with this j-invariant (Magma %s, %s)'
-                      % (row['found'], '' if row['found'] == 1 else 's', N, version, date)) if row['found'] is not None else note),
+            ('note', ('%d %spoint%s of X_0(%d) over this field with this j-invariant (Magma %s, %s)'
+                      % (row['found'], 'isolated ' if knowledge.LEVELS[N].get('families') else '', '' if row['found'] == 1 else 's', N, version, date)) if row['found'] is not None else note),
             ('log', 'pipeline/logs/%d.log' % N)])
         write_json(fn, p)
     print('level %d: %s' % (N, status if ok else note))
@@ -114,11 +123,11 @@ def record(N, version):
 def cm_run():
     seen = OrderedDict()
     for _, p in points_of():
-        seen[(p['field']['d'], int(p['j']['a']), int(p['j']['b']))] = 1
+        seen[(p['field']['d'], Fraction(p['j']['a']), Fraction(p['j']['b']))] = 1
     gpath = os.path.join(ROOT, 'pipeline', 'work', 'cm_groups.txt')
     with open(gpath, 'w') as f:
         for (d, a, b) in seen:
-            f.write('%d %d %d\n' % (d, a, b))
+            f.write('%d %s %s\n' % (d, a, b))
     with open(os.path.join(ROOT, 'pipeline', 'logs', 'cm.log'), 'w') as f:
         subprocess.run([MAGMA, '-b', 'Groups:=%s' % gpath, 'cm_check.m'], cwd=os.path.join(ROOT, 'pipeline', 'magma'),
                        stdout=f, stderr=subprocess.STDOUT, check=False)
@@ -128,11 +137,11 @@ def cm_record():
     text = open(os.path.join(ROOT, 'pipeline', 'logs', 'cm.log')).read()
     assert 'CM_DONE' in text
     cm = {}
-    for m in re.finditer(r'^CM (-?\d+) (-?\d+) (-?\d+) (-?\d+)$', text, re.M):
-        cm[(int(m.group(1)), int(m.group(2)), int(m.group(3)))] = int(m.group(4)) or None
+    for m in re.finditer(r'^CM (-?\d+) (\S+) (\S+) (-?\d+)$', text, re.M):
+        cm[(int(m.group(1)), Fraction(m.group(2)), Fraction(m.group(3)))] = int(m.group(4)) or None
     bad = []
     for fn, p in points_of():
-        key = (p['field']['d'], int(p['j']['a']), int(p['j']['b']))
+        key = (p['field']['d'], Fraction(p['j']['a']), Fraction(p['j']['b']))
         if cm[key] != p['cm']:
             bad.append('%s: listed CM %s, Magma %s' % (p['label'], p['cm'], cm[key]))
     print('\n'.join(bad) if bad else 'all CM discriminants agree with Magma')
