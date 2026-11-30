@@ -254,8 +254,24 @@
   }
 
   // ---------------------------------------------------------------- about: sources list
+  // 1, 2, ..., 100, 101, 103 -> "1–100, 101, 103" (runs of three or more become ranges)
+  function ranges(ns) {
+    const out = [];
+    for (let i = 0; i < ns.length; ) {
+      let j = i;
+      while (j + 1 < ns.length && ns[j + 1] === ns[j] + 1) j++;
+      if (j - i >= 2) out.push(ns[i] + "–" + ns[j]); else for (let k = i; k <= j; k++) out.push(String(ns[k]));
+      i = j + 1;
+    }
+    return out.join(", ");
+  }
+
   async function renderAbout() {
-    const [P, S] = await Promise.all([load("points"), load("sources")]);
+    const [P, S, L] = await Promise.all([load("points"), load("sources"), load("levels")]);
+    const done = L.levels.filter((l) => l.complete);
+    document.getElementById("complete-count").textContent = done.length;
+    document.getElementById("complete-with").textContent = done.filter((l) => l.n_points > 0).length;
+    document.getElementById("complete-list").textContent = "N = " + ranges(done.map((l) => l.N).sort((a, b) => a - b)) + ".";
     const ul = document.getElementById("sources");
     for (const [k, s] of Object.entries(S.sources)) ul.append(el("li", { id: "src-" + k }, ["[" + k + "] ", ...rich(s.cite), " ", s.url ? el("a", { href: s.url }, s.url.replace("https://", "")) : null]));
     const cl = document.getElementById("corrections");
