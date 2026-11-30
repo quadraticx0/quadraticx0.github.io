@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Points · isolated quadratic points on X₀(N)</title>
+  <meta name="description" content="A list of the isolated quadratic points on the modular curves X0(N): their j-invariants, fields of definition, levels and genera, with sources and Magma rechecks.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23172554'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23eef2fb' text-anchor='middle'%3EX%3Ctspan font-size='10' dy='4'%3E0%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body data-page="points">
+<main>
+  <h2>The points</h2>
+  <p class="wide"><span id="stat-points">…</span> isolated quadratic points, <span id="stat-cm">…</span> of them CM and <span id="stat-noncm">…</span> non-CM. One row per quadratic point up to Galois conjugation. The <b>j-invariant</b> is that of the point as printed in the source (its conjugate has the conjugate
+    j-invariant); <b>same j</b> counts the points on the same curve over the same field with the same j-invariant, which differ in the cyclic subgroup. Only the levels listed on the
+    <a href="index.html">levels page</a> are covered so far (see the <a href="about.html#complete">list of complete levels</a>): a level that is missing there has not been entered yet, which does not mean that it has no isolated quadratic points.</p>
+  <div class="controls">
+    <label>level <select id="f-level"><option value="">all</option></select></label>
+    <label>field <select id="f-field"><option value="">all</option></select></label>
+    <label>CM <select id="f-cm"><option value="">all</option><option value="cm">CM only</option><option value="noncm">non-CM only</option></select></label>
+    <span class="muted"><span id="shown">…</span> shown</span>
+  </div>
+  <div class="table-wrap">
+    <table class="data" id="points">
+      <thead>
+        <tr>
+          <th>label</th>
+          <th class="num">N</th>
+          <th class="num" title="genus of X₀(N)">genus</th>
+          <th title="field of definition (residue field of the closed point)">field</th>
+          <th>j-invariant</th>
+          <th class="num" title="discriminant of the CM order, or no">CM</th>
+          <th class="num" title="points on this X₀(N) over this field with this j-invariant">same j</th>
+          <th>source</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</main>
+<script src="assets/app.js?v=7"></script>
+</body>
+</html>

@@ -97,15 +97,15 @@
   // ---------------------------------------------------------------- header / footer
   function chrome() {
     const page = document.body.dataset.page;
-    const nav = [["index.html", "points", "index"], ["levels.html", "levels", "levels"], ["about.html", "about & sources", "about"],
+    const nav = [["index.html", "levels", "levels"], ["points.html", "points", "points"], ["about.html", "about & sources", "about"],
       ["submit.html", "submit a point", "submit"], [REPO, "GitHub", "gh"]];
     document.body.prepend(el("header", { class: "site" }, el("div", { class: "inner" }, [
       el("h1", null, el("a", { href: "index.html" }, ["Isolated quadratic points on ", el("span", null, ["X", el("sub", null, "0"), "(N)"])])),
       el("nav", null, nav.map(([href, label, key]) => el("a", { href, "aria-current": key === page ? "page" : null }, label)))])));
     document.body.append(el("footer", { class: "site" }, [
       el("div", { class: "links" }, [
-        el("a", { href: "index.html" }, "points"), el("span", { class: "sep" }, "·"),
-        el("a", { href: "levels.html" }, "levels"), el("span", { class: "sep" }, "·"),
+        el("a", { href: "index.html" }, "levels"), el("span", { class: "sep" }, "·"),
+        el("a", { href: "points.html" }, "points"), el("span", { class: "sep" }, "·"),
         el("a", { href: "about.html" }, "about & sources"), el("span", { class: "sep" }, "·"),
         el("a", { href: "submit.html" }, "submit"), el("span", { class: "sep" }, "·"),
         el("a", { href: "data/points.json" }, "all points (JSON)"), el("span", { class: "sep" }, "·"),
@@ -144,15 +144,21 @@
     return tr;
   }
 
-  // ---------------------------------------------------------------- index: all points
-  async function renderIndex() {
+  // the counts on the front page and the points page (only the elements a page has)
+  function fillStats(P, L) {
+    const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+    set("stat-points", P.points.length);
+    set("stat-levels", L.levels.length);
+    set("stat-cm", P.points.filter((p) => p.cm !== null).length);
+    set("stat-noncm", P.points.filter((p) => p.cm === null).length);
+    set("stat-generated", P.generated.slice(0, 10));
+  }
+
+  // ---------------------------------------------------------------- points page: all points
+  async function renderPoints() {
     const [P, L, S] = await Promise.all([load("points"), load("levels"), load("sources")]);
     const pts = P.points, sources = S.sources;
-    document.getElementById("stat-points").textContent = pts.length;
-    document.getElementById("stat-levels").textContent = L.levels.length;
-    document.getElementById("stat-cm").textContent = pts.filter((p) => p.cm !== null).length;
-    document.getElementById("stat-noncm").textContent = pts.filter((p) => p.cm === null).length;
-    document.getElementById("stat-generated").textContent = P.generated.slice(0, 10);
+    fillStats(P, L);
     const selN = document.getElementById("f-level"), selF = document.getElementById("f-field"), selC = document.getElementById("f-cm");
     for (const N of [...new Set(pts.map((p) => p.N))].sort((a, b) => a - b)) selN.append(el("option", { value: N }, "N = " + N));
     for (const d of [...new Set(pts.map((p) => p.field.d))].sort((a, b) => a - b)) selF.append(el("option", { value: d }, fieldText(d)));
@@ -170,9 +176,10 @@
     draw();
   }
 
-  // ---------------------------------------------------------------- levels
+    // ---------------------------------------------------------------- front page: the levels
   async function renderLevels() {
-    const [L, S] = await Promise.all([load("levels"), load("sources")]);
+    const [P, L, S] = await Promise.all([load("points"), load("levels"), load("sources")]);
+    fillStats(P, L);
     const tbody = document.querySelector("#levels tbody");
     const hide = document.getElementById("hide-low");
     function draw() {
@@ -206,7 +213,7 @@
     document.title = "X₀(" + N + ") · isolated quadratic points";
     const S0 = S.sources[lv.source] || {};
     const pts = P.points.filter((p) => p.N === N);
-    main.append(el("p", { class: "page-nav" }, [el("a", { href: "levels.html" }, "← all levels")]),
+    main.append(el("p", { class: "page-nav" }, [el("a", { href: "index.html" }, "← all levels")]),
       el("h2", null, ["Isolated quadratic points on ", X0(N)]),
       el("dl", { class: "facts" }, [
         el("dt", null, "genus"), el("dd", null, String(lv.genus)),
@@ -232,7 +239,7 @@
     if (!p) { main.append(el("p", null, "No point with label " + label + ".")); return; }
     document.title = p.label + " · isolated quadratic points on X₀(N)";
     const same = P.points.filter((q) => q.N === p.N && q.field.d === p.field.d && q.j.a === p.j.a && Math.abs(q.j.b) === Math.abs(p.j.b));
-    main.append(el("p", { class: "page-nav" }, [el("a", { href: "index.html" }, "← all points"), el("span", { class: "sep" }, "·"),
+    main.append(el("p", { class: "page-nav" }, [el("a", { href: "points.html" }, "← all points"), el("span", { class: "sep" }, "·"),
       el("a", { href: "level.html?N=" + p.N }, ["all points on ", X0(p.N)])]),
       el("h2", null, ["Point ", el("code", null, p.label), " on ", X0(p.N)]),
       el("dl", { class: "facts" }, [
@@ -287,6 +294,6 @@
 
   chrome();
   const page = document.body.dataset.page;
-  const fn = { index: renderIndex, levels: renderLevels, level: renderLevel, point: renderPoint, about: renderAbout }[page];
+  const fn = { points: renderPoints, levels: renderLevels, level: renderLevel, point: renderPoint, about: renderAbout }[page];
   if (fn) fn().catch((e) => document.querySelector("main").append(el("p", { class: "bad" }, String(e))));
 })();

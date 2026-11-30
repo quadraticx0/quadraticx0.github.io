@@ -6,9 +6,9 @@
   <title>Isolated quadratic points on X₀(N)</title>
   <meta name="description" content="A list of the isolated quadratic points on the modular curves X0(N): their j-invariants, fields of definition, levels and genera, with sources and Magma rechecks.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23172554'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23eef2fb' text-anchor='middle'%3EX%3Ctspan font-size='10' dy='4'%3E0%3C/tspan%3E%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
-<body data-page="index">
+<body data-page="levels">
 <main>
   <section class="hero">
     <p class="lede">The <em>isolated</em> quadratic points on the modular curves <span class="m">X₀(N)</span></p>
@@ -27,34 +27,32 @@
     <span class="muted">data built <span id="stat-generated">…</span></span>
   </div>
 
-  <h2>The points</h2>
-  <p class="wide">One row per quadratic point up to Galois conjugation. The <b>j-invariant</b> is that of the point as printed in the source (its conjugate has the conjugate
-    j-invariant); <b>same j</b> counts the points on the same curve over the same field with the same j-invariant, which differ in the cyclic subgroup. Only the levels listed on the
-    <a href="levels.html">levels page</a> are covered so far (see the <a href="about.html#complete">list of complete levels</a>): a level that is missing there has not been entered yet, which does not mean that it has no isolated quadratic points.</p>
+  <h2>The levels</h2>
+  <p class="wide">The levels <span class="m">N</span> entered so far; the points on all of them are on the <a href="points.html">points page</a>. For each level the isolated quadratic points on <span class="m">X₀(N)</span> are known; the column
+    <b>why</b> says how: <i>finite</i> (the source proves there are only finitely many quadratic points, so all are isolated), <i>families</i> (infinitely many quadratic points;
+    the isolated ones are those outside the hyperelliptic or bielliptic families), <i>genus ≤ 1</i> or <i>genus 2, rank &gt; 0</i> (no isolated quadratic points).
+    See <a href="about.html#isolated">about</a>.</p>
   <div class="controls">
-    <label>level <select id="f-level"><option value="">all</option></select></label>
-    <label>field <select id="f-field"><option value="">all</option></select></label>
-    <label>CM <select id="f-cm"><option value="">all</option><option value="cm">CM only</option><option value="noncm">non-CM only</option></select></label>
-    <span class="muted"><span id="shown">…</span> shown</span>
+    <label><input type="checkbox" id="hide-low" checked> hide the levels of genus ≤ 1 (no isolated quadratic points)</label>
   </div>
   <div class="table-wrap">
-    <table class="data" id="points">
+    <table class="data" id="levels">
       <thead>
         <tr>
-          <th>label</th>
-          <th class="num">N</th>
-          <th class="num" title="genus of X₀(N)">genus</th>
-          <th title="field of definition (residue field of the closed point)">field</th>
-          <th>j-invariant</th>
-          <th class="num" title="discriminant of the CM order, or no">CM</th>
-          <th class="num" title="points on this X₀(N) over this field with this j-invariant">same j</th>
+          <th class="num">curve</th>
+          <th class="num">genus</th>
+          <th class="num" title="quadratic points up to Galois conjugation">points</th>
+          <th class="num">non-CM</th>
+          <th title="why the listed points are exactly the isolated quadratic points">why</th>
+          <th>fields</th>
           <th>source</th>
+          <th title="Magma recheck of the number of points above each (K, j)">recheck</th>
         </tr>
       </thead>
       <tbody></tbody>
     </table>
   </div>
 </main>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=7"></script>
 </body>
 </html>

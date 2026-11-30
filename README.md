@@ -8,7 +8,7 @@ definition, the level N, the genus of X_0(N), its source and the result of a rec
 
 | path | contents |
 |---|---|
-| `index.html`, `levels.html`, `level.html`, `point.html`, `about.html`, `submit.html`, `assets/` | the static site (no build step on GitHub) |
+| `index.html` (front page: the levels), `points.html`, `level.html`, `point.html`, `about.html`, `submit.html`, `assets/` | the static site (no build step on GitHub); `levels.html` only redirects to `index.html` |
 | `data/points/<label>.json` | one file per point (label `N.d.x`: level N, field Q(sqrt(d)), letter x) |
 | `data/levels/<N>.json` | one file per level |
 | `data/verification/<N>.json` | result of the Magma recheck of a level |
