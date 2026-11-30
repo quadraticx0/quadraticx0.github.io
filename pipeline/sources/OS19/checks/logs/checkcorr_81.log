@@ -1,0 +1,16 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+Loading "os19_corr.m"
+MODEL N=81 genus=4 n=27 cpu=1.710
+COMPUTED_EQNS N=81 [
+x_0^2*x_3 - x_0*x_3^2 - x_1^3 - 3*x_2^3 + x_3^3,
+x_0*x_2 - x_1^2 - 2*x_2*x_3
+]
+PRINTED_MODEL_IN_IDEAL N=81 [ true, true ]
+MODEL_IDEALS_EQUAL N=81 true
+PT N=81 P_1 d=-2 on_model=true dropped=0 j_computed=[8000,0] (a,b in a+b*sqrt(d), via direct) j_printed=[8000,0] match=true match_conj=true CM=-8 printedCM=-8
+PT N=81 P_2 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via place) j_printed=[-32768,0] match=true match_conj=true CM=-11 printedCM=-11
+DISTINCT N=81 checked 2 points
+AL N=81 P_1 w_81 -> [ P_1^sigma ]
+AL N=81 P_2 w_81 -> [ P_2^sigma ]
+CHECK_DONE N=81 cpu=3.700

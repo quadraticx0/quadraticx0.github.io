@@ -1,0 +1,12 @@
+Loading "models_and_maps.m"
+GENUS 92 10
+BASESCHEME 92 0 18
+NOTE 92 base point [ 1, 0, 0, -1, 1/4*(r - 1), -1, 1/2*(r + 9), 1/2*(r + 3), 1/2*(r + 3), 1 ]: j evaluated at the conjugate point
+NOTE 92 base point [ 1, 0, 0, -1, 1/4*(r - 1), 1, 1/2*(r + 9), 1/2*(r + 3), 1/2*(r + 3), 1 ]: j evaluated at the conjugate point
+FIBRE 92 -7 -3375 0 8 0 4 6
+ISOLATED 92 -7 -3375 0 4 0
+NOTE 92 base point [ 1, 0, 0, -1, 1/4*(r - 1), -1, 1/2*(r + 9), 1/2*(r + 3), 1/2*(r + 3), 1 ]: j evaluated at the conjugate point
+NOTE 92 base point [ 1, 0, 0, -1, 1/4*(r - 1), 1, 1/2*(r + 9), 1/2*(r + 3), 1/2*(r + 3), 1 ]: j evaluated at the conjugate point
+FIBRE 92 -7 16581375 0 4 0 2 6
+ISOLATED 92 -7 16581375 0 2 0
+DONE 92

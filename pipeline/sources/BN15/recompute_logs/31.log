@@ -1,0 +1,8 @@
+N=31 genus=2 #ratpts=2
+GROUP N=31 order=5
+OTHER N=31 D=[ <1, 2> ]
+QPT N=31 d=-3 x=1/2*(w - 1) y=1/2*(w + 7) xseq=[ -1/2, 1/2 ] yseq=[ 7/2, 1/2 ] xmin=$.1^2 + $.1 + 1 j=1/2*(125*w - 625) jseq=[ -625/2, 125/2 ] cm=0
+QPT N=31 d=-3 x=1/2*(w - 1) y=-2 xseq=[ -1/2, 1/2 ] yseq=[ -2, 0 ] xmin=$.1^2 + $.1 + 1 j=1/2*(-34268314375*w + 108185457875) jseq=[ 108185457875/2, -34268314375/2 ] cm=0
+OTHER N=31 D=[ <1, 2> ]
+TOTAL N=31 quadratic_points=2
+SEARCH_DONE

@@ -1,0 +1,19 @@
+CURVE X0(60)/w15: ainv [ 0, 1, 0, -1, 0 ] conductor 20 cremona 20a2 minimal [ 0, 1, 0, -1, 0 ] rank 0 (exact true) torsion [ 6 ]
+CURVE X0+(79): ainv [ 1, 1, 1, -2, 0 ] conductor 79 cremona 79a1 minimal [ 1, 1, 1, -2, 0 ] rank 1 (exact true) torsion []
+CURVE X0+(83): ainv [ 1, 1, 1, 1, 0 ] conductor 83 cremona 83a1 minimal [ 1, 1, 1, 1, 0 ] rank 1 (exact true) torsion []
+CURVE X0+(89): ainv [ -19, -89, -1, -10, 0 ] conductor 89 cremona 89a1 minimal [ 1, 1, 1, -1, 0 ] rank 1 (exact true) torsion []
+CURVE X0+(101): ainv [ 0, 1, 1, -1, -1 ] conductor 101 cremona 101a1 minimal [ 0, 1, 1, -1, -1 ] rank 1 (exact true) torsion []
+CURVE X0+(131): ainv [ 0, -1, 1, 1, 0 ] conductor 131 cremona 131a1 minimal [ 0, -1, 1, 1, 0 ] rank 1 (exact true) torsion []
+ORDER (1,-1) on X0(60)/w15: 3
+ORDER (-1,1) on X0(60)/w15: 6
+MW [ 1, 1, 1, -2, 0 ]: group [ 0 ] ; generator (0 : -1 : 1) ; Q_C = [ 0, 0 ] ; Q_C = +-generator: true
+MW [ 1, 1, 1, 1, 0 ]: group [ 0 ] ; generator (0 : -1 : 1) ; Q_C = [ 0, 0 ] ; Q_C = +-generator: true
+MW [ -19, -89, -1, -10, 0 ]: group [ 0 ] ; generator (0 : 0 : 1) ; Q_C = [ 0, 0 ] ; Q_C = +-generator: true
+MW [ 0, 1, 1, -1, -1 ]: group [ 0 ] ; generator (-1 : 0 : 1) ; Q_C = [ -1, 0 ] ; Q_C = +-generator: true
+MW [ 0, -1, 1, 1, 0 ]: group [ 0 ] ; generator (0 : 0 : 1) ; Q_C = [ 0, 0 ] ; Q_C = +-generator: true
+CM j=0: true -3
+CM j=54000: true -12
+CM j=-32768: true -11
+CM j=-3375: true -7
+CM j=16581375: true -28
+CM j=-884736: true -19

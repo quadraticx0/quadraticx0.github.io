@@ -1,0 +1,16 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=54 genus=4 n=27 cpu=1.250
+COMPUTED_EQNS N=54 [
+x_0^2*x_2 - x_0*x_2^2 - x_1^3 + x_1^2*x_3 - 3*x_1*x_3^2 + x_2^3 + 3*x_3^3,
+x_0*x_3 - x_1*x_2 + x_2*x_3
+]
+PRINTED_MODEL_IN_IDEAL N=54 [ true, true ]
+MODEL_IDEALS_EQUAL N=54 true
+PT N=54 P_1 d=-2 on_model=true dropped=0 j_computed=[8000,0] (a,b in a+b*sqrt(d), via direct) j_printed=[8000,0] match=true match_conj=true CM=-8 printedCM=-8
+DISTINCT N=54 checked 1 points
+AL N=54 P_1 w_2 -> [ P_1 ]
+AL N=54 P_1 w_27 -> [ P_1^sigma ]
+AL N=54 P_1 w_54 -> [ P_1^sigma ]
+CHECK_DONE N=54 cpu=1.260
+N=54 wall=1.68 s

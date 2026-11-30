@@ -1,0 +1,9 @@
+source	N	genus	finite	families	n_isolated	reason	ref
+Box21	37	2	no	hyp:nonAL;ell:w_37:37.a1:1	0	genus 2 with rk J_0(37)(Q) = 1 (Prop. 5.3), so W_2 = Pic^2 and every quadratic point is AV-parametrized; the hyperelliptic involution is not Atkin-Lehner	arXiv v3 Sec. 5, Prop. 5.3 and 5.4
+Box21	43	3	no	ell:w_43:43.a1:1	4	w_43 is the only Atkin-Lehner involution, X_0(43) is not hyperelliptic and X_0(43)/w_43 = 43.a1 has rank 1; the isolated points are the exceptional points of the table (all quadratic points not coming from X_0(43)^+(Q))	arXiv v3: Thm 1.1 and table in Sec. 4.1
+Box21	53	4	no	ell:w_53:53.a1:1	0	every quadratic point comes from X_0(53)^+(Q) = 53.a1 (rank 1), so none is isolated	arXiv v3: Thm 1.1 and Sec. 4.2
+Box21	57	5	yes	-	12	Box proves that X_0(57) has exactly twelve quadratic points, so all of them are isolated	arXiv v3: Thm 1.1 and table in Sec. 4.4
+Box21	61	4	no	ell:w_61:61.a1:1	0	every quadratic point comes from X_0(61)^+(Q) = 61.a1 (rank 1), so none is isolated	arXiv v3: Thm 1.1 and Sec. 4.3
+Box21	65	5	no	ell:w_65:65.a1:1	0	every quadratic point comes from X_0(65)/w_65 = 65.a1 (rank 1) (X_0(65)/w_5 and X_0(65)/w_13 have genus 3), so none is isolated	arXiv v3: Thm 1.1 and Sec. 4.5
+Box21	67	5	yes	-	8	X_0(67) has finitely many quadratic points (X_0(67)^+ has genus 2 and 10 rational points), all listed in the table, so all are isolated	arXiv v3: Thm 1.1 and table in Sec. 4.6
+Box21	73	5	yes	-	11	X_0(73) has finitely many quadratic points (X_0(73)^+ has genus 2 and 10 rational points), all listed in the table, so all are isolated	arXiv v3: Thm 1.1 and table in Sec. 4.7

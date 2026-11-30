@@ -1,0 +1,7 @@
+Loading "models_and_maps.m"
+GENUS 54 4
+BASESCHEME 54 0 6
+NOTE 54 base point [ 0, 0, 1/2*r, 1 ]: j evaluated at the conjugate point
+FIBRE 54 -2 8000 0 2 0 1 2
+ISOLATED 54 -2 8000 0 1 0
+DONE 54

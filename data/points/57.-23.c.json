@@ -1,0 +1,38 @@
+{
+ "label": "57.-23.c",
+ "N": 57,
+ "genus": 5,
+ "field": {
+  "d": -23,
+  "disc": -23,
+  "lmfdb": "2.0.23.1",
+  "display": "Q(√-23)"
+ },
+ "j": {
+  "a": "-1008947/16",
+  "b": "201439/16",
+  "display": "(201439√−23 − 1008947)/16"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Box21",
+   "where": "X_0(57), $P_2$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/57.log"
+ },
+ "corrections": [
+  {
+   "column": "j",
+   "printed": "(402878θ + 2212325)/32, θ² = −23",
+   "note": "The table for X_0(57) in [Box21] prints j = (402878θ + 2212325)/32 (θ² = −23) for P_2. No point of X_0(57) over Q(√−23) has this j-invariant (Φ_3(j, Y) and Φ_19(j, Y) have no root there); the j-map at the printed coordinates gives (201439√−23 − 1008947)/16, which is also the 3-isogenous j-invariant of P_1, as w_3(P_1) = P_2."
+  }
+ ]
+}

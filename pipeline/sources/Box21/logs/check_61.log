@@ -1,0 +1,12 @@
+Loading "github_src/quadraticpoints/ozmansiksek.m"
+Loading "points_paper.m"
+MODEL N=61 modeqns_time=384.830 genus=4
+MODEL N=61 computed_equations=[
+x_0^2*x_3 + x_0*x_1*x_3 - 2*x_0*x_3^2 - 2*x_1^3 - 6*x_1^2*x_2 + 5*x_1^2*x_3 - 5*x_1*x_2^2 + 4*x_1*x_2*x_3 - 6*x_2^3 + 14*x_2^2*x_3 - 11*x_2*x_3^2 + 4*x_3^3,
+x_0*x_2 - x_1^2 - x_1*x_2 - 2*x_2^2 + 2*x_2*x_3 - x_3^2
+]
+MODEL N=61 printed_equations_define_same_curve=true
+QUOTIENT N=61 w_61 genus_of_quotient=1
+POINT N=61 P_gen d=-3 on_model=true j_computed=[54000] (function field (base locus)) j_equals_printed=false same_minpoly_as_printed=false CM_computed=-12 CM_printed=?
+AL N=61 P_gen [ w_61:P^sigma ] Qcurve_printed=?
+DONE N=61 total_time=384.890

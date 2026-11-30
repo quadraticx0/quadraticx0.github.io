@@ -1,0 +1,15 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=38 genus=4 n=19 cpu=2.110
+COMPUTED_EQNS N=38 [
+x_0^2*x_3 + x_0*x_3^2 - x_1^3 + 3*x_1^2*x_2 + 2*x_1^2*x_3 - 3*x_1*x_2^2 - 4*x_1*x_2*x_3 - 2*x_1*x_3^2 + x_2^3 + 2*x_2^2*x_3 + 2*x_2*x_3^2 + x_3^3,
+x_0*x_2 - x_1^2 - x_1*x_3 - x_2^2 - x_2*x_3 - x_3^2
+]
+PRINTED_MODEL_IN_IDEAL N=38 [ true, true ]
+MODEL_IDEALS_EQUAL N=38 true
+PT N=38 P_1 d=-3 NOT_ON_MODEL values=[ K.1, -1 ]
+PT N=38 P_2 d=-3 NOT_ON_MODEL values=[ 0, K.1 - 1 ]
+PT N=38 P_3 d=-2 NOT_ON_MODEL values=[ 1/27*(11*K.1 + 13), 1/9*(4*K.1 - 10) ]
+DISTINCT N=38 checked 0 points
+CHECK_DONE N=38 cpu=2.120
+N=38 wall=2.27 s

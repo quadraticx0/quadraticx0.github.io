@@ -27,12 +27,5 @@
   "status": "verified",
   "note": "1 point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
   "log": "pipeline/logs/99.log"
- },
- "corrections": [
-  {
-   "column": "j_printed",
-   "printed": "-32678",
-   "note": "The table for X_0(99) in [NN26] prints j = −32678, a misprint: that j-invariant has no CM, while the CM discriminant −11 printed in the same row belongs to j = −32768. The Magma recheck finds exactly one point of X_0(99) over Q(√−11) with j = −32768 and none with j = −32678."
-  }
- ]
+ }
 }

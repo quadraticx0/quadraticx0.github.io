@@ -1,0 +1,31 @@
+{
+ "label": "45.13.a",
+ "N": 45,
+ "genus": 3,
+ "field": {
+  "d": 13,
+  "disc": 13,
+  "lmfdb": "2.2.13.1",
+  "display": "Q(√13)"
+ },
+ "j": {
+  "a": "-1664219/4",
+  "b": "461373/4",
+  "display": "(461373√13 − 1664219)/4"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(45), $P_4$, Table 8.5 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/45.log"
+ }
+}

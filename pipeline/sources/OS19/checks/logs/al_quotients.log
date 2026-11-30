@@ -1,0 +1,61 @@
+ALQ N=34 g=3 w_2 quotient_genus=1 matches(by a_p, p!|N)=[ <17, "17a1", 0>, <17, "17a2", 0>, <17, "17a3", 0>, <17, "17a4", 0> ]
+ALQ N=34 g=3 w_17 quotient_genus=1 matches(by a_p, p!|N)=[ <34, "34a1", 0>, <34, "34a2", 0>, <34, "34a3", 0>, <34, "34a4", 0> ]
+ALQ N=34 g=3 w_34 quotient_genus=1 matches(by a_p, p!|N)=[ <17, "17a1", 0>, <17, "17a2", 0>, <17, "17a3", 0>, <17, "17a4", 0> ]
+JRANK N=34 factors=[ <1, 34, 1/6>, <1, 34, 1/4>, <1, 34, 1/4> ]
+ALQ N=38 g=4 w_2 quotient_genus=2 
+ALQ N=38 g=4 w_19 quotient_genus=1 matches(by a_p, p!|N)=[ <38, "38b1", 0>, <38, "38b2", 0> ]
+ALQ N=38 g=4 w_38 quotient_genus=1 matches(by a_p, p!|N)=[ <19, "19a1", 0>, <19, "19a2", 0>, <19, "19a3", 0> ]
+JRANK N=38 factors=[ <1, 38, 1/3>, <1, 38, 1/5>, <1, 38, 1/3>, <1, 38, 1/3> ]
+ALQ N=42 g=5 w_2 quotient_genus=3 
+ALQ N=42 g=5 w_3 quotient_genus=2 
+ALQ N=42 g=5 w_6 quotient_genus=2 
+ALQ N=42 g=5 w_7 quotient_genus=3 
+ALQ N=42 g=5 w_14 quotient_genus=1 matches(by a_p, p!|N)=[ <21, "21a1", 0>, <21, "21a2", 0>, <21, "21a3", 0>, <21, "21a4", 0>, <21, "21a5", 0>, <21, "21a6", 0> ]
+ALQ N=42 g=5 w_21 quotient_genus=2 
+ALQ N=42 g=5 w_42 quotient_genus=2 
+JRANK N=42 factors=[ <1, 42, 1/4>, <1, 42, 1/8>, <1, 42, 1/8>, <1, 42, 1/6>, <1, 42, 1/6> ]
+ALQ N=44 g=4 w_4 quotient_genus=2 
+ALQ N=44 g=4 w_11 quotient_genus=1 matches(by a_p, p!|N)=[ <44, "44a1", 0>, <44, "44a2", 0> ]
+ALQ N=44 g=4 w_44 quotient_genus=1 matches(by a_p, p!|N)=[ <11, "11a1", 0>, <11, "11a2", 0>, <11, "11a3", 0> ]
+JRANK N=44 factors=[ <1, 44, 1/3>, <1, 44, 1/5>, <1, 44, 1/5>, <1, 44, 1/5> ]
+ALQ N=45 g=3 w_5 quotient_genus=1 matches(by a_p, p!|N)=[ <45, "45a1", 0>, <45, "45a2", 0>, <45, "45a3", 0>, <45, "45a4", 0>, <45, "45a5", 0>, <45, "45a6", 0>, <45, "45a7", 0>, <45, "45a8", 0> ]
+ALQ N=45 g=3 w_9 quotient_genus=1 matches(by a_p, p!|N)=[ <15, "15a1", 0>, <15, "15a2", 0>, <15, "15a3", 0>, <15, "15a4", 0>, <15, "15a5", 0>, <15, "15a6", 0>, <15, "15a7", 0>, <15, "15a8", 0> ]
+ALQ N=45 g=3 w_45 quotient_genus=1 matches(by a_p, p!|N)=[ <15, "15a1", 0>, <15, "15a2", 0>, <15, "15a3", 0>, <15, "15a4", 0>, <15, "15a5", 0>, <15, "15a6", 0>, <15, "15a7", 0>, <15, "15a8", 0> ]
+JRANK N=45 factors=[ <1, 45, 1/2>, <1, 45, 1/8>, <1, 45, 1/8> ]
+ALQ N=51 g=5 w_3 quotient_genus=3 
+ALQ N=51 g=5 w_17 quotient_genus=1 matches(by a_p, p!|N)=[ <51, "51a1", 0>, <51, "51a2", 0> ]
+ALQ N=51 g=5 w_51 quotient_genus=1 matches(by a_p, p!|N)=[ <17, "17a1", 0>, <17, "17a2", 0>, <17, "17a3", 0>, <17, "17a4", 0> ]
+JRANK N=51 factors=[ <1, 51, 1/3>, <2, 51, 1/8>, <1, 51, 1/4>, <1, 51, 1/4> ]
+ALQ N=52 g=5 w_4 quotient_genus=2 
+ALQ N=52 g=5 w_13 quotient_genus=3 
+ALQ N=52 g=5 w_52 quotient_genus=2 
+JRANK N=52 factors=[ <1, 52, 1/2>, <1, 52, 1/3>, <1, 52, 1/3>, <1, 52, 1/7>, <1, 52, 1/7> ]
+ALQ N=54 g=4 w_2 quotient_genus=2 
+ALQ N=54 g=4 w_27 quotient_genus=1 matches(by a_p, p!|N)=[ <54, "54b1", 0>, <54, "54b2", 0>, <54, "54b3", 0> ]
+ALQ N=54 g=4 w_54 quotient_genus=1 matches(by a_p, p!|N)=[ <27, "27a1", 0>, <27, "27a2", 0>, <27, "27a3", 0>, <27, "27a4", 0> ]
+JRANK N=54 factors=[ <1, 54, 1/3>, <1, 54, 1/3>, <1, 54, 1/3>, <1, 54, 1/3> ]
+ALQ N=55 g=5 w_5 quotient_genus=3 
+ALQ N=55 g=5 w_11 quotient_genus=1 matches(by a_p, p!|N)=[ <55, "55a1", 0>, <55, "55a2", 0>, <55, "55a3", 0>, <55, "55a4", 0> ]
+ALQ N=55 g=5 w_55 quotient_genus=1 matches(by a_p, p!|N)=[ <11, "11a1", 0>, <11, "11a2", 0>, <11, "11a3", 0> ]
+JRANK N=55 factors=[ <1, 55, 1/4>, <2, 55, 1/4>, <1, 55, 1/5>, <1, 55, 1/5> ]
+ALQ N=56 g=5 w_7 quotient_genus=1 matches(by a_p, p!|N)=[ <56, "56a1", 0>, <56, "56a2", 0>, <56, "56a3", 0>, <56, "56a4", 0> ]
+ALQ N=56 g=5 w_8 quotient_genus=3 
+ALQ N=56 g=5 w_56 quotient_genus=1 matches(by a_p, p!|N)=[ <14, "14a1", 0>, <14, "14a2", 0>, <14, "14a3", 0>, <14, "14a4", 0>, <14, "14a5", 0>, <14, "14a6", 0> ]
+JRANK N=56 factors=[ <1, 56, 1/2>, <1, 56, 1/4>, <1, 56, 1/6>, <1, 56, 1/6>, <1, 56, 1/6> ]
+ALQ N=63 g=5 w_7 quotient_genus=3 
+ALQ N=63 g=5 w_9 quotient_genus=3 
+ALQ N=63 g=5 w_63 quotient_genus=1 matches(by a_p, p!|N)=[ <21, "21a1", 0>, <21, "21a2", 0>, <21, "21a3", 0>, <21, "21a4", 0>, <21, "21a5", 0>, <21, "21a6", 0> ]
+JRANK N=63 factors=[ <1, 63, 1/2>, <2, 63, 1/6>, <1, 63, 1/8>, <1, 63, 1/8> ]
+ALQ N=64 g=3 w_64 quotient_genus=1 matches(by a_p, p!|N)=[ <32, "32a1", 0>, <32, "32a2", 0>, <32, "32a3", 0>, <32, "32a4", 0> ]
+JRANK N=64 factors=[ <1, 64, 1/4>, <1, 64, 1/4>, <1, 64, 1/4> ]
+ALQ N=72 g=5 w_8 quotient_genus=2 
+ALQ N=72 g=5 w_9 quotient_genus=3 
+ALQ N=72 g=5 w_72 quotient_genus=2 
+JRANK N=72 factors=[ <1, 72, 1/2>, <1, 72, 1/6>, <1, 72, 1/6>, <1, 72, 1/8>, <1, 72, 1/8> ]
+ALQ N=75 g=5 w_3 quotient_genus=3 
+ALQ N=75 g=5 w_25 quotient_genus=3 
+ALQ N=75 g=5 w_75 quotient_genus=1 matches(by a_p, p!|N)=[ <15, "15a1", 0>, <15, "15a2", 0>, <15, "15a3", 0>, <15, "15a4", 0>, <15, "15a5", 0>, <15, "15a6", 0>, <15, "15a7", 0>, <15, "15a8", 0> ]
+JRANK N=75 factors=[ <1, 75, 1>, <1, 75, 1/2>, <1, 75, 1/5>, <1, 75, 1/8>, <1, 75, 1/8> ]
+ALQ N=81 g=4 w_81 quotient_genus=1 matches(by a_p, p!|N)=[ <27, "27a1", 0>, <27, "27a2", 0>, <27, "27a3", 0>, <27, "27a4", 0> ]
+JRANK N=81 factors=[ <2, 81, 1/3>, <1, 81, 1/3>, <1, 81, 1/3> ]
+ALQ_DONE

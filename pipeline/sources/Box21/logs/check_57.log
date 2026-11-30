@@ -1,0 +1,37 @@
+Loading "github_src/quadraticpoints/ozmansiksek.m"
+Loading "points_paper.m"
+MODEL N=57 modeqns_time=12.470 genus=5
+MODEL N=57 computed_equations=[
+x_0*x_2 - x_1^2 + 2*x_1*x_3 + 2*x_1*x_4 - 2*x_2^2 - 2*x_2*x_3 + 3*x_2*x_4 - x_3^2 - 2*x_3*x_4 - x_4^2,
+x_0*x_3 - x_1*x_2 - 2*x_1*x_4 + 4*x_2*x_3 - 6*x_2*x_4 - x_3^2 + 5*x_3*x_4 - 5*x_4^2,
+x_0*x_4 - x_2^2 + x_2*x_3 - 2*x_2*x_4 - 2*x_4^2
+]
+MODEL N=57 printed_equations_define_same_curve=true
+QUOTIENT N=57 w_3 genus_of_quotient=2
+QUOTIENT N=57 w_19 genus_of_quotient=3
+QUOTIENT N=57 w_57 genus_of_quotient=2
+POINT N=57 P_1 d=-23 on_model=true j_computed=[4021/4 + (343/4)*sqrt(-23)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=NO CM_printed=NO
+AL N=57 P_1 [ w_3:other, w_19:other, w_57:other ] Qcurve_printed=NO
+POINT N=57 P_2 d=-23 on_model=true j_computed=[1/32*(1208634*$.1 + 1809447)] (function field (base locus)) j_equals_printed=false same_minpoly_as_printed=false CM_computed=NO CM_printed=NO
+AL N=57 P_2 [ w_3:other, w_19:other, w_57:other ] Qcurve_printed=NO
+POINT N=57 P_3 d=-23 on_model=true j_computed=[-1518681643605456439979/288230376151711744 + (152503825515346075337/288230376151711744)*sqrt(-23)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=NO CM_printed=NO
+AL N=57 P_3 [ w_3:other, w_19:other, w_57:other ] Qcurve_printed=NO
+POINT N=57 P_4 d=-23 on_model=true j_computed=[-102516814328210867/1048576 + (-56278625425021601/1048576)*sqrt(-23)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=NO CM_printed=NO
+AL N=57 P_4 [ w_3:other, w_19:other, w_57:other ] Qcurve_printed=NO
+POINT N=57 P_5 d=-3 on_model=true j_computed=[-12288000 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-27 CM_printed=-27
+AL N=57 P_5 [ w_3:other, w_19:P^sigma, w_57:other ] Qcurve_printed=w19
+POINT N=57 P_6 d=-3 on_model=true j_computed=[0 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-3 CM_printed=-3
+AL N=57 P_6 [ w_3:other, w_19:P^sigma, w_57:other ] Qcurve_printed=w19
+POINT N=57 P_7 d=-3 on_model=true j_computed=[54000] (function field (base locus)) j_equals_printed=false same_minpoly_as_printed=true CM_computed=-12 CM_printed=-12
+AL N=57 P_7 [ w_3:fixes_P, w_19:P^sigma, w_57:P^sigma ] Qcurve_printed=w19,w57
+POINT N=57 P_8 d=-3 on_model=true j_computed=[0 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-3 CM_printed=-3
+AL N=57 P_8 [ w_3:fixes_P, w_19:P^sigma, w_57:P^sigma ] Qcurve_printed=w19,w57
+POINT N=57 P_9 d=-2 on_model=true j_computed=[8000 + (0)*sqrt(-2)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-8 CM_printed=-8
+AL N=57 P_9 [ w_3:other, w_19:other, w_57:P^sigma ] Qcurve_printed=w57
+POINT N=57 P_10 d=-2 on_model=true j_computed=[8000 + (0)*sqrt(-2)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-8 CM_printed=-8
+AL N=57 P_10 [ w_3:other, w_19:other, w_57:P^sigma ] Qcurve_printed=w57
+POINT N=57 P_11 d=13 on_model=true j_computed=[-12215205167504087643323/2 + (3387888351672962316333/2)*sqrt(13)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=NO CM_printed=NO
+AL N=57 P_11 [ w_3:P^sigma, w_19:other, w_57:other ] Qcurve_printed=w3
+POINT N=57 P_12 d=13 on_model=true j_computed=[-61763/2 + (-17787/2)*sqrt(13)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=NO CM_printed=NO
+AL N=57 P_12 [ w_3:P^sigma, w_19:other, w_57:other ] Qcurve_printed=w3
+DONE N=57 total_time=21.130

@@ -1,0 +1,7 @@
+LEVEL 92, K=Q(sqrt(-7)), j=-3375:
+  deg f2=3, K-roots of f2: 3 ; deg f4=9, K-roots of f4 that are not 2-torsion: 4
+  l=23: deg psi=264, factor degrees over K: [ 11, 11, 242 ] ; #factors of degree (l-1)/2=11: 2  (3.2s)
+LEVEL 92, K=Q(sqrt(-7)), j=16581375:
+  deg f2=3, K-roots of f2: 1 ; deg f4=9, K-roots of f4 that are not 2-torsion: 2
+  l=23: deg psi=264, factor degrees over K: [ 11, 11, 242 ] ; #factors of degree (l-1)/2=11: 2  (7.7s)
+DONE 92

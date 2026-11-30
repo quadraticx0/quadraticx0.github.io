@@ -1,0 +1,8 @@
+CURVE X_0(37)/w_37 ainvs=[ 0, 0, 1, -1, 0 ] conductor=37 Cremona=37a1 rank=1 (proved=true) torsion=[]
+CURVE X_0(37)/(hyp*w_37) ainvs=[ 0, 1, 1, -23, -50 ] conductor=37 Cremona=37b1 rank=0 (proved=true) torsion=[ 3 ]
+CURVE X_0(43)/w_43 ainvs=[ 0, 1, 1, 0, 0 ] conductor=43 Cremona=43a1 rank=1 (proved=true) torsion=[]
+CURVE X_0(53)/w_53 ainvs=[ 1, -1, 1, 0, 0 ] conductor=53 Cremona=53a1 rank=1 (proved=true) torsion=[]
+CURVE X_0(61)/w_61 ainvs=[ 1, 6, 0, 11, 6 ] conductor=61 Cremona=61a1 rank=1 (proved=true) torsion=[]
+CURVE X_0(57)/<w_3,w_19> ainvs=[ 0, -1, 1, -2, 2 ] conductor=57 Cremona=57a1 rank=1 (proved=true) torsion=[]
+CURVE X_0(65)/w_65 ainvs=[ 1, 0, 0, -1, 0 ] conductor=65 Cremona=65a1 rank=1 (proved=true) torsion=[ 2 ]
+DONE

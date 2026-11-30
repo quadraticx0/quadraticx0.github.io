@@ -1,6 +1,1029 @@
 {
- "generated": "2026-11-29T19:26:37Z",
+ "generated": "2026-11-30T10:08:38Z",
  "levels": [
+  {
+   "N": 1,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 2,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 3,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 4,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 5,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 6,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 7,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 8,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 9,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 10,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 11,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 12,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 13,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 14,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 15,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 16,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 17,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 18,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 19,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 20,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 21,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 22,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(22) → X_0(22)/w11 ≅ ℙ¹",
+   "note": "The published version of [BN15] misses the points P_13–P_16 over Q(√−2); they were added in arXiv v6. The site follows arXiv v7.",
+   "n_points": 16,
+   "n_noncm": 14,
+   "fields": [
+    -2,
+    -7,
+    33,
+    -47
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 23,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(23) → X_0(23)/w23 ≅ ℙ¹",
+   "note": "The published Table 2 of [BN15] lists three more points (P_5, P_6, P_9 there). They have rational x-coordinate, so they are fibres of the hyperelliptic map and not isolated; they were removed in arXiv v4. The site follows arXiv v7, whose numbering differs.",
+   "n_points": 8,
+   "n_noncm": 8,
+   "fields": [
+    -5,
+    -7,
+    -11,
+    -15
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 24,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 25,
+   "genus": 0,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 26,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(26) → X_0(26)/w26 ≅ ℙ¹",
+   "note": "The published version of [BN15] misses the points P_11 and P_12 over Q(i); they were added in arXiv v6. The site follows arXiv v7.",
+   "n_points": 12,
+   "n_noncm": 8,
+   "fields": [
+    -1,
+    -3,
+    -11,
+    -23
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 27,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 28,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(28) → X_0(28)/w7 ≅ ℙ¹",
+   "note": "",
+   "n_points": 17,
+   "n_noncm": 12,
+   "fields": [
+    -3,
+    -7,
+    -23
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 29,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(29) → X_0(29)/w29 ≅ ℙ¹",
+   "note": "The published Table 5 of [BN15] prints P_2 with y = w − 1, which is not on the curve; arXiv v7 has y = −1.",
+   "n_points": 4,
+   "n_noncm": 4,
+   "fields": [
+    -1,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 30,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(30) → X_0(30)/w15 ≅ ℙ¹",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 4,
+   "fields": [
+    5,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 31,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(31) → X_0(31)/w31 ≅ ℙ¹",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 2,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 32,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 33,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(33) → X_0(33)/w11 ≅ ℙ¹",
+   "note": "",
+   "n_points": 11,
+   "n_noncm": 8,
+   "fields": [
+    -2,
+    -7,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 34,
+   "genus": 3,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 2,
+   "fields": [
+    -1,
+    -2,
+    -15
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 35,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(35) → X_0(35)/w35 ≅ ℙ¹",
+   "note": "",
+   "n_points": 1,
+   "n_noncm": 0,
+   "fields": [
+    5
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 36,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 37,
+   "genus": 2,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "rank",
+   "families": [
+    "hyp",
+    "w37"
+   ],
+   "families_text": "the fibres of the hyperelliptic map (the hyperelliptic involution is not an Atkin–Lehner involution); the pullbacks of the rational points of X_0(37)/w37, the elliptic curve 37.a1 of rank 1",
+   "note": "[Box21] lists quadratic points on X_0(37) (P_1 over Q(√−3), with j = −12288000, and R over Q(√37)), but none of them is isolated: X_0(37) has genus 2 and J_0(37)(Q) has rank 1.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 38,
+   "genus": 4,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "The coordinates printed for P_1, P_2, P_3 in [OS19] are not on the model; their field, j-invariant and CM discriminant are correct.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 39,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(39) → X_0(39)/w39 ≅ ℙ¹",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 2,
+   "fields": [
+    -3,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 40,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map (the hyperelliptic involution is not an Atkin–Lehner involution)",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 41,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(41) → X_0(41)/w41 ≅ ℙ¹",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 2,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 42,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 43,
+   "genus": 3,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w43"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(43)/w43, the elliptic curve 43.a1 of rank 1",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 4,
+   "fields": [
+    -71,
+    -131
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 44,
+   "genus": 4,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 45,
+   "genus": 3,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 4,
+   "fields": [
+    -11,
+    13,
+    -39
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 46,
+   "genus": 5,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(46) → X_0(46)/w23 ≅ ℙ¹",
+   "note": "The published Table 13 of [BN15] says that X_0(46) has no exceptional quadratic points; arXiv v6 adds P_1 and P_2 over Q(√−7). The site follows arXiv v7.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 47,
+   "genus": 4,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(47) → X_0(47)/w47 ≅ ℙ¹",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 48,
+   "genus": 3,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map (the hyperelliptic involution is not an Atkin–Lehner involution)",
+   "note": "Table 15 of [BN15] (every version) lists two points over Q(i) with CM discriminant −16. They are the two cusps of X_0(48) defined over Q(i): Magma's cusp places of X_0(48) are exactly these points, and the 3-division polynomial of an elliptic curve with j = 287496 is irreducible over Q(i), so no such curve has a cyclic 48-isogeny over Q(i); the Magma recheck finds no point of X_0(48) over Q(i) with j = 287496 (pipeline/logs/48_check.log). So X_0(48) has no isolated quadratic points.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 49,
+   "genus": 1,
+   "source": "genus01",
+   "complete": true,
+   "isolation": "genus",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 50,
+   "genus": 2,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(50) → X_0(50)/w50 ≅ ℙ¹",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 4,
+   "fields": [
+    -1,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 51,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "The first coordinate of P_2 in [OS19] is printed as (1−θ)/9 and should be (5−θ)/9; field, j-invariant and CM are correct.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    17
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 52,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 53,
+   "genus": 4,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w53"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(53)/w53, the elliptic curve 53.a1 of rank 1",
+   "note": "The model of X_0(53) printed in arXiv v3 of [Box21] has two misprinted coefficients (v1 and v2 have it right). X_0(53) has no isolated quadratic points.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 54,
+   "genus": 4,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 1,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 55,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 5,
+   "n_noncm": 2,
+   "fields": [
+    -11,
+    -19,
+    -159
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 56,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 57,
+   "genus": 5,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "In [Box21] the j-invariant of P_2 is misprinted (see the point).",
+   "n_points": 12,
+   "n_noncm": 6,
+   "fields": [
+    -2,
+    -3,
+    13,
+    -23
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
   {
    "N": 58,
    "genus": 6,
@@ -9,6 +1032,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -23,6 +1047,128 @@
    }
   },
   {
+   "N": 59,
+   "genus": 5,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(59) → X_0(59)/w59 ≅ ℙ¹",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 60,
+   "genus": 7,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 61,
+   "genus": 4,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w61"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(61)/w61, the elliptic curve 61.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 62,
+   "genus": 7,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 63,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 64,
+   "genus": 3,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 65,
+   "genus": 5,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w65"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(65)/w65, the elliptic curve 65.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
    "N": 66,
    "genus": 9,
    "source": "NN26",
@@ -30,10 +1176,35 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
     -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 67,
+   "genus": 5,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "The model printed for X_0(67) in [Box21] is a copy of the model of X_0(57); the points are correct.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -7,
+    -11,
+    -43
    ],
    "verification": {
     "status": "verified",
@@ -49,10 +1220,31 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 3,
    "n_noncm": 0,
    "fields": [
     -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 69,
+   "genus": 7,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -11
    ],
    "verification": {
     "status": "verified",
@@ -68,10 +1260,67 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
    "verification": null
+  },
+  {
+   "N": 71,
+   "genus": 6,
+   "source": "BN15",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "hyp"
+   ],
+   "families_text": "the fibres of the hyperelliptic map X_0(71) → X_0(71)/w71 ≅ ℙ¹",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 72,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 73,
+   "genus": 5,
+   "source": "Box21",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "In [Box21] the field of P_10 is misprinted as Q(i) (see the point), and a coordinate of P_8 is misprinted (1/55 for 1/52; the j-invariant is unaffected).",
+   "n_points": 11,
+   "n_noncm": 3,
+   "fields": [
+    -1,
+    -2,
+    -3,
+    -19,
+    -31,
+    -67,
+    -127
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
   },
   {
    "N": 74,
@@ -81,6 +1330,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 10,
    "n_noncm": 0,
    "fields": [
@@ -96,6 +1346,27 @@
    }
   },
   {
+   "N": 75,
+   "genus": 5,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "In [OS19], P_1 has a misprinted fourth coordinate and P_2, P_3 a misprinted j-invariant (see the points).",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    5,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
    "N": 76,
    "genus": 8,
    "source": "AKMNOV24",
@@ -103,10 +1374,32 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
     -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 77,
+   "genus": 7,
+   "source": "Bal21",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7,
+    -19
    ],
    "verification": {
     "status": "verified",
@@ -122,6 +1415,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -134,6 +1428,22 @@
    }
   },
   {
+   "N": 79,
+   "genus": 6,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w79"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(79)/w79, the elliptic curve 79.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
    "N": 80,
    "genus": 7,
    "source": "AKMNOV24",
@@ -141,10 +1451,32 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
    "verification": null
+  },
+  {
+   "N": 81,
+   "genus": 4,
+   "source": "OS19",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "The coordinates of P_1 in [OS19] have an empty slot and (θ−1)/2 where (θ−2)/2 is meant; field, j-invariant and CM are correct.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
   },
   {
    "N": 82,
@@ -154,6 +1486,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 4,
    "n_noncm": 0,
    "fields": [
@@ -167,6 +1500,22 @@
    }
   },
   {
+   "N": 83,
+   "genus": 7,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w83"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(83)/w83, the elliptic curve 83.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
    "N": 84,
    "genus": 11,
    "source": "NN26",
@@ -174,6 +1523,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -193,6 +1543,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 6,
    "n_noncm": 0,
    "fields": [
@@ -213,6 +1564,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [
@@ -234,6 +1586,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -247,6 +1600,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -259,6 +1613,22 @@
    }
   },
   {
+   "N": 89,
+   "genus": 7,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w89"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(89)/w89, the elliptic curve 89.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
    "N": 90,
    "genus": 11,
    "source": "NN26",
@@ -266,10 +1636,53 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
    "verification": null
+  },
+  {
+   "N": 91,
+   "genus": 7,
+   "source": "Vuk22",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "[Vuk22] proves that the quadratic points on X_0(91) are the pair fixed by w_91 (the CM point P, which it prints) and the 8 pullbacks of the rational points of X_0^+(91), determined by Balakrishnan, Besser, Bianchi and Müller (Israel J. Math. 243 (2021), Example 7.1); it prints only P. The other 8 points are taken from Galbraith's table of the rational points of X_0^+(91) [Gal02, Section 9].",
+   "n_points": 9,
+   "n_noncm": 2,
+   "fields": [
+    -3,
+    13,
+    -87
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 92,
+   "genus": 10,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
   },
   {
    "N": 93,
@@ -279,11 +1692,46 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 6,
    "n_noncm": 0,
    "fields": [
     -3,
     -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
+   "N": 94,
+   "genus": 11,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 95,
+   "genus": 9,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 1,
+   "n_noncm": 0,
+   "fields": [
+    -19
    ],
    "verification": {
     "status": "verified",
@@ -299,6 +1747,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],
@@ -312,6 +1761,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 9,
    "n_noncm": 0,
    "fields": [
@@ -336,6 +1786,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 2,
    "n_noncm": 0,
    "fields": [
@@ -355,6 +1806,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 4,
    "n_noncm": 0,
    "fields": [
@@ -376,6 +1828,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 3,
    "n_noncm": 0,
    "fields": [
@@ -388,6 +1841,22 @@
    }
   },
   {
+   "N": 101,
+   "genus": 8,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w101"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(101)/w101, the elliptic curve 101.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
    "N": 103,
    "genus": 8,
    "source": "AKMNOV24",
@@ -395,6 +1864,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 7,
    "n_noncm": 1,
    "fields": [
@@ -418,6 +1888,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 5,
    "n_noncm": 0,
    "fields": [
@@ -440,6 +1911,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 8,
    "n_noncm": 0,
    "fields": [
@@ -462,6 +1934,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [
@@ -478,6 +1951,26 @@
    }
   },
   {
+   "N": 119,
+   "genus": 11,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
    "N": 121,
    "genus": 6,
    "source": "AKMNOV24",
@@ -485,6 +1978,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 5,
    "n_noncm": 0,
    "fields": [
@@ -500,6 +1994,29 @@
    }
   },
   {
+   "N": 125,
+   "genus": 8,
+   "source": "BNP24",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "arXiv v2 of [BNP24] has the wrong sign in the rational part of the j-invariant of the point over Q(√509); arXiv v3 (the final version) and [Gal02, Section 10], where the point already appears, have the sign used here.",
+   "n_points": 5,
+   "n_noncm": 1,
+   "fields": [
+    -1,
+    -11,
+    -19,
+    509
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
+    "date": "2026-11-29"
+   }
+  },
+  {
    "N": 127,
    "genus": 10,
    "source": "AKMNOV24",
@@ -507,6 +2024,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
+   "note": "",
    "n_points": 7,
    "n_noncm": 0,
    "fields": [
@@ -520,6 +2038,40 @@
     "note": "Magma V2.30-1, 2026-11-29: the number of closed quadratic points above each (K, j) agrees with the list",
     "date": "2026-11-29"
    }
+  },
+  {
+   "N": 131,
+   "genus": 11,
+   "source": "NV23",
+   "complete": true,
+   "isolation": "families",
+   "families": [
+    "w131"
+   ],
+   "families_text": "the pullbacks of the rational points of X_0(131)/w131, the elliptic curve 131.a1 of rank 1",
+   "note": "",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 169,
+   "genus": 8,
+   "source": "BNP24",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3,
+    -43
+   ],
+   "verification": null
   }
  ]
 }

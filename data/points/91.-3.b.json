@@ -1,0 +1,31 @@
+{
+ "label": "91.-3.b",
+ "N": 91,
+ "genus": 7,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "0",
+  "b": "0",
+  "display": "0"
+ },
+ "cm": -3,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Gal02",
+   "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -3, Section 9, p. 216 (multiplicity 2)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/91.log"
+ }
+}

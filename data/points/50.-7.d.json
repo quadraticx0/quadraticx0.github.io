@@ -1,0 +1,31 @@
+{
+ "label": "50.-7.d",
+ "N": 50,
+ "genus": 2,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "-4132246305732385702977/8120172544",
+  "b": "1893176349653024503587/8120172544",
+  "display": "(1893176349653024503587√−7 − 4132246305732385702977)/8120172544"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "families",
+ "sources": [
+  {
+   "key": "BN15",
+   "where": "X_0(50), $P_6$, Table 16 (published; same in arXiv v7)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/50.log"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "label": "55.-19.b",
+ "N": 55,
+ "genus": 5,
+ "field": {
+  "d": -19,
+  "disc": -19,
+  "lmfdb": "2.0.19.1",
+  "display": "Q(√-19)"
+ },
+ "j": {
+  "a": "-884736",
+  "b": "0",
+  "display": "−884736"
+ },
+ "cm": -19,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(55), $P_3$, Table 8.9 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/55.log"
+ }
+}

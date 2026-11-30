@@ -1,0 +1,11 @@
+PUB23 P5(pub) d=-7 x=0 y=1/2*(w + 1) on=true j=-3375 jseq=[ -3375, 0 ] cm=-7
+PUB23 P6(pub) d=-7 x=2 y=1/2*(5*w + 11) on=true j=16581375 jseq=[ 16581375, 0 ] cm=-28
+PUB23 P9(pub) d=-11 x=1 y=(w+3)/2 on=true j=-32768 jseq=[ -32768, 0 ] cm=-11
+PUB29 P2 (w-1,w-1) on=false ; v7 (w-1,-1) on=true
+N39 P3 y=(1/32)(-21w+7) on=true ; y=(2/3)(-21w+7) on=false
+N26 model (f,h): -2*x^5 + 2*x^4 - 5*x^3 + 2*x^2 - 2*x ; N23 model (f,h): -2*x^5 - 3*x^2 + 2*x - 2
+N48 j(E)=287496 ; 3-division polynomial factorisation over Q(i): [
+<$.1^4 - 22*$.1^2 - 56*$.1 - 121/3, 1>
+]
+N48 4f+h^2 = x^8 + 14*x^4 + 1
+SEARCH_DONE

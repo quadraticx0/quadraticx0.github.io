@@ -1,0 +1,33 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=55 genus=5 n=11 cpu=4.830
+COMPUTED_EQNS N=55 [
+x_0*x_2 - x_1^2 + x_1*x_3 - x_1*x_4 - x_2^2 + 3*x_2*x_3 + x_2*x_4 - 2*x_3^2 - 4*x_4^2,
+x_0*x_3 - x_1*x_2 + 2*x_1*x_3 - 2*x_1*x_4 - 2*x_2^2 + 4*x_2*x_3 + 5*x_2*x_4 - 2*x_3^2 - 4*x_3*x_4 - 3*x_4^2,
+x_0*x_4 - 2*x_1*x_4 - x_2^2 + 2*x_2*x_3 + x_2*x_4 - x_3^2
+]
+PRINTED_MODEL_IN_IDEAL N=55 [ true, true, true ]
+MODEL_IDEALS_EQUAL N=55 true
+PT N=55 P_1 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via direct) j_printed=[-32768,0] match=true match_conj=true CM=-11 printedCM=-11
+PT N=55 P_2 d=-19 on_model=true dropped=0 j_computed=[-884736,0] (a,b in a+b*sqrt(d), via direct) j_printed=[-884736,0] match=true match_conj=true CM=-19 printedCM=-19
+PT N=55 P_3 d=-19 on_model=true dropped=0 j_computed=[-884736,0] (a,b in a+b*sqrt(d), via place) j_printed=[-884736,0] match=true match_conj=true CM=-19 printedCM=-19
+PT N=55 P_4 d=-159 on_model=true dropped=0 j_computed=[-1607809480031/4096,-306924645775/4096] (a,b in a+b*sqrt(d), via direct) j_printed=[-1607809480031/4096,-306924645775/4096] match=true match_conj=false CM=0 printedCM=NO
+PT N=55 P_5 d=-159 on_model=true dropped=0 j_computed=[-214625676177684264671/72057594037927936,2595124295410999055/72057594037927936] (a,b in a+b*sqrt(d), via direct) j_printed=[-214625676177684264671/72057594037927936,2595124295410999055/72057594037927936] match=true match_conj=false CM=0 printedCM=NO
+DISTINCT N=55 checked 5 points
+AL N=55 P_1 w_5 -> [ P_1^sigma ]
+AL N=55 P_1 w_11 -> [ P_1 ]
+AL N=55 P_1 w_55 -> [ P_1^sigma ]
+AL N=55 P_2 w_5 -> [ P_3 ]
+AL N=55 P_2 w_11 -> [ P_3^sigma ]
+AL N=55 P_2 w_55 -> [ P_2^sigma ]
+AL N=55 P_3 w_5 -> [ P_2 ]
+AL N=55 P_3 w_11 -> [ P_2^sigma ]
+AL N=55 P_3 w_55 -> [ P_3^sigma ]
+AL N=55 P_4 w_5 -> [ P_5^sigma ]
+AL N=55 P_4 w_11 -> [ P_4^sigma ]
+AL N=55 P_4 w_55 -> [ P_5 ]
+AL N=55 P_5 w_5 -> [ P_4^sigma ]
+AL N=55 P_5 w_11 -> [ P_5^sigma ]
+AL N=55 P_5 w_55 -> [ P_4 ]
+CHECK_DONE N=55 cpu=5.170
+N=55 wall=6.13 s

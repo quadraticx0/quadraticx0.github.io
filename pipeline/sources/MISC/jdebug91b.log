@@ -1,0 +1,4 @@
+SIGN 2^14 rational_part=+270483906936119115236875: #K-roots Phi7=0 Phi13=0; 7-then-13 reaches conj=false; 13-then-7 reaches conj=false
+SIGN 2^14 rational_part=-270483906936119115236875: #K-roots Phi7=0 Phi13=0; 7-then-13 reaches conj=false; 13-then-7 reaches conj=false
+SIGN 2^92 rational_part=+8366877442964720618049886816125: #K-roots Phi7=1 Phi13=1; 7-then-13 reaches conj=true; 13-then-7 reaches conj=true
+SIGN 2^92 rational_part=-8366877442964720618049886816125: #K-roots Phi7=0 Phi13=0; 7-then-13 reaches conj=false; 13-then-7 reaches conj=false

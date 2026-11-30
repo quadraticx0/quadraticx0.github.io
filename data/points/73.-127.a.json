@@ -1,0 +1,31 @@
+{
+ "label": "73.-127.a",
+ "N": 73,
+ "genus": 5,
+ "field": {
+  "d": -127,
+  "disc": -127,
+  "lmfdb": "2.0.127.1",
+  "display": "Q(√-127)"
+ },
+ "j": {
+  "a": "81450017206599109708140525/18889465931478580854784",
+  "b": "14758692270140155157349165/18889465931478580854784",
+  "display": "(14758692270140155157349165√−127 + 81450017206599109708140525)/18889465931478580854784"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Box21",
+   "where": "X_0(73), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/73.log"
+ }
+}

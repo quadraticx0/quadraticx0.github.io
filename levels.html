@@ -11,8 +11,13 @@
 <body data-page="levels">
 <main>
   <h2>Levels</h2>
-  <p>The levels <span class="m">N</span> for which all quadratic points on <span class="m">X₀(N)</span> have been determined and entered here. On each of these curves there are
-    only finitely many quadratic points, so all of them are isolated. A level with 0 points has no non-cuspidal quadratic points at all.</p>
+  <p class="wide">The levels <span class="m">N</span> entered so far. For each of them the isolated quadratic points on <span class="m">X₀(N)</span> are known; the column
+    <b>why</b> says how: <i>finite</i> (the source proves there are only finitely many quadratic points, so all are isolated), <i>families</i> (infinitely many quadratic points;
+    the isolated ones are those outside the hyperelliptic or bielliptic families), <i>genus ≤ 1</i> or <i>genus 2, rank &gt; 0</i> (no isolated quadratic points).
+    See <a href="about.html#isolated">about</a>.</p>
+  <div class="controls">
+    <label><input type="checkbox" id="hide-low" checked> hide the levels of genus ≤ 1 (no isolated quadratic points)</label>
+  </div>
   <div class="table-wrap">
     <table class="data" id="levels">
       <thead>
@@ -21,6 +26,7 @@
           <th class="num">genus</th>
           <th class="num" title="quadratic points up to Galois conjugation">points</th>
           <th class="num">non-CM</th>
+          <th title="why the listed points are exactly the isolated quadratic points">why</th>
           <th>fields</th>
           <th>source</th>
           <th title="Magma recheck of the number of points above each (K, j)">recheck</th>
@@ -30,6 +36,6 @@
     </table>
   </div>
 </main>
-<script src="assets/app.js?v=3"></script>
+<script src="assets/app.js?v=6"></script>
 </body>
 </html>

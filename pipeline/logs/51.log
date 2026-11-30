@@ -1,0 +1,9 @@
+Loading "models_and_maps.m"
+GENUS 51 5
+BASESCHEME 51 0 8
+FIBRE 51 -2 8000 0 4 0 2 0
+ISOLATED 51 -2 8000 0 2 0
+NOTE 51 base point [ 2/17*r, -1/17*r, 1/17*r, 1, 0 ]: j evaluated at the conjugate point
+FIBRE 51 17 -2770550784 -671956992 1 0 1 2
+ISOLATED 51 17 -2770550784 -671956992 1 0
+DONE 51

@@ -41,22 +41,30 @@
     points if and only if it is hyperelliptic, or bielliptic with a degree 2 map to an elliptic curve of positive rank over <span class="m">ℚ</span>. The fibres of the hyperelliptic map, and the
     fibres above rational points of a degree 2 map to an elliptic curve of positive rank, are not isolated. The other quadratic points are: such a point <span class="m">x</span> is not
     ℙ¹-parametrized, as a degree 2 map to <span class="m">ℙ¹</span> on a curve of genus <span class="m">≥ 2</span> is the hyperelliptic map; and it is not AV-parametrized, since a translate of an
-    abelian variety of positive dimension in <span class="m">W₂(C)</span> comes from a degree 2 map to an elliptic curve [HS91]. On <span class="m">X₀(N)</span> with
-    <span class="m">N ≠ 37, 63, 108</span>, every involution is an Atkin–Lehner involution <span class="m">w<sub>d</sub></span>, and a point is a fibre of <span class="m">X₀(N) → X₀(N)/w<sub>d</sub></span> if and only if
-    <span class="m">w<sub>d</sub>(P) = P<sup>σ</sup></span>. The level pages say which maps carry the infinite families; the sources list the quadratic points outside them.</p>
+    abelian variety of positive dimension in <span class="m">W₂(C)</span> comes from a degree 2 map to an elliptic curve [HS91]. A point is a fibre of the quotient map by an involution <span class="m">ι</span> if and only if <span class="m">ι(P) = P<sup>σ</sup></span>. The level pages say which maps carry the infinite families, as determined in the sources, and the sources list the quadratic points outside them.</p>
   <p class="wide"><b>3. Genus 2 and positive rank.</b> If <span class="m">X₀(N)</span> has genus 2 and <span class="m">J₀(N)(ℚ)</span> has positive rank (this happens only for <span class="m">N = 37</span>), then
     <span class="m">W₂ = Pic²</span> contains <span class="m">[x] + J₀(N)</span>, so every quadratic point is AV-parametrized and none is isolated.</p>
   <p class="wide"><b>4. Genus 0 or 1.</b> By Riemann–Roch an effective divisor of degree 2 on a curve of genus <span class="m">≤ 1</span> moves in a pencil, so no quadratic point is isolated.</p>
 
   <h3>Sources and coverage</h3>
-  <p>The levels entered so far are those of Adžaga, Keller, Michaud-Jacobs, Najman, Ozman and Vukorepa [AKMNOV24]
-    (<span class="m">N = 58, 68, 74, 76, 80, 85, 97, 98, 100, 103, 107, 109, 113, 121, 127</span>) and of Najman and Novak [NN26]
-    (<span class="m">N = 66, 70, 78, 82, 84, 86, 87, 88, 90, 96, 99</span>, and <span class="m">N = 93</span>, which is missing from the paper and was done afterwards in the file
-    <code>93.m</code> of its repository). The quadratic points on the other <span class="m">X₀(N)</span> with <span class="m">N ≤ 100</span> were determined earlier by Bruin–Najman,
-    Ozman–Siksek, Box, Najman–Vukorepa and others (see the overview in [AKMNOV24]); they have not been entered yet. A level that is not on the
-    <a href="levels.html">levels page</a> is simply not covered yet.</p>
-  <p>The data were copied from the tables of the papers (from their arXiv sources, by the script <code>pipeline/extract_tex_tables.py</code>; the extracted tables are kept in
-    <code>pipeline/sources/</code>). Where a paper lists one row with a multiplicity <span class="m">m</span>, the site has <span class="m">m</span> points.</p>
+  <p class="wide">All levels <span class="m">N ≤ 100</span> are covered, and a few larger ones. The sources are:</p>
+  <ul>
+    <li>Bruin and Najman [BN15]: the hyperelliptic <span class="m">X₀(N)</span> with <span class="m">rk J₀(N)(ℚ) = 0</span>, <span class="m">N = 22, 23, 26, 28, 29, 30, 31, 33, 35, 39, 40, 41,
+      46, 47, 48, 50, 59, 71</span> (the tables of arXiv v7, which correct the published ones);</li>
+    <li>Ozman and Siksek [OS19]: the non-hyperelliptic <span class="m">X₀(N)</span> of genus <span class="m">≤ 5</span> with <span class="m">rk J₀(N)(ℚ) = 0</span>, <span class="m">N = 34, 38, 42, 44, 45, 51, 52,
+      54, 55, 56, 63, 64, 72, 75, 81</span>;</li>
+    <li>Box [Box21]: the <span class="m">X₀(N)</span> of genus <span class="m">≤ 5</span> with <span class="m">rk J₀(N)(ℚ) &gt; 0</span>, <span class="m">N = 37, 43, 53, 57, 61, 65, 67, 73</span>;</li>
+    <li>Najman and Vukorepa [NV23]: the bielliptic <span class="m">X₀(N)</span> not covered before, <span class="m">N = 60, 62, 69, 79, 83, 89, 92, 94, 95, 101, 119, 131</span>;</li>
+    <li>Balçık [Bal21] (<span class="m">N = 77</span>), Vukorepa [Vuk22] with Galbraith [Gal02] (<span class="m">N = 91</span>), and Banwait, Najman and Padurariu [BNP24] (<span class="m">N = 125, 169</span>);</li>
+    <li>Adžaga, Keller, Michaud-Jacobs, Najman, Ozman and Vukorepa [AKMNOV24]: <span class="m">N = 58, 68, 74, 76, 80, 85, 97, 98, 100, 103, 107, 109, 113, 121, 127</span>;</li>
+    <li>Najman and Novak [NN26]: <span class="m">N = 66, 70, 78, 82, 84, 86, 87, 88, 90, 96, 99</span>, and <span class="m">N = 93</span>, which is missing from the paper and was done
+      afterwards in the file <code>93.m</code> of its repository;</li>
+    <li>the levels of genus 0 and 1, which have no isolated quadratic points.</li>
+  </ul>
+  <p class="wide">The tables were copied from the LaTeX sources of the papers on arXiv (the scripts, the extracted tables and notes on every interpretation are kept in
+    <code>pipeline/sources/</code>). Where a source gives points by coordinates on a model, the <span class="m">j</span>-invariants were computed from the coordinates. Where a
+    paper lists one row with a multiplicity <span class="m">m</span>, the site has <span class="m">m</span> points. Differences between published and arXiv versions, and misprints
+    that do not change the data, are noted on the level pages.</p>
 
   <h3>Conventions</h3>
   <p class="wide"><b>Labels.</b> A point has the label <code>N.d.x</code>: it lies on <span class="m">X₀(N)</span>, its field of definition is <span class="m">ℚ(√d)</span>
@@ -70,17 +78,20 @@
     <b>Genus.</b> Computed with the usual formula and checked against the canonical model.</p>
 
   <h3>Rechecks</h3>
-  <p>For every level with points we rechecked the following with Magma (V2.30-1), using the canonical models of <span class="m">X₀(N)</span> and the equations of the
-    <span class="m">j</span>-map computed with the code of [AKMNOV24], in the copy shipped with the repository of [NN26] (a git submodule at a fixed revision):</p>
+  <p class="wide">For every level with points we rechecked the following with Magma (V2.30-1), using the models of <span class="m">X₀(N)</span> and the equations of the
+    <span class="m">j</span>-map computed with the code of [AKMNOV24], in the copy shipped with the repository of [NN26] (a git submodule at a fixed revision): canonical models,
+    and Magma's <code>SmallModularCurve</code> models for the hyperelliptic levels.</p>
   <ul>
     <li>the genus of the model;</li>
     <li>for every field <span class="m">K</span> and <span class="m">j</span>-invariant occurring among the points of the level, the number of quadratic points of
-      <span class="m">X₀(N)</span> with that field and <span class="m">j</span>-invariant, which must equal the number of points listed (the script
-      <code>pipeline/magma/fibre_counts.m</code> computes all <span class="m">K</span>-points of the fibre of the <span class="m">j</span>-map, including those in the base locus of its
-      defining equations);</li>
+      <span class="m">X₀(N)</span> with that field and <span class="m">j</span>-invariant that are not in an infinite family, which must equal the number of points listed. The script
+      <code>pipeline/magma/fibre_counts_v2.m</code> computes all <span class="m">K</span>-points of the fibre of the <span class="m">j</span>-map (including those in the base locus of its
+      defining equations) and discards the points <span class="m">P</span> with <span class="m">ι(P) = P<sup>σ</sup></span> for the hyperelliptic involution or for the Atkin–Lehner
+      involutions whose quotients carry the infinite families of the level. (The first levels were checked with <code>fibre_counts.m</code>, the same script without this step;
+      those levels have no infinite families.)</li>
     <li>the CM discriminants, with <code>HasComplexMultiplication</code> (<code>pipeline/magma/cm_check.m</code>).</li>
   </ul>
-  <p>The logs are in <code>pipeline/logs/</code> and the results in <code>data/verification/</code>. That no other quadratic points exist on a level is the theorem of the
+  <p class="wide">The logs are in <code>pipeline/logs/</code> and the results in <code>data/verification/</code>. That no other quadratic points exist on a level is the theorem of the
     source and is not rechecked here.</p>
 
   <h3>Corrections to the sources</h3>
@@ -93,6 +104,6 @@
   <h3>References</h3>
   <ul id="sources"></ul>
 </main>
-<script src="assets/app.js?v=3"></script>
+<script src="assets/app.js?v=6"></script>
 </body>
 </html>

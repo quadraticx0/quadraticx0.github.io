@@ -1,0 +1,13 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=72 genus=5 n=36 cpu=3.190
+COMPUTED_EQNS N=72 [
+x_0*x_2 - x_1^2 + x_3^2,
+x_0*x_3 - x_2^2,
+x_0*x_4 - x_2*x_3 - 2*x_4^2
+]
+PRINTED_MODEL_IN_IDEAL N=72 [ false, false, false ]
+MODEL_IDEALS_EQUAL N=72 false
+DISTINCT N=72 checked 0 points
+CHECK_DONE N=72 cpu=3.200
+N=72 wall=3.41 s

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:26:37Z",
+ "generated": "2026-11-30T10:08:38Z",
  "sources": {
   "AKMNOV24": {
    "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
@@ -13,7 +13,7 @@
   "NN26": {
    "short": "Najman, Novak (2026)",
    "tag": "Najman–Novak 2026",
-   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23.",
+   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; corrected version arXiv:2508.14480v2.",
    "url": "https://arxiv.org/abs/2508.14480",
    "code": "https://github.com/F-Najman/q100",
    "theorem": "Section 4 and the tables in Section 5"
@@ -21,7 +21,7 @@
   "NN26-93": {
    "short": "Najman, Novak (2026), level 93",
    "tag": "Najman–Novak 2026, 93.m",
-   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; the level N = 93, missing from the paper, is done in the file 93.m of the paper's repository.",
+   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; the level N = 93, missing from the published version, is done in the file 93.m of the paper's repository.",
    "url": "https://github.com/F-Najman/q100/blob/501d421d7ebc26d8129d3fc4e4b1121e67688881/93.m",
    "code": "https://github.com/F-Najman/q100",
    "theorem": "the file 93.m"
@@ -35,6 +35,74 @@
    "short": "Bourdon, Ejder, Liu, Odumodu, Viray (2019)",
    "cite": "A. Bourdon, Ö. Ejder, Y. Liu, F. Odumodu, B. Viray, On the level of modular curves that give rise to isolated j-invariants, Adv. Math. 357 (2019), 106824.",
    "url": "https://doi.org/10.1016/j.aim.2019.106824"
+  },
+  "BN15": {
+   "short": "Bruin, Najman (2015)",
+   "tag": "Bruin–Najman 2015",
+   "cite": "P. Bruin, F. Najman, Hyperelliptic modular curves X_0(n) and isogenies of elliptic curves over quadratic fields, LMS J. Comput. Math. 18 (2015), 578-602.",
+   "url": "https://arxiv.org/abs/1406.0655",
+   "doi": "https://doi.org/10.1112/S1461157015000157",
+   "theorem": "the tables of Section 6 (arXiv v7, which corrects the published tables)"
+  },
+  "NV23": {
+   "short": "Najman, Vukorepa (2023)",
+   "tag": "Najman–Vukorepa 2023",
+   "cite": "F. Najman, B. Vukorepa, Quadratic points on bielliptic modular curves, Math. Comp. 92 (2023), 1791-1816.",
+   "url": "https://arxiv.org/abs/2112.03226",
+   "doi": "https://doi.org/10.1090/mcom/3805",
+   "theorem": "Theorem 3.2 and Section 9",
+   "errata": "https://web.math.pmf.unizg.hr/~fnajman/errata_bielliptic.txt"
+  },
+  "OS19": {
+   "short": "Ozman, Siksek (2019)",
+   "tag": "Ozman–Siksek 2019",
+   "cite": "E. Ozman, S. Siksek, Quadratic points on modular curves, Math. Comp. 88 (2019), 2461-2484.",
+   "url": "https://arxiv.org/abs/1806.08192",
+   "doi": "https://doi.org/10.1090/mcom/3407",
+   "theorem": "the Main Theorem and Tables 8.1-8.15 (arXiv v3)"
+  },
+  "Bal21": {
+   "short": "Balçık (2021)",
+   "tag": "Balçık 2021",
+   "cite": "I. Balçık, Growth of odd torsion over imaginary quadratic fields of class number 1, preprint, arXiv:2111.11399.",
+   "url": "https://arxiv.org/abs/2111.11399",
+   "theorem": "Theorem 3.2 and its table (arXiv v2)"
+  },
+  "Vuk22": {
+   "short": "Vukorepa (2022)",
+   "tag": "Vukorepa 2022",
+   "cite": "B. Vukorepa, Isogenies over quadratic fields of elliptic curves with rational j-invariant, preprint, arXiv:2203.10672.",
+   "url": "https://arxiv.org/abs/2203.10672",
+   "theorem": "Sections 13.4-13.5"
+  },
+  "BNP24": {
+   "short": "Banwait, Najman, Padurariu (2024)",
+   "tag": "Banwait–Najman–Padurariu 2024",
+   "cite": "B. S. Banwait, F. Najman, O. Padurariu, Cyclic isogenies of elliptic curves over fixed quadratic fields, Math. Comp. 93 (2024), 841-862.",
+   "url": "https://arxiv.org/abs/2206.08891",
+   "doi": "https://doi.org/10.1090/mcom/3894",
+   "theorem": "Theorem 1.5 and Tables 7.1, 7.2 (arXiv v3)"
+  },
+  "Gal02": {
+   "short": "Galbraith (2002)",
+   "tag": "Galbraith 2002",
+   "cite": "S. D. Galbraith, Rational points on X_0^+(N) and quadratic Q-curves, J. Théor. Nombres Bordeaux 14 (2002), 205-219.",
+   "url": "https://doi.org/10.5802/jtnb.354"
+  },
+  "Box21": {
+   "short": "Box (2021)",
+   "tag": "Box 2021",
+   "cite": "J. Box, Quadratic points on modular curves with infinite Mordell-Weil group, Math. Comp. 90 (2021), 321-343.",
+   "url": "https://arxiv.org/abs/1906.05206",
+   "doi": "https://doi.org/10.1090/mcom/3547",
+   "code": "https://github.com/joshabox/quadraticpoints",
+   "theorem": "Theorem 1.1 and the tables of Section 4 (arXiv v3)"
+  },
+  "genus01": {
+   "short": "genus ≤ 1",
+   "tag": "genus ≤ 1",
+   "cite": "No source needed: X_0(N) has genus 0 or 1, so by Riemann–Roch every effective divisor of degree 2 moves in a pencil, and no quadratic point is isolated.",
+   "url": "about.html#isolated"
   }
  }
 }

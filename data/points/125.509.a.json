@@ -1,0 +1,31 @@
+{
+ "label": "125.509.a",
+ "N": 125,
+ "genus": 8,
+ "field": {
+  "d": 509,
+  "disc": 509,
+  "lmfdb": "2.2.509.1",
+  "display": "Q(√509)"
+ },
+ "j": {
+  "a": "-2140988208276499951039156514868631437312/161051",
+  "b": "94897633897841092841200334676012564480/161051",
+  "display": "(94897633897841092841200334676012564480√509 − 2140988208276499951039156514868631437312)/161051"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "BNP24",
+   "where": "X_0(125), $P_2$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1; j_509 printed in Sec. 1 after Thm 1.5"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/125.log"
+ }
+}

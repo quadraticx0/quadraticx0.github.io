@@ -1,0 +1,14 @@
+N=46 genus=5 #ratpts=4
+GROUP N=46 order=242
+OTHER N=46 D=[ <1, 2> ]
+OTHER N=46 D=[ <1, 1>, <1, 1> ]
+OTHER N=46 D=[ <1, 1>, <1, 1> ]
+QPT N=46 d=-7 x=1/2*(w + 1) y=1/2*(w + 11) xseq=[ 1/2, 1/2 ] yseq=[ 11/2, 1/2 ] xmin=$.1^2 - $.1 + 2 j=-3375 jseq=[ -3375, 0 ] cm=-7
+OTHER N=46 D=[ <1, 2> ]
+OTHER N=46 D=[ <1, 1>, <1, 1> ]
+OTHER N=46 D=[ <1, 1>, <1, 1> ]
+QPT N=46 d=-7 x=1/2*(w + 1) y=w + 3 xseq=[ 1/2, 1/2 ] yseq=[ 3, 1 ] xmin=$.1^2 - $.1 + 2 j=-3375 jseq=[ -3375, 0 ] cm=-7
+OTHER N=46 D=[ <1, 2> ]
+OTHER N=46 D=[ <1, 2> ]
+TOTAL N=46 quadratic_points=2
+SEARCH_DONE

@@ -1,0 +1,27 @@
+{
+ "label": "169.-43.a",
+ "N": 169,
+ "genus": 8,
+ "field": {
+  "d": -43,
+  "disc": -43,
+  "lmfdb": "2.0.43.1",
+  "display": "Q(√-43)"
+ },
+ "j": {
+  "a": "-884736000",
+  "b": "0",
+  "display": "−884736000"
+ },
+ "cm": -43,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "BNP24",
+   "where": "X_0(169), $P_6$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+  }
+ ],
+ "verification": null
+}

@@ -1,0 +1,24 @@
+MODEL 77 P_1 d=-19 on_model=true j=-884736 cm=-19
+MODEL 77 P_2 d=-19 on_model=true j=-884736 cm=-19
+MODEL 77 P_3 d=-7 on_model=true j=-3375 cm=-7
+MODEL 77 P_4 d=-7 on_model=true j=16581375 cm=-28
+MODEL 91 P d=13 on_model=true fixed_by_w91=true not_rational=true
+MODEL 91 cusps_on_model=true
+MODEL 125 P_1 d=-1 on_model=true j=287496 cm=-16
+MODEL 125 P_2 d=509 on_model=true j=j_{509} cm=NO
+MODEL 125 P_3 d=-11 on_model=true j=-32768 cm=-11
+MODEL 125 P_4 d=-1 on_model=true j=1728 cm=-4
+MODEL 125 P_5 d=-19 on_model=true j=-884736 cm=-19
+MODEL 169 P_1 d=-1 on_model=true j=287496 cm=-16
+MODEL 169 P_2 d=-1 on_model=true j=1728 cm=-4
+MODEL 169 P_3 d=-3 on_model=true j=54000 cm=-12
+MODEL 169 P_4 d=-3 on_model=true j=0 cm=-3
+MODEL 169 P_5 d=-3 on_model=true j=-12288000 cm=-27
+MODEL 169 P_6 d=-43 on_model=true j=-884736000 cm=-43
+MODEL 77 neqs=10 cusps_on_model=true
+MODEL 125 neqs=15 cusps_on_model=true
+MODEL 169 neqs=15 cusps_on_model=true
+MODEL 77 dim=1
+MODEL 91 dim=1
+MODEL 125 dim=1
+MODEL 169 dim=1

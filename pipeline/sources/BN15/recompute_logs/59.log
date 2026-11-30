@@ -1,0 +1,6 @@
+N=59 genus=5 #ratpts=2
+GROUP N=59 order=29
+OTHER N=59 D=[ <1, 2> ]
+OTHER N=59 D=[ <1, 2> ]
+TOTAL N=59 quadratic_points=0
+SEARCH_DONE

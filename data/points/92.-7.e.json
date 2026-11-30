@@ -1,0 +1,31 @@
+{
+ "label": "92.-7.e",
+ "N": 92,
+ "genus": 10,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "16581375",
+  "b": "0",
+  "display": "16581375"
+ },
+ "cm": -28,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NV23",
+   "where": "X_0(92), Thm 3.2(c), j=16581375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 2)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/92.log"
+ }
+}

@@ -1,3 +1,4 @@
 pipeline/work/
 __pycache__/
 *.pyc
+pipeline/sources/*/*.html

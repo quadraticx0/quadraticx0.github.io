@@ -1,0 +1,8 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+DIAG N=81 P_1 d=-2 printed=[ -1/2*K.1, 1/2*(K.1 - 1), 1/2*K.1, 1 ]
+FIBRE N=81 j=8000 point=[ 2, 0, 1, 1 ] rational=true base_locus=true
+FIBRE N=81 j=8000 point=[ -1/2*K.1, 1/2*(K.1 - 2), 1/2*K.1, 1 ] rational=false base_locus=false
+FIBRE N=81 j=8000 point=[ 1/2*K.1, 1/2*(-K.1 - 2), -1/2*K.1, 1 ] rational=false base_locus=false
+FIBRE N=81 j=8000 point=[ 1, 0, 0, 0 ] rational=true base_locus=true
+DIAG_DONE N=81

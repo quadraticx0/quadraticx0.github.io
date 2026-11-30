@@ -26,6 +26,7 @@ X, ws := eqs_quos(N, []);
 al_inds := [ m : m in Divisors(N) | GCD(m, N div m) eq 1 and m gt 1 ];
 if not assigned Families then Families := ""; end if;
 fams := [ f : f in Split(Families, ",") | #f gt 0 ];
+hypinv := 0;  // assigned so that infam below compiles when there is no hyperelliptic family
 if "hyp" in fams then hypinv := HyperellipticInvolution(X); end if;
 printf "GENUS %o %o\n", N, Genus(X);
 jm, nd := jmap(X, N);

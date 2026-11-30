@@ -1,0 +1,31 @@
+{
+ "label": "44.-7.f",
+ "N": 44,
+ "genus": 4,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "16581375",
+  "b": "0",
+  "display": "16581375"
+ },
+ "cm": -28,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(44), $P_3$, Table 8.4 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/44.log"
+ }
+}

@@ -1,0 +1,6 @@
+N=47 genus=4 #ratpts=2
+GROUP N=47 order=23
+OTHER N=47 D=[ <1, 2> ]
+OTHER N=47 D=[ <1, 2> ]
+TOTAL N=47 quadratic_points=0
+SEARCH_DONE

@@ -1,0 +1,38 @@
+{
+ "label": "73.-3.c",
+ "N": 73,
+ "genus": 5,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "-12288000",
+  "b": "0",
+  "display": "−12288000"
+ },
+ "cm": -27,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Box21",
+   "where": "X_0(73), $P_10$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/73.log"
+ },
+ "corrections": [
+  {
+   "column": "field",
+   "printed": "θ² = −1",
+   "note": "The table for X_0(73) in [Box21] gives P_10 over the field with θ² = −1. The printed coordinates lie on the model only over Q(√−3), the CM discriminant −27 needs that field, and the code of [Box21] uses it."
+  }
+ ]
+}

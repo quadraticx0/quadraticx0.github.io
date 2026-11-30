@@ -1,0 +1,31 @@
+{
+ "label": "42.-3.b",
+ "N": 42,
+ "genus": 5,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "54000",
+  "b": "0",
+  "display": "54000"
+ },
+ "cm": -12,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(42), $P_1$, Table 8.3 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(42) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/42.log"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "label": "57.-23.b",
+ "N": 57,
+ "genus": 5,
+ "field": {
+  "d": -23,
+  "disc": -23,
+  "lmfdb": "2.0.23.1",
+  "display": "Q(√-23)"
+ },
+ "j": {
+  "a": "-1518681643605456439979/288230376151711744",
+  "b": "152503825515346075337/288230376151711744",
+  "display": "(152503825515346075337√−23 − 1518681643605456439979)/288230376151711744"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Box21",
+   "where": "X_0(57), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/57.log"
+ }
+}

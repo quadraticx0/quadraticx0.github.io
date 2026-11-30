@@ -1,0 +1,9 @@
+1. In Proposition 2.3, replace X_0^+(2d) by X_0^+(4d), as in the proof and its application.
+
+2. In Proposition 5.5, the formula at level 92 is for J_0(92)(Q)_tors, not the full Mordell-Weil group.
+
+3. In Section 9.1, replace the claimed order-six generator (1,-1) by (-1,1). The printed point has order 3.
+
+4. In the proof of Theorem 3.2 at level 69, use the corrected exceptional-point tables and include j=-32768 through the CM argument.
+
+The quadratic-point classifications are unchanged.

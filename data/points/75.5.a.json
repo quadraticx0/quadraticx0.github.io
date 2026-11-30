@@ -1,0 +1,31 @@
+{
+ "label": "75.5.a",
+ "N": 75,
+ "genus": 5,
+ "field": {
+  "d": 5,
+  "disc": 5,
+  "lmfdb": "2.2.5.1",
+  "display": "Q(√5)"
+ },
+ "j": {
+  "a": "-327201914880",
+  "b": "146329141248",
+  "display": "146329141248√5 − 327201914880"
+ },
+ "cm": -75,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(75), $P_1$, Table 8.14 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(75) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/75.log"
+ }
+}

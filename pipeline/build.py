@@ -75,7 +75,8 @@ def check_and_collect():
         levels.append(OrderedDict([
             ('N', N), ('genus', lv['genus']), ('source', lv['source']), ('complete', lv['complete']),
             ('isolation', lv['isolation']), ('families', knowledge.LEVELS[N].get('families', [])),
-            ('families_text', knowledge.LEVELS[N].get('families_text', '')), ('n_points', len(mine)),
+            ('families_text', knowledge.LEVELS[N].get('families_text', '')),
+            ('note', getattr(knowledge, 'LEVEL_NOTES', {}).get(N, '')), ('n_points', len(mine)),
             ('n_noncm', len([p for p in mine if p['cm'] is None])),
             ('fields', sorted({p['field']['d'] for p in mine}, key=lambda d: (abs(d), d))),
             ('verification', ver)]))

@@ -1,0 +1,31 @@
+{
+ "label": "28.-23.b",
+ "N": 28,
+ "genus": 2,
+ "field": {
+  "d": -23,
+  "disc": -23,
+  "lmfdb": "2.0.23.1",
+  "display": "Q(√-23)"
+ },
+ "j": {
+  "a": "-334975842997273099/5856458868470016",
+  "b": "413197302910024471/5856458868470016",
+  "display": "(413197302910024471√−23 − 334975842997273099)/5856458868470016"
+ },
+ "cm": null,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "families",
+ "sources": [
+  {
+   "key": "BN15",
+   "where": "X_0(28), $P_17$, Table 4 (published; same in arXiv v7)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/28.log"
+ }
+}

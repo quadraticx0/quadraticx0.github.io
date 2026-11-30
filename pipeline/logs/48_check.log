@@ -1,0 +1,9 @@
+GENUS 48 3
+BASESCHEME 48 0 56
+NOTE 48 base point [ r, -1, 1 ]: j evaluated at the conjugate point
+FIBRE 48 -1 287496 0 0 0 0 6
+ISOLATED 48 -1 287496 0 0 0
+NOTE 48 base point [ r, -1, 1 ]: j evaluated at the conjugate point
+FIBRE 48 -1 1728 0 0 0 0 6
+ISOLATED 48 -1 1728 0 0 0
+DONE 48

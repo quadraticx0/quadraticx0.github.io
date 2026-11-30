@@ -1,0 +1,31 @@
+{
+ "label": "91.-87.b",
+ "N": 91,
+ "genus": 7,
+ "field": {
+  "d": -87,
+  "disc": -87,
+  "lmfdb": "2.0.87.1",
+  "display": "Q(√-87)"
+ },
+ "j": {
+  "a": "-27048390693611915236875/16384",
+  "b": "6098504215856136863625/16384",
+  "display": "(6098504215856136863625√−87 − 27048390693611915236875)/16384"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "Gal02",
+   "where": "X_0(91), pullback of the exceptional point (3, 7) of X_0^+(91), Section 9, p. 216"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/91.log"
+ }
+}

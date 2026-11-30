@@ -1,0 +1,4 @@
+LEVEL 119, K=Q(sqrt(-19)), j=-884736:
+  l=7: deg psi=24, factor degrees over K: [ 3, 3, 18 ] ; #factors of degree (l-1)/2=3: 2  (1.0E-2s)
+  l=17: deg psi=144, factor degrees over K: [ 8, 8, 128 ] ; #factors of degree (l-1)/2=8: 2  (1.9s)
+DONE 119

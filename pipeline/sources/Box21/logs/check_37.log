@@ -1,0 +1,6 @@
+MODEL X_0(37): Hyperelliptic Curve defined by y^2 = x^6 + 8*x^5 - 20*x^4 + 28*x^3 - 24*x^2 + 12*x - 4 over Rational Field
+POINT N=37 P_1 d=-3 j=[-12288000 + (0)*sqrt(-3)] CM=-27 w37(P)=P^sigma:true w37(P)=P:false hyp(P)=P^sigma:false
+POINT N=37 R d=37 j=[19830091900536000 + (3260047059360000)*sqrt(37)] CM=-148 w37(P)=P^sigma:false w37(P)=P:true hyp(P)=P^sigma:true
+QUOTIENT N=37 w_37 Cremona=37a1 rank=1
+QUOTIENT N=37 hyp*w_37 Cremona=37b1 rank=0
+DONE

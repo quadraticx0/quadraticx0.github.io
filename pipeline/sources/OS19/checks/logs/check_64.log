@@ -1,0 +1,19 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=64 genus=3 n=32 cpu=0.990
+COMPUTED_EQNS N=64 [
+x_0^3*x_2 + 4*x_0*x_2^3 - x_1^4
+]
+PRINTED_MODEL_IN_IDEAL N=64 [ true ]
+MODEL_IDEALS_EQUAL N=64 true
+PT N=64 P_1 d=-7 on_model=true dropped=0 j_computed=[-3375,0] (a,b in a+b*sqrt(d), via place) j_printed=[-3375,0] match=true match_conj=true CM=-7 printedCM=-7
+PT N=64 P_2 d=-7 on_model=true dropped=0 j_computed=[16581375,0] (a,b in a+b*sqrt(d), via place) j_printed=[16581375,0] match=true match_conj=true CM=-28 printedCM=-28
+PT N=64 P_3 d=-7 on_model=true dropped=0 j_computed=[-3375,0] (a,b in a+b*sqrt(d), via direct) j_printed=[-3375,0] match=true match_conj=true CM=-7 printedCM=-7
+PT N=64 P_4 d=-7 on_model=true dropped=0 j_computed=[16581375,0] (a,b in a+b*sqrt(d), via direct) j_printed=[16581375,0] match=true match_conj=true CM=-28 printedCM=-28
+DISTINCT N=64 checked 4 points
+AL N=64 P_1 w_64 -> [ P_4^sigma ]
+AL N=64 P_2 w_64 -> [ P_2^sigma ]
+AL N=64 P_3 w_64 -> [ P_3^sigma ]
+AL N=64 P_4 w_64 -> [ P_1^sigma ]
+CHECK_DONE N=64 cpu=1.110
+N=64 wall=1.39 s

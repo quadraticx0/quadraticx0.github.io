@@ -1,0 +1,38 @@
+N=40 genus=3 #ratpts=8
+GROUP N=40 order=144
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+QPT N=40 d=-1 x=w y=-2*w + 1 xseq=[ 0, 1 ] yseq=[ 1, -2 ] xmin=$.1^2 + 1 j=287496 jseq=[ 287496, 0 ] cm=-16
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+QPT N=40 d=-1 x=w y=2*w + 1 xseq=[ 0, 1 ] yseq=[ 1, 2 ] xmin=$.1^2 + 1 j=287496 jseq=[ 287496, 0 ] cm=-16
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 1>, <1, 1> ]
+OTHER N=40 D=[ <1, 2> ]
+TOTAL N=40 quadratic_points=2
+SEARCH_DONE

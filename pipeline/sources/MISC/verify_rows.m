@@ -1,0 +1,62 @@
+SetColumns(0);
+SetMemoryLimit(4*10^9);
+
+chain := function(K, j, ps)
+    R<X> := PolynomialRing(K);
+    cur := [<j, K!0, false>];
+    for i in [1..#ps] do
+        F := ClassicalModularPolynomial(ps[i]);
+        new := [];
+        for c in cur do
+            for r in Roots(Evaluate(F, [R!c[1], X])) do
+                if c[3] and i gt 1 and ps[i] eq ps[i-1] and r[1] eq c[2] then continue; end if;
+                Append(~new, <r[1], c[1], true>);
+            end for;
+        end for;
+        cur := new;
+    end for;
+    return [c[1] : c in cur];
+end function;
+K<s> := QuadraticField(-19); j := K!(-884736) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Bal21 N=77 P_1 cm_tsv=-19 magma=%o %o OK=%o\n", ok, D, ok and D eq -19;
+K<s> := QuadraticField(-19); j := K!(-884736) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Bal21 N=77 P_2 cm_tsv=-19 magma=%o %o OK=%o\n", ok, D, ok and D eq -19;
+K<s> := QuadraticField(-7); j := K!(-3375) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Bal21 N=77 P_3 cm_tsv=-7 magma=%o %o OK=%o\n", ok, D, ok and D eq -7;
+K<s> := QuadraticField(-7); j := K!(16581375) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Bal21 N=77 P_4 cm_tsv=-28 magma=%o %o OK=%o\n", ok, D, ok and D eq -28;
+K<s> := QuadraticField(13); j := K!(-5179536506880) + (1436544958464)*s;
+printf "ROW Vuk22 N=91 P cm_tsv=-91 root_of_H=%o OK=%o\n", Evaluate(HilbertClassPolynomial(-91), j) eq 0, Evaluate(HilbertClassPolynomial(-91), j) eq 0 and not j in Rationals();
+K<s> := QuadraticField(-3); j := K!(0) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Vuk22 N=91 pullback(D=-3) cm_tsv=-3 magma=%o %o OK=%o\n", ok, D, ok and D eq -3;
+K<s> := QuadraticField(-3); j := K!(54000) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Vuk22 N=91 pullback(D=-12) cm_tsv=-12 magma=%o %o OK=%o\n", ok, D, ok and D eq -12;
+K<s> := QuadraticField(-3); j := K!(-12288000) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW Vuk22 N=91 pullback(D=-27) cm_tsv=-27 magma=%o %o OK=%o\n", ok, D, ok and D eq -27;
+K<s> := QuadraticField(-87); j := K!(-27048390693611915236875/16384) + (6098504215856136863625/16384)*s;
+e := chain(K, j, [7, 13]); printf "ROW Vuk22 N=91 pullback(exc,(3,7)) non-CM integral=%o reaches_conjugate=%o OK=%o\n", IsIntegral(j), Conjugate(j) in e, (not IsIntegral(j)) and Conjugate(j) in e;
+K<s> := QuadraticField(-87); j := K!(8366877442964720618049886816125/4951760157141521099596496896) + (32028251460268098916979319375/4951760157141521099596496896)*s;
+e := chain(K, j, [7, 13]); printf "ROW Vuk22 N=91 pullback(exc,(3/2,7/8)) non-CM integral=%o reaches_conjugate=%o OK=%o\n", IsIntegral(j), Conjugate(j) in e, (not IsIntegral(j)) and Conjugate(j) in e;
+K<s> := QuadraticField(-1); j := K!(287496) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=125 P_1 cm_tsv=-16 magma=%o %o OK=%o\n", ok, D, ok and D eq -16;
+K<s> := QuadraticField(509); j := K!(-2140988208276499951039156514868631437312/161051) + (94897633897841092841200334676012564480/161051)*s;
+e := chain(K, j, [5, 5, 5]); printf "ROW BNP24 N=125 P_2 non-CM integral=%o reaches_conjugate=%o OK=%o\n", IsIntegral(j), Conjugate(j) in e, (not IsIntegral(j)) and Conjugate(j) in e;
+K<s> := QuadraticField(-11); j := K!(-32768) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=125 P_3 cm_tsv=-11 magma=%o %o OK=%o\n", ok, D, ok and D eq -11;
+K<s> := QuadraticField(-1); j := K!(1728) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=125 P_4 cm_tsv=-4 magma=%o %o OK=%o\n", ok, D, ok and D eq -4;
+K<s> := QuadraticField(-19); j := K!(-884736) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=125 P_5 cm_tsv=-19 magma=%o %o OK=%o\n", ok, D, ok and D eq -19;
+K<s> := QuadraticField(-1); j := K!(287496) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_1 cm_tsv=-16 magma=%o %o OK=%o\n", ok, D, ok and D eq -16;
+K<s> := QuadraticField(-1); j := K!(1728) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_2 cm_tsv=-4 magma=%o %o OK=%o\n", ok, D, ok and D eq -4;
+K<s> := QuadraticField(-3); j := K!(54000) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_3 cm_tsv=-12 magma=%o %o OK=%o\n", ok, D, ok and D eq -12;
+K<s> := QuadraticField(-3); j := K!(0) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_4 cm_tsv=-3 magma=%o %o OK=%o\n", ok, D, ok and D eq -3;
+K<s> := QuadraticField(-3); j := K!(-12288000) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_5 cm_tsv=-27 magma=%o %o OK=%o\n", ok, D, ok and D eq -27;
+K<s> := QuadraticField(-43); j := K!(-884736000) + (0)*s;
+ok, D := HasComplexMultiplication(EllipticCurveWithjInvariant(Rationals()!j)); printf "ROW BNP24 N=169 P_6 cm_tsv=-43 magma=%o %o OK=%o\n", ok, D, ok and D eq -43;
+quit;

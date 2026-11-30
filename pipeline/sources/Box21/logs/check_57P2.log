@@ -1,0 +1,6 @@
+Loading "github_src/quadraticpoints/ozmansiksek.m"
+residue field: Number Field with defining polynomial t^2 - 21*t + 116 over the Rational Field, defining polynomial t^2 - 21*t + 116
+CHECK57P2 minpoly(j computed) = [ 7622111232, 1008947/8, 1 ]
+CHECK57P2 minpoly(j printed)  = [ 8627527611957/1024, -2212325/16, 1 ]
+CHECK57P2 equal=false
+CHECK57P2 image of computed j in Q(sqrt(-23)) = 1/16*(-201439*th - 1008947) ; printed = 1/32*(402878*th + 2212325) or conjugate 1/32*(-402878*th + 2212325)

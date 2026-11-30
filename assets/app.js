@@ -147,13 +147,17 @@
   async function renderLevels() {
     const [L, S] = await Promise.all([load("levels"), load("sources")]);
     const tbody = document.querySelector("#levels tbody");
-    for (const lv of L.levels) {
+    const hide = document.getElementById("hide-low");
+    function draw() {
+    tbody.replaceChildren();
+    for (const lv of L.levels.filter((x) => !hide.checked || x.isolation !== "genus")) {
       const S0 = S.sources[lv.source] || {};
       const tr = el("tr", { class: "row-link" }, [
         el("td", { class: "num" }, el("a", { href: "level.html?N=" + lv.N }, [X0(lv.N)])),
         el("td", { class: "num" }, String(lv.genus)),
         el("td", { class: "num" }, String(lv.n_points)),
         el("td", { class: "num" }, String(lv.n_noncm)),
+        el("td", { title: lv.families_text || "" }, { finite: "finite", families: "families", genus: "genus ≤ 1", rank: "genus 2, rank > 0" }[lv.isolation] || lv.isolation),
         el("td", null, lv.fields.map(fieldText).join(", ") || "—"),
         el("td", null, el("a", { href: S0.url, title: S0.cite }, S0.tag || S0.short || lv.source)),
         el("td", null, lv.n_points ? statusChip(lv.verification) : el("span", { class: "muted" }, "—")),
@@ -161,6 +165,9 @@
       tr.addEventListener("click", (ev) => { if (ev.target.tagName !== "A") location.href = "level.html?N=" + lv.N; });
       tbody.append(tr);
     }
+  }
+    hide.addEventListener("change", draw);
+    draw();
   }
 
   async function renderLevel() {
@@ -179,6 +186,7 @@
         el("dt", null, "isolated quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : (lv.isolation === "finite" ? "none (no non-cuspidal quadratic points at all)" : "none")),
         el("dt", null, "source"), el("dd", null, [el("a", { href: S0.url }, S0.cite || lv.source), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.replace("https://", ""))]) : null]),
         el("dt", null, "isolation"), el("dd", null, isolationText(lv)),
+        lv.note ? el("dt", null, "note") : null, lv.note ? el("dd", null, lv.note) : null,
         el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, lv.verification.note || "") : null] : "—"),
       ]));
     if (!pts.length) return;

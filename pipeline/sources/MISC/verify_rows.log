@@ -1,0 +1,21 @@
+ROW Bal21 N=77 P_1 cm_tsv=-19 magma=true -19 OK=true
+ROW Bal21 N=77 P_2 cm_tsv=-19 magma=true -19 OK=true
+ROW Bal21 N=77 P_3 cm_tsv=-7 magma=true -7 OK=true
+ROW Bal21 N=77 P_4 cm_tsv=-28 magma=true -28 OK=true
+ROW Vuk22 N=91 P cm_tsv=-91 root_of_H=true OK=true
+ROW Vuk22 N=91 pullback(D=-3) cm_tsv=-3 magma=true -3 OK=true
+ROW Vuk22 N=91 pullback(D=-12) cm_tsv=-12 magma=true -12 OK=true
+ROW Vuk22 N=91 pullback(D=-27) cm_tsv=-27 magma=true -27 OK=true
+ROW Vuk22 N=91 pullback(exc,(3,7)) non-CM integral=false reaches_conjugate=true OK=true
+ROW Vuk22 N=91 pullback(exc,(3/2,7/8)) non-CM integral=false reaches_conjugate=true OK=true
+ROW BNP24 N=125 P_1 cm_tsv=-16 magma=true -16 OK=true
+ROW BNP24 N=125 P_2 non-CM integral=false reaches_conjugate=true OK=true
+ROW BNP24 N=125 P_3 cm_tsv=-11 magma=true -11 OK=true
+ROW BNP24 N=125 P_4 cm_tsv=-4 magma=true -4 OK=true
+ROW BNP24 N=125 P_5 cm_tsv=-19 magma=true -19 OK=true
+ROW BNP24 N=169 P_1 cm_tsv=-16 magma=true -16 OK=true
+ROW BNP24 N=169 P_2 cm_tsv=-4 magma=true -4 OK=true
+ROW BNP24 N=169 P_3 cm_tsv=-12 magma=true -12 OK=true
+ROW BNP24 N=169 P_4 cm_tsv=-3 magma=true -3 OK=true
+ROW BNP24 N=169 P_5 cm_tsv=-27 magma=true -27 OK=true
+ROW BNP24 N=169 P_6 cm_tsv=-43 magma=true -43 OK=true

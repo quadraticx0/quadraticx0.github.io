@@ -1,0 +1,115 @@
+MODEL N=22 same=true genus=2
+PT N=22 name=P_1 d=-7 on=true xrat=false j=1/8*(89*w + 4421) jseq=[ 4421/8, 89/8 ] jmin=x^2 - 4421/4*x + 1225043/4 cm=0 cmprinted=no
+PT N=22 name=P_2 d=-7 on=true xrat=false j=1/8388608*(-3965857499*w - 15856001239) jseq=[ -15856001239/8388608, -3965857499/8388608 ] jmin=x^2 + 15856001239/4194304*x + 21547612858283/4194304 cm=0 cmprinted=no
+PT N=22 name=P_3 d=-7 on=true xrat=false j=1/4*(-267*w + 18269) jseq=[ 18269/4, -267/4 ] jmin=x^2 - 18269/2*x + 41781923/2 cm=0 cmprinted=no
+PT N=22 name=P_4 d=-7 on=true xrat=false j=1/4096*(10197162951*w + 20446557107) jseq=[ 20446557107/4096, 10197162951/4096 ] jmin=x^2 - 20446557107/2048*x + 139884841708318043/2048 cm=0 cmprinted=no
+PT N=22 name=P_5 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+PT N=22 name=P_6 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+PT N=22 name=P_7 d=33 on=true xrat=false j=-824803658582*w + 4738133210207 jseq=[ 4738133210207, -824803658582 ] jmin=x^2 - 9476266420414*x - 29164271838685291043 cm=0 cmprinted=no
+PT N=22 name=P_{8} d=33 on=true xrat=false j=-178618*w + 1025267 jseq=[ 1025267, -178618 ] jmin=x^2 - 2050534*x - 1672446203 cm=0 cmprinted=no
+PT N=22 name=P_{9} d=-47 on=true xrat=false j=1/36*(-6049*w - 4261) jseq=[ -4261/36, -6049/36 ] jmin=x^2 + 4261/18*x + 24137569/18 cm=0 cmprinted=no
+PT N=22 name=P_{10} d=-47 on=true xrat=false j=1/128536820158464*(-1303848704909983*w + 212423311038736937) jseq=[ 212423311038736937/128536820158464, -1303848704909983/128536820158464 ] jmin=x^2 - 212423311038736937/64268410079232*x + 175838969817600009409/64268410079232 cm=0 cmprinted=no
+PT N=22 name=P_{11} d=-47 on=true xrat=false j=1/24*(12167*w + 12167) jseq=[ 12167/24, 12167/24 ] jmin=x^2 - 12167/12*x + 148035889/12 cm=0 cmprinted=no
+PT N=22 name=P_{12} d=-47 on=true xrat=false j=1/1486016741376*(-57720999401577469*w + 405551387718992219) jseq=[ 405551387718992219/1486016741376, -57720999401577469/1486016741376 ] jmin=x^2 - 405551387718992219/743008370688*x + 108027879640037646944689/743008370688 cm=0 cmprinted=no
+PT N=22 name=P_{13} d=-2 on=true xrat=false j=1/31381059609*(2645170069073*w + 35474120914493) jseq=[ 35474120914493/31381059609, 2645170069073/31381059609 ] jmin=x^2 - 70948241828986/31381059609*x + 40546977058728323/31381059609 cm=0 cmprinted=no
+PT N=22 name=P_{14} d=-2 on=true xrat=false j=1/9*(32964617*w - 17360137) jseq=[ -17360137/9, 32964617/9 ] jmin=x^2 + 34720274/9*x + 274967367174683/9 cm=0 cmprinted=no
+PT N=22 name=P_{15} d=-2 on=true xrat=false j=1/177147*(-20591552914*w - 15819305923) jseq=[ -15819305923/177147, -20591552914/177147 ] jmin=x^2 + 31638611846/177147*x + 6199791939494243/177147 cm=0 cmprinted=no
+PT N=22 name=P_{16} d=-2 on=true xrat=false j=1/3*(-3958*w - 1939) jseq=[ -1939/3, -3958/3 ] jmin=x^2 + 3878/3*x + 11697083/3 cm=0 cmprinted=no
+MODEL N=23 same=true genus=2
+PT N=23 name=P_1 d=-5 on=true xrat=false j=1/94143178827*(-3273715842106*w + 47716887133909) jseq=[ 47716887133909/94143178827, -3273715842106/94143178827 ] jmin=x^2 - 95433774267818/94143178827*x + 24754713234264743/94143178827 cm=0 cmprinted=no
+PT N=23 name=P_2 d=-5 on=true xrat=false j=1/3*(-2634524878*w - 28816480679) jseq=[ -28816480679/3, -2634524878/3 ] jmin=x^2 + 57632961358/3*x + 288364388462394958487/3 cm=0 cmprinted=no
+PT N=23 name=P_3 d=-7 on=true xrat=false j=1/16777216*(-5220116617*w - 766109917) jseq=[ -766109917/16777216, -5220116617/16777216 ] jmin=x^2 + 766109917/8388608*x + 5702204909041/8388608 cm=0 cmprinted=no
+PT N=23 name=P_4 d=-7 on=true xrat=false j=1/4*(103729*w + 12401) jseq=[ 12401/4, 103729/4 ] jmin=x^2 - 12401/2*x + 9433965361/2 cm=0 cmprinted=no
+PT N=23 name=P_{5} d=-11 on=true xrat=false j=1/6*(1931*w + 7627) jseq=[ 7627/6, 1931/6 ] jmin=x^2 - 7627/3*x + 8265625/3 cm=0 cmprinted=no
+PT N=23 name=P_{6} d=-11 on=true xrat=false j=1/188286357654*(456544815128399*w + 51491459117233) jseq=[ 51491459117233/188286357654, 456544815128399/188286357654 ] jmin=x^2 - 51491459117233/94143178827*x + 6095545767067743625/94143178827 cm=0 cmprinted=no
+PT N=23 name=P_{7} d=-15 on=true xrat=false j=1/4*(-229*w + 12031) jseq=[ 12031/4, -229/4 ] jmin=x^2 - 12031/2*x + 18191447/2 cm=0 cmprinted=no
+PT N=23 name=P_{8} d=-15 on=true xrat=false j=1/16777216*(805720288057*w + 1979161216849) jseq=[ 1979161216849/16777216, 805720288057/16777216 ] jmin=x^2 - 1979161216849/8388608*x + 406946446331710823/8388608 cm=0 cmprinted=no
+MODEL N=26 same=true genus=2
+PT N=26 name=P_1 d=-3 on=true xrat=false j=0 jseq=[ 0, 0 ] jmin=x cm=-3 cmprinted=-3
+PT N=26 name=P_2 d=-3 on=true xrat=false j=54000 jseq=[ 54000, 0 ] jmin=x - 54000 cm=-12 cmprinted=-12
+PT N=26 name=P_3 d=-11 on=true xrat=false j=1/9*(128*w + 3968) jseq=[ 3968/9, 128/9 ] jmin=x^2 - 7936/9*x + 196608 cm=0 cmprinted=no
+PT N=26 name=P_4 d=-11 on=true xrat=false j=1/3*(-79880*w - 507656) jseq=[ -507656/3, -79880/3 ] jmin=x^2 + 1015312/3*x + 36433730304 cm=0 cmprinted=no
+PT N=26 name=P_5 d=-11 on=true xrat=false j=1/2541865828329*(-194889569950310272*w + 509187517084850048) jseq=[ 509187517084850048/2541865828329, -194889569950310272/2541865828329 ] jmin=x^2 - 1018375034169700096/2541865828329*x + 9865504792212713046016/94143178827 cm=0 cmprinted=no
+PT N=26 name=P_6 d=-11 on=true xrat=false j=1/1594323*(-48792313759163720*w - 39593371873631816) jseq=[ -39593371873631816/1594323, -48792313759163720/1594323 ] jmin=x^2 + 79186743747263632/1594323*x + 644769756052340174716142336/59049 cm=0 cmprinted=no
+PT N=26 name=P_7 d=-23 on=true xrat=false j=1/24*(-625*w + 35875) jseq=[ 35875/24, -625/24 ] jmin=x^2 - 35875/12*x + 2250000 cm=0 cmprinted=no
+PT N=26 name=P_{8} d=-23 on=true xrat=false j=1/36*(1361875*w + 2180375) jseq=[ 2180375/36, 1361875/36 ] jmin=x^2 - 2180375/18*x + 36583500000 cm=0 cmprinted=no
+PT N=26 name=P_{9} d=-23 on=true xrat=false j=1/213986410758144*(14315194037429375*w + 1674219802470497875) jseq=[ 1674219802470497875/213986410758144, 14315194037429375/213986410758144 ] jmin=x^2 - 1674219802470497875/106993205379072*x + 3796598522925015625/61917364224 cm=0 cmprinted=no
+PT N=26 name=P_{10} d=-23 on=true xrat=false j=1/41645929731342336*(-148422496548966125*w + 10046526341259404375) jseq=[ 10046526341259404375/41645929731342336, -148422496548966125/41645929731342336 ] jmin=x^2 - 10046526341259404375/20822964865671168*x + 704790792518328125/12050326889856 cm=0 cmprinted=no
+PT N=26 name=P_{11} d=-1 on=true xrat=false j=1728 jseq=[ 1728, 0 ] jmin=x - 1728 cm=-4 cmprinted=-4
+PT N=26 name=P_{12} d=-1 on=true xrat=false j=287496 jseq=[ 287496, 0 ] jmin=x - 287496 cm=-16 cmprinted=-16
+MODEL N=28 same=true genus=2
+PT N=28 name=P_1 d=-3 on=true xrat=false j=54000 jseq=[ 54000, 0 ] jmin=x - 54000 cm=-12 cmprinted=-12
+PT N=28 name=P_2 d=-3 on=true xrat=false j=54000 jseq=[ 54000, 0 ] jmin=x - 54000 cm=-12 cmprinted=-12
+PT N=28 name=P_3 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+PT N=28 name=P_4 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+PT N=28 name=P_5 d=-7 on=true xrat=false j=16581375 jseq=[ 16581375, 0 ] jmin=x - 16581375 cm=-28 cmprinted=-28
+PT N=28 name=P_{6} d=-23 on=true xrat=false j=1/96*(9841*w + 97091) jseq=[ 97091/96, 9841/96 ] jmin=x^2 - 97091/48*x + 20232819/16 cm=0 cmprinted=no
+PT N=28 name=P_{7} d=-23 on=true xrat=false j=1/96*(9841*w + 97091) jseq=[ 97091/96, 9841/96 ] jmin=x^2 - 97091/48*x + 20232819/16 cm=0 cmprinted=no
+PT N=28 name=P_{8} d=-23 on=true xrat=false j=1/12*(57217*w + 269279) jseq=[ 269279/12, 57217/12 ] jmin=x^2 - 269279/6*x + 2052892179/2 cm=0 cmprinted=no
+PT N=28 name=P_{9} d=-23 on=true xrat=false j=1/12*(57217*w + 269279) jseq=[ 269279/12, 57217/12 ] jmin=x^2 - 269279/6*x + 2052892179/2 cm=0 cmprinted=no
+PT N=28 name=P_{10} d=-23 on=true xrat=false j=1/324*(-238419887*w + 461229623) jseq=[ 461229623/324, -238419887/324 ] jmin=x^2 - 461229623/162*x + 86885330534171/6 cm=0 cmprinted=no
+PT N=28 name=P_{11} d=-23 on=true xrat=false j=1/324*(-238419887*w + 461229623) jseq=[ 461229623/324, -238419887/324 ] jmin=x^2 - 461229623/162*x + 86885330534171/6 cm=0 cmprinted=no
+PT N=28 name=P_{12} d=-23 on=true xrat=false j=1/1174136684544*(-291660246420647*w + 749221244415323) jseq=[ 749221244415323/1174136684544, -291660246420647/1174136684544 ] jmin=x^2 - 749221244415323/587068342272*x + 39711503071543211/21743271936 cm=0 cmprinted=no
+PT N=28 name=P_{13} d=-23 on=true xrat=false j=1/1174136684544*(-291660246420647*w + 749221244415323) jseq=[ 749221244415323/1174136684544, -291660246420647/1174136684544 ] jmin=x^2 - 749221244415323/587068342272*x + 39711503071543211/21743271936 cm=0 cmprinted=no
+PT N=28 name=P_{14} d=-23 on=true xrat=false j=1/559872*(-133689253600013*w + 14214442633289) jseq=[ 14214442633289/559872, -133689253600013/559872 ] jmin=x^2 - 14214442633289/279936*x + 13603533669016297910891/10368 cm=0 cmprinted=no
+PT N=28 name=P_{15} d=-23 on=true xrat=false j=1/559872*(-133689253600013*w + 14214442633289) jseq=[ 14214442633289/559872, -133689253600013/559872 ] jmin=x^2 - 14214442633289/279936*x + 13603533669016297910891/10368 cm=0 cmprinted=no
+PT N=28 name=P_{16} d=-23 on=true xrat=false j=1/5856458868470016*(413197302910024471*w - 334975842997273099) jseq=[ -334975842997273099/5856458868470016, 413197302910024471/5856458868470016 ] jmin=x^2 + 334975842997273099/2928229434235008*x + 12771733334474261771/108452942008704 cm=0 cmprinted=no
+PT N=28 name=P_{17} d=-23 on=true xrat=false j=1/5856458868470016*(413197302910024471*w - 334975842997273099) jseq=[ -334975842997273099/5856458868470016, 413197302910024471/5856458868470016 ] jmin=x^2 + 334975842997273099/2928229434235008*x + 12771733334474261771/108452942008704 cm=0 cmprinted=no
+MODEL N=29 same=true genus=2
+PT N=29 name=P_1 d=-1 on=true xrat=false j=59*w - 12 jseq=[ -12, 59 ] jmin=x^2 + 24*x + 3625 cm=0 cmprinted=no
+PT N=29 name=P_2 d=-1 on=true xrat=false j=278824619*w - 321016092 jseq=[ -321016092, 278824619 ] jmin=x^2 + 642032184*x + 180794499483447625 cm=0 cmprinted=no
+PT N=29 name=P_3 d=-7 on=true xrat=false j=1/4*(697*w - 4915) jseq=[ -4915/4, 697/4 ] jmin=x^2 + 4915/2*x + 1722368 cm=0 cmprinted=no
+PT N=29 name=P_4 d=-7 on=true xrat=false j=1/1073741824*(2243516025815593*w - 3839648355219715) jseq=[ -3839648355219715/1073741824, 2243516025815593/1073741824 ] jmin=x^2 + 3839648355219715/536870912*x + 5681664401706849571/131072 cm=0 cmprinted=no
+MODEL N=30 same=true genus=3
+PT N=30 name=P_1 d=5 on=true xrat=false j=1/2*(-85995*w - 191025) jseq=[ -191025/2, -85995/2 ] jmin=x^2 + 191025*x - 121287375 cm=-15 cmprinted=-15
+PT N=30 name=P_2 d=5 on=true xrat=false j=1/2*(-16554983445*w + 37018076625) jseq=[ 37018076625/2, -16554983445/2 ] jmin=x^2 - 37018076625*x + 153173312762625 cm=-60 cmprinted=-60
+PT N=30 name=P_3 d=-7 on=true xrat=false j=1/16*(101277*w + 240003) jseq=[ 240003/16, 101277/16 ] jmin=x^2 - 240003/8*x + 16175081889/32 cm=0 cmprinted=no
+PT N=30 name=P_4 d=-7 on=true xrat=false j=1/128*(-74493*w + 355617) jseq=[ 355617/128, -74493/128 ] jmin=x^2 - 355617/64*x + 1291467969/128 cm=0 cmprinted=no
+PT N=30 name=P_5 d=-7 on=true xrat=false j=1/65536*(96294940803*w - 112181988447) jseq=[ -112181988447/65536, 96294940803/65536 ] jmin=x^2 + 112181988447/32768*x + 605420374231998136449/33554432 cm=0 cmprinted=no
+PT N=30 name=P_6 d=-7 on=true xrat=false j=1/2147483648*(1332509255523*w + 4123144906497) jseq=[ 4123144906497/2147483648, 1332509255523/2147483648 ] jmin=x^2 - 4123144906497/1073741824*x + 219266044589529729/34359738368 cm=0 cmprinted=no
+MODEL N=31 same=true genus=2
+PT N=31 name=P_1 d=-3 on=true xrat=false j=1/2*(-34268314375*w + 108185457875) jseq=[ 108185457875/2, -34268314375/2 ] jmin=x^2 - 108185457875*x + 3806761351483723609375 cm=0 cmprinted=no
+PT N=31 name=P_2 d=-3 on=true xrat=false j=1/2*(125*w - 625) jseq=[ -625/2, 125/2 ] jmin=x^2 + 625*x + 109375 cm=0 cmprinted=no
+MODEL N=33 same=true genus=3
+PT N=33 name=P_1 d=-2 on=true xrat=false j=1/2*(85169*w - 146004) jseq=[ -73002, 85169/2 ] jmin=x^2 + 146004*x + 17912342569/2 cm=0 cmprinted=no
+PT N=33 name=P_2 d=-2 on=true xrat=false j=1/4*(-47081*w - 37524) jseq=[ -9381, -47081/4 ] jmin=x^2 + 18762*x + 2920645849/8 cm=0 cmprinted=no
+PT N=33 name=P_3 d=-2 on=true xrat=false j=1/64*(-4691464169*w + 114786565356) jseq=[ 28696641339/16, -4691464169/64 ] jmin=x^2 - 28696641339/8*x + 6609987629162640563929/2048 cm=0 cmprinted=no
+PT N=33 name=P_4 d=-2 on=true xrat=false j=1/131072*(-84809119*w + 3414876) jseq=[ 853719/32768, -84809119/131072 ] jmin=x^2 - 853719/16384*x + 7198417354603849/8589934592 cm=0 cmprinted=no
+PT N=33 name=P_5 d=-2 on=true xrat=false j=8000 jseq=[ 8000, 0 ] jmin=x - 8000 cm=-8 cmprinted=-8
+PT N=33 name=P_6 d=-2 on=true xrat=false j=8000 jseq=[ 8000, 0 ] jmin=x - 8000 cm=-8 cmprinted=-8
+PT N=33 name=P_7 d=-7 on=true xrat=false j=1/4*(-263*w + 1549) jseq=[ 1549/4, -263/4 ] jmin=x^2 - 1549/2*x + 180224 cm=0 cmprinted=no
+PT N=33 name=P_{8} d=-7 on=true xrat=false j=1/16*(424896929*w + 1821535957) jseq=[ 1821535957/16, 424896929/16 ] jmin=x^2 - 1821535957/8*x + 17897480642809856 cm=0 cmprinted=no
+PT N=33 name=P_{9} d=-7 on=true xrat=false j=1/4096*(14067329*w + 222066997) jseq=[ 222066997/4096, 14067329/4096 ] jmin=x^2 - 222066997/2048*x + 3021894656 cm=0 cmprinted=no
+PT N=33 name=P_{10} d=-7 on=true xrat=false j=1/17179869184*(19838216722297*w + 15457289279629) jseq=[ 15457289279629/17179869184, 19838216722297/17179869184 ] jmin=x^2 - 15457289279629/8589934592*x + 2659038936521/262144 cm=0 cmprinted=no
+PT N=33 name=P_{11} d=-11 on=true xrat=false j=-32768 jseq=[ -32768, 0 ] jmin=x + 32768 cm=-11 cmprinted=-11
+MODEL N=35 same=true genus=3
+PT N=35 name=P_1 d=5 on=true xrat=false j=-26378240*w - 58982400 jseq=[ -58982400, -26378240 ] jmin=x^2 + 117964800*x - 134217728000 cm=-35 cmprinted=-35
+MODEL N=39 same=true genus=3
+PT N=39 name=P_1 d=-3 on=true xrat=false j=0 jseq=[ 0, 0 ] jmin=x cm=-3 cmprinted=-3
+PT N=39 name=P_2 d=-3 on=true xrat=false j=-12288000 jseq=[ -12288000, 0 ] jmin=x + 12288000 cm=-27 cmprinted=-27
+PT N=39 name=P_3 d=-7 on=true xrat=false j=1/16*(284931*w - 24759) jseq=[ -24759/16, 284931/16 ] jmin=x^2 + 24759/8*x + 35557045713/16 cm=0 cmprinted=no
+PT N=39 name=P_4 d=-7 on=true xrat=false j=1/1099511627776*(167371429164111*w + 37303581492261) jseq=[ 37303581492261/1099511627776, 167371429164111/1099511627776 ] jmin=x^2 - 37303581492261/549755813888*x + 735684947279128956753/4503599627370496 cm=0 cmprinted=no
+MODEL N=40 same=true genus=3
+PT N=40 name=P_1 d=-1 on=true xrat=false j=287496 jseq=[ 287496, 0 ] jmin=x - 287496 cm=-16 cmprinted=-16
+PT N=40 name=P_2 d=-1 on=true xrat=false j=287496 jseq=[ 287496, 0 ] jmin=x - 287496 cm=-16 cmprinted=-16
+MODEL N=41 same=true genus=3
+PT N=41 name=P_1 d=-1 on=true xrat=false j=1/2*(-6561*w - 16227) jseq=[ -16227/2, -6561/2 ] jmin=x^2 + 16227*x + 153181125/2 cm=0 cmprinted=no
+PT N=41 name=P_2 d=-1 on=true xrat=false j=1/2097152*(-204153832161*w + 58093572573) jseq=[ 58093572573/2097152, -204153832161/2097152 ] jmin=x^2 - 58093572573/1048576*x + 22526825180158087885125/2199023255552 cm=0 cmprinted=no
+MODEL N=46 same=true genus=5
+PT N=46 name=P_1 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+PT N=46 name=P_2 d=-7 on=true xrat=false j=-3375 jseq=[ -3375, 0 ] jmin=x + 3375 cm=-7 cmprinted=-7
+MODEL N=47 same=true genus=4
+MODEL N=48 same=false genus=3
+MAGMAMODEL N=48 h=-x^4 - 1 f=3*x^4
+PT N=48 name=P_1 d=-1 on=false
+PT N=48 name=P_2 d=-1 on=false
+MODEL N=50 same=true genus=2
+PT N=50 name=P_1 d=-1 on=true xrat=false j=1728 jseq=[ 1728, 0 ] jmin=x - 1728 cm=-4 cmprinted=-4
+PT N=50 name=P_2 d=-1 on=true xrat=false j=287496 jseq=[ 287496, 0 ] jmin=x - 287496 cm=-16 cmprinted=-16
+PT N=50 name=P_3 d=-7 on=true xrat=false j=1/88*(28431*w + 72603) jseq=[ 72603/88, 28431/88 ] jmin=x^2 - 72603/44*x + 1411344 cm=0 cmprinted=no
+PT N=50 name=P_4 d=-7 on=true xrat=false j=1/484*(-6908733*w - 16806177) jseq=[ -16806177/484, -6908733/484 ] jmin=x^2 + 16806177/242*x + 318471966432/121 cm=0 cmprinted=no
+PT N=50 name=P_5 d=-7 on=true xrat=false j=1/24769797950537728*(7572746868171081826671*w + 9463109973897330819963) jseq=[ 9463109973897330819963/24769797950537728, 7572746868171081826671/24769797950537728 ] jmin=x^2 - 9463109973897330819963/12384898975268864*x + 154855899657600025801172859/193514046488576 cm=0 cmprinted=no
+PT N=50 name=P_6 d=-7 on=true xrat=false j=1/8120172544*(1893176349653024503587*w - 4132246305732385702977) jseq=[ -4132246305732385702977/8120172544, 1893176349653024503587/8120172544 ] jmin=x^2 + 4132246305732385702977/4060086272*x + 40566676057149538260940177785591/63438848 cm=0 cmprinted=no
+MODEL N=59 same=true genus=5
+MODEL N=71 same=true genus=6
+SEARCH_DONE

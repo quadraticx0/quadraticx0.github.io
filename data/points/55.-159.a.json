@@ -1,0 +1,31 @@
+{
+ "label": "55.-159.a",
+ "N": 55,
+ "genus": 5,
+ "field": {
+  "d": -159,
+  "disc": -159,
+  "lmfdb": "2.0.159.1",
+  "display": "Q(√-159)"
+ },
+ "j": {
+  "a": "-214625676177684264671/72057594037927936",
+  "b": "2595124295410999055/72057594037927936",
+  "display": "(2595124295410999055√−159 − 214625676177684264671)/72057594037927936"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(55), $P_5$, Table 8.9 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/55.log"
+ }
+}

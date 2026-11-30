@@ -1,0 +1,31 @@
+{
+ "label": "30.-7.c",
+ "N": 30,
+ "genus": 3,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "240003/16",
+  "b": "101277/16",
+  "display": "(101277√−7 + 240003)/16"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "families",
+ "sources": [
+  {
+   "key": "BN15",
+   "where": "X_0(30), $P_3$, Table 6 (published; same in arXiv v7)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/30.log"
+ }
+}

@@ -1,0 +1,14 @@
+Loading "models_95_119.m"
+95: P_1 on printed model: true
+95: x0..x5 -> -x0..-x5 maps each printed equation to +-itself: true
+95: iota(P_1) = P_1 (projectively, here literally up to sign -1): true
+119: P_1 on printed model: true ; P_2 on printed model: true
+119: x0..x6 -> -x0..-x6 maps each printed equation to +-itself: true
+119: iota(P_1) = P_2 (projectively, up to the scalar -1): true
+119: P_1^sigma eq P_2 (projectively)? false
+N=95: dim S_2=9, w_5: dim(+1)=5 dim(-1)=4
+N=95: dim S_2=9, w_19: dim(+1)=3 dim(-1)=6
+N=95: dim S_2=9, w_95: dim(+1)=1 dim(-1)=8
+N=119: dim S_2=11, w_7: dim(+1)=6 dim(-1)=5
+N=119: dim S_2=11, w_17: dim(+1)=4 dim(-1)=7
+N=119: dim S_2=11, w_119: dim(+1)=1 dim(-1)=10

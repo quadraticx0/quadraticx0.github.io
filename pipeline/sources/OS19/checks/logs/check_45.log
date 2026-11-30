@@ -1,0 +1,35 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+MODEL N=45 genus=3 n=15 cpu=1.660
+COMPUTED_EQNS N=45 [
+x_0^3*x_2 - x_0^2*x_1^2 + x_0*x_1*x_2^2 - x_1^3*x_2 - 5*x_2^4
+]
+PRINTED_MODEL_IN_IDEAL N=45 [ true ]
+MODEL_IDEALS_EQUAL N=45 true
+PT N=45 P_1 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via place) j_printed=[-32768,0] match=true match_conj=true CM=-11 printedCM=-11
+PT N=45 P_2 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via direct) j_printed=[-32768,0] match=true match_conj=true CM=-11 printedCM=-11
+PT N=45 P_3 d=13 on_model=true dropped=0 j_computed=[-4509238226399579/64,1250637664527933/64] (a,b in a+b*sqrt(d), via direct) j_printed=[-4509238226399579/64,1250637664527933/64] match=true match_conj=false CM=0 printedCM=NO
+PT N=45 P_4 d=13 on_model=true dropped=0 j_computed=[-1664219/4,461373/4] (a,b in a+b*sqrt(d), via place) j_printed=[-1664219/4,461373/4] match=true match_conj=false CM=0 printedCM=NO
+PT N=45 P_5 d=-39 on_model=true dropped=0 j_computed=[43419758443/1024,2734106225/1024] (a,b in a+b*sqrt(d), via direct) j_printed=[43419758443/1024,2734106225/1024] match=true match_conj=false CM=0 printedCM=NO
+PT N=45 P_6 d=-39 on_model=true dropped=0 j_computed=[-1556546639145161477/70368744177664,-60355066783497695/70368744177664] (a,b in a+b*sqrt(d), via direct) j_printed=[-1556546639145161477/70368744177664,-60355066783497695/70368744177664] match=true match_conj=false CM=0 printedCM=NO
+DISTINCT N=45 checked 6 points
+AL N=45 P_1 w_5 -> [ P_2 ]
+AL N=45 P_1 w_9 -> [ P_2^sigma ]
+AL N=45 P_1 w_45 -> [ P_1^sigma ]
+AL N=45 P_2 w_5 -> [ P_1 ]
+AL N=45 P_2 w_9 -> [ P_1^sigma ]
+AL N=45 P_2 w_45 -> [ P_2^sigma ]
+AL N=45 P_3 w_5 -> [ P_4^sigma ]
+AL N=45 P_3 w_9 -> [ P_3^sigma ]
+AL N=45 P_3 w_45 -> [ P_4 ]
+AL N=45 P_4 w_5 -> [ P_3^sigma ]
+AL N=45 P_4 w_9 -> [ P_4^sigma ]
+AL N=45 P_4 w_45 -> [ P_3 ]
+AL N=45 P_5 w_5 -> [ P_6 ]
+AL N=45 P_5 w_9 -> [ P_5^sigma ]
+AL N=45 P_5 w_45 -> [ P_6^sigma ]
+AL N=45 P_6 w_5 -> [ P_5 ]
+AL N=45 P_6 w_9 -> [ P_6^sigma ]
+AL N=45 P_6 w_45 -> [ P_5^sigma ]
+CHECK_DONE N=45 cpu=1.770
+N=45 wall=1.99 s

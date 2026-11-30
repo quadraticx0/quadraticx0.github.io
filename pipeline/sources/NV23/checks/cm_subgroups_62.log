@@ -1,0 +1,6 @@
+LEVEL 62, K=Q(sqrt(-3)), j=54000:
+  deg f2=3, K-roots of f2: 1 ; deg f4=9, K-roots of f4 that are not 2-torsion: 2
+  l=31: deg psi=480, factor degrees over K: [ 15, 15, 450 ] ; #factors of degree (l-1)/2=15: 2  (20.6s)
+LEVEL 62, K=Q(sqrt(-3)), j=0 (model y^2=x^3+1; 31-part only, Aut(E)=mu_6 must be taken into account by hand):
+  l=31: deg psi=480, factor degrees over K: [ 15, 15, 450 ] ; #factors of degree (l-1)/2=15: 2  (2.1s)
+DONE 62

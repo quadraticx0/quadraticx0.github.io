@@ -1,0 +1,4 @@
+LEVEL 95, K=Q(sqrt(-19)), j=-884736:
+  l=5: deg psi=12, factor degrees over K: [ 2, 2, 8 ] ; #factors of degree (l-1)/2=2: 2  (0.0s)
+  l=19: deg psi=180, factor degrees over K: [ 9, 171 ] ; #factors of degree (l-1)/2=9: 1  (0.2s)
+DONE 95

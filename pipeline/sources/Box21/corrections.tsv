@@ -1,0 +1,3 @@
+N	point	column	printed	note
+57	P_2	j	(402878θ + 2212325)/32, θ² = −23	The table for X_0(57) in [Box21] prints j = (402878θ + 2212325)/32 (θ² = −23) for P_2. No point of X_0(57) over Q(√−23) has this j-invariant (Φ_3(j, Y) and Φ_19(j, Y) have no root there); the j-map at the printed coordinates gives (201439√−23 − 1008947)/16, which is also the 3-isogenous j-invariant of P_1, as w_3(P_1) = P_2.
+73	P_10	field	θ² = −1	The table for X_0(73) in [Box21] gives P_10 over the field with θ² = −1. The printed coordinates lie on the model only over Q(√−3), the CM discriminant −27 needs that field, and the code of [Box21] uses it.

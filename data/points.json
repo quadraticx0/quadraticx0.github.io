@@ -1,6 +1,4663 @@
 {
- "generated": "2026-11-29T19:26:37Z",
+ "generated": "2026-11-30T10:08:38Z",
  "points": [
+  {
+   "label": "22.-2.a",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "-1939/3",
+    "b": "-3958/3",
+    "display": "(−3958√−2 − 1939)/3"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_16$, Table 1 of arXiv v7 (not in the published Table 1)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-2.b",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "35474120914493/31381059609",
+    "b": "2645170069073/31381059609",
+    "display": "(2645170069073√−2 + 35474120914493)/31381059609"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_13$, Table 1 of arXiv v7 (not in the published Table 1)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-2.c",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "-15819305923/177147",
+    "b": "-20591552914/177147",
+    "display": "(−20591552914√−2 − 15819305923)/177147"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_15$, Table 1 of arXiv v7 (not in the published Table 1)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-2.d",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "-17360137/9",
+    "b": "32964617/9",
+    "display": "(32964617√−2 − 17360137)/9"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_14$, Table 1 of arXiv v7 (not in the published Table 1)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.a",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "4421/8",
+    "b": "89/8",
+    "display": "(89√−7 + 4421)/8"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_1$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.b",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-15856001239/8388608",
+    "b": "-3965857499/8388608",
+    "display": "(−3965857499√−7 − 15856001239)/8388608"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_2$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.c",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_5$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.d",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_6$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.e",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "18269/4",
+    "b": "-267/4",
+    "display": "(−267√−7 + 18269)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_3$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-7.f",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "20446557107/4096",
+    "b": "10197162951/4096",
+    "display": "(10197162951√−7 + 20446557107)/4096"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_4$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.33.a",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": 33,
+    "disc": 33,
+    "lmfdb": "2.2.33.1",
+    "display": "Q(√33)"
+   },
+   "j": {
+    "a": "1025267",
+    "b": "-178618",
+    "display": "−178618√33 + 1025267"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_8$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.33.b",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": 33,
+    "disc": 33,
+    "lmfdb": "2.2.33.1",
+    "display": "Q(√33)"
+   },
+   "j": {
+    "a": "4738133210207",
+    "b": "-824803658582",
+    "display": "−824803658582√33 + 4738133210207"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_7$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-47.a",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -47,
+    "disc": -47,
+    "lmfdb": "2.0.47.1",
+    "display": "Q(√-47)"
+   },
+   "j": {
+    "a": "-4261/36",
+    "b": "-6049/36",
+    "display": "(−6049√−47 − 4261)/36"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_9$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-47.b",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -47,
+    "disc": -47,
+    "lmfdb": "2.0.47.1",
+    "display": "Q(√-47)"
+   },
+   "j": {
+    "a": "12167/24",
+    "b": "12167/24",
+    "display": "(12167√−47 + 12167)/24"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_11$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-47.c",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -47,
+    "disc": -47,
+    "lmfdb": "2.0.47.1",
+    "display": "Q(√-47)"
+   },
+   "j": {
+    "a": "212423311038736937/128536820158464",
+    "b": "-1303848704909983/128536820158464",
+    "display": "(−1303848704909983√−47 + 212423311038736937)/128536820158464"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_10$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "22.-47.d",
+   "N": 22,
+   "genus": 2,
+   "field": {
+    "d": -47,
+    "disc": -47,
+    "lmfdb": "2.0.47.1",
+    "display": "Q(√-47)"
+   },
+   "j": {
+    "a": "405551387718992219/1486016741376",
+    "b": "-57720999401577469/1486016741376",
+    "display": "(−57720999401577469√−47 + 405551387718992219)/1486016741376"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(22), $P_12$, Table 1 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(22) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/22.log"
+   }
+  },
+  {
+   "label": "23.-5.a",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -5,
+    "disc": -20,
+    "lmfdb": "2.0.20.1",
+    "display": "Q(√-5)"
+   },
+   "j": {
+    "a": "47716887133909/94143178827",
+    "b": "-3273715842106/94143178827",
+    "display": "(−3273715842106√−5 + 47716887133909)/94143178827"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_1$, Table 2 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-5.b",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -5,
+    "disc": -20,
+    "lmfdb": "2.0.20.1",
+    "display": "Q(√-5)"
+   },
+   "j": {
+    "a": "-28816480679/3",
+    "b": "-2634524878/3",
+    "display": "(−2634524878√−5 − 28816480679)/3"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_2$, Table 2 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-7.a",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-766109917/16777216",
+    "b": "-5220116617/16777216",
+    "display": "(−5220116617√−7 − 766109917)/16777216"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_3$, Table 2 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-7.b",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "12401/4",
+    "b": "103729/4",
+    "display": "(103729√−7 + 12401)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_4$, Table 2 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-11.a",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "51491459117233/188286357654",
+    "b": "456544815128399/188286357654",
+    "display": "(456544815128399√−11 + 51491459117233)/188286357654"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_6$, Table 2 of arXiv v7 (= P_8 of the published Table 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-11.b",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "7627/6",
+    "b": "1931/6",
+    "display": "(1931√−11 + 7627)/6"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_5$, Table 2 of arXiv v7 (= P_7 of the published Table 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-15.a",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -15,
+    "disc": -15,
+    "lmfdb": "2.0.15.1",
+    "display": "Q(√-15)"
+   },
+   "j": {
+    "a": "12031/4",
+    "b": "-229/4",
+    "display": "(−229√−15 + 12031)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_7$, Table 2 of arXiv v7 (= P_10 of the published Table 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "23.-15.b",
+   "N": 23,
+   "genus": 2,
+   "field": {
+    "d": -15,
+    "disc": -15,
+    "lmfdb": "2.0.15.1",
+    "display": "Q(√-15)"
+   },
+   "j": {
+    "a": "1979161216849/16777216",
+    "b": "805720288057/16777216",
+    "display": "(805720288057√−15 + 1979161216849)/16777216"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(23), $P_8$, Table 2 of arXiv v7 (= P_11 of the published Table 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(23) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/23.log"
+   }
+  },
+  {
+   "label": "26.-1.a",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_11$, Table 3 of arXiv v7 (not in the published Table 3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-1.b",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_12$, Table 3 of arXiv v7 (not in the published Table 3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-3.a",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_1$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-3.b",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_2$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-11.a",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "3968/9",
+    "b": "128/9",
+    "display": "(128√−11 + 3968)/9"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_3$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-11.b",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-507656/3",
+    "b": "-79880/3",
+    "display": "(−79880√−11 − 507656)/3"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_4$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-11.c",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "509187517084850048/2541865828329",
+    "b": "-194889569950310272/2541865828329",
+    "display": "(−194889569950310272√−11 + 509187517084850048)/2541865828329"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_5$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-11.d",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-39593371873631816/1594323",
+    "b": "-48792313759163720/1594323",
+    "display": "(−48792313759163720√−11 − 39593371873631816)/1594323"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_6$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-23.a",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "10046526341259404375/41645929731342336",
+    "b": "-148422496548966125/41645929731342336",
+    "display": "(−148422496548966125√−23 + 10046526341259404375)/41645929731342336"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_10$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-23.b",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "35875/24",
+    "b": "-625/24",
+    "display": "(−625√−23 + 35875)/24"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_7$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-23.c",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "1674219802470497875/213986410758144",
+    "b": "14315194037429375/213986410758144",
+    "display": "(14315194037429375√−23 + 1674219802470497875)/213986410758144"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_9$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "26.-23.d",
+   "N": 26,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "2180375/36",
+    "b": "1361875/36",
+    "display": "(1361875√−23 + 2180375)/36"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(26), $P_8$, Table 3 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(26) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/26.log"
+   }
+  },
+  {
+   "label": "28.-3.a",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_1$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-3.b",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_2$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-7.a",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_3$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-7.b",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_4$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-7.c",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_5$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.a",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "-334975842997273099/5856458868470016",
+    "b": "413197302910024471/5856458868470016",
+    "display": "(413197302910024471√−23 − 334975842997273099)/5856458868470016"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_16$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.b",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "-334975842997273099/5856458868470016",
+    "b": "413197302910024471/5856458868470016",
+    "display": "(413197302910024471√−23 − 334975842997273099)/5856458868470016"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_17$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.c",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "749221244415323/1174136684544",
+    "b": "-291660246420647/1174136684544",
+    "display": "(−291660246420647√−23 + 749221244415323)/1174136684544"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_12$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.d",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "749221244415323/1174136684544",
+    "b": "-291660246420647/1174136684544",
+    "display": "(−291660246420647√−23 + 749221244415323)/1174136684544"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_13$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.e",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "97091/96",
+    "b": "9841/96",
+    "display": "(9841√−23 + 97091)/96"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_6$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.f",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "97091/96",
+    "b": "9841/96",
+    "display": "(9841√−23 + 97091)/96"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_7$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.g",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "269279/12",
+    "b": "57217/12",
+    "display": "(57217√−23 + 269279)/12"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_8$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.h",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "269279/12",
+    "b": "57217/12",
+    "display": "(57217√−23 + 269279)/12"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_9$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.i",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "461229623/324",
+    "b": "-238419887/324",
+    "display": "(−238419887√−23 + 461229623)/324"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_10$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.j",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "461229623/324",
+    "b": "-238419887/324",
+    "display": "(−238419887√−23 + 461229623)/324"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_11$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.k",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "14214442633289/559872",
+    "b": "-133689253600013/559872",
+    "display": "(−133689253600013√−23 + 14214442633289)/559872"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_14$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "28.-23.l",
+   "N": 28,
+   "genus": 2,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "14214442633289/559872",
+    "b": "-133689253600013/559872",
+    "display": "(−133689253600013√−23 + 14214442633289)/559872"
+   },
+   "cm": null,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(28), $P_15$, Table 4 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(28) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/28.log"
+   }
+  },
+  {
+   "label": "29.-1.a",
+   "N": 29,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "-12",
+    "b": "59",
+    "display": "59√−1 − 12"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(29), $P_1$, Table 5 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(29) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/29.log"
+   }
+  },
+  {
+   "label": "29.-1.b",
+   "N": 29,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "-321016092",
+    "b": "278824619",
+    "display": "278824619√−1 − 321016092"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(29), $P_2$, Table 5 of arXiv v7 (misprinted in the published Table 5)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(29) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/29.log"
+   }
+  },
+  {
+   "label": "29.-7.a",
+   "N": 29,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-4915/4",
+    "b": "697/4",
+    "display": "(697√−7 − 4915)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(29), $P_3$, Table 5 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(29) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/29.log"
+   }
+  },
+  {
+   "label": "29.-7.b",
+   "N": 29,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3839648355219715/1073741824",
+    "b": "2243516025815593/1073741824",
+    "display": "(2243516025815593√−7 − 3839648355219715)/1073741824"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(29), $P_4$, Table 5 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(29) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/29.log"
+   }
+  },
+  {
+   "label": "30.5.a",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": 5,
+    "disc": 5,
+    "lmfdb": "2.2.5.1",
+    "display": "Q(√5)"
+   },
+   "j": {
+    "a": "-191025/2",
+    "b": "-85995/2",
+    "display": "(−85995√5 − 191025)/2"
+   },
+   "cm": -15,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_1$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "30.5.b",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": 5,
+    "disc": 5,
+    "lmfdb": "2.2.5.1",
+    "display": "Q(√5)"
+   },
+   "j": {
+    "a": "37018076625/2",
+    "b": "-16554983445/2",
+    "display": "(−16554983445√5 + 37018076625)/2"
+   },
+   "cm": -60,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_2$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "30.-7.a",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "4123144906497/2147483648",
+    "b": "1332509255523/2147483648",
+    "display": "(1332509255523√−7 + 4123144906497)/2147483648"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_6$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "30.-7.b",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "355617/128",
+    "b": "-74493/128",
+    "display": "(−74493√−7 + 355617)/128"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_4$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "30.-7.c",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "240003/16",
+    "b": "101277/16",
+    "display": "(101277√−7 + 240003)/16"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_3$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "30.-7.d",
+   "N": 30,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-112181988447/65536",
+    "b": "96294940803/65536",
+    "display": "(96294940803√−7 − 112181988447)/65536"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(30), $P_5$, Table 6 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(30) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/30.log"
+   }
+  },
+  {
+   "label": "31.-3.a",
+   "N": 31,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-625/2",
+    "b": "125/2",
+    "display": "(125√−3 − 625)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(31), $P_2$, Table 7 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(31) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/31.log"
+   }
+  },
+  {
+   "label": "31.-3.b",
+   "N": 31,
+   "genus": 2,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "108185457875/2",
+    "b": "-34268314375/2",
+    "display": "(−34268314375√−3 + 108185457875)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(31), $P_1$, Table 7 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(31) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/31.log"
+   }
+  },
+  {
+   "label": "33.-2.a",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "853719/32768",
+    "b": "-84809119/131072",
+    "display": "(−84809119√−2 + 3414876)/131072"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_4$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-2.b",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_5$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-2.c",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_6$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-2.d",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "-9381",
+    "b": "-47081/4",
+    "display": "(−47081√−2 − 37524)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_2$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-2.e",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "-73002",
+    "b": "85169/2",
+    "display": "(85169√−2 − 146004)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_1$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-2.f",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "28696641339/16",
+    "b": "-4691464169/64",
+    "display": "(−4691464169√−2 + 114786565356)/64"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_3$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-7.a",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "1549/4",
+    "b": "-263/4",
+    "display": "(−263√−7 + 1549)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_7$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-7.b",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "15457289279629/17179869184",
+    "b": "19838216722297/17179869184",
+    "display": "(19838216722297√−7 + 15457289279629)/17179869184"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_10$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-7.c",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "222066997/4096",
+    "b": "14067329/4096",
+    "display": "(14067329√−7 + 222066997)/4096"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_9$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-7.d",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "1821535957/16",
+    "b": "424896929/16",
+    "display": "(424896929√−7 + 1821535957)/16"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_8$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "33.-11.a",
+   "N": 33,
+   "genus": 3,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(33), $P_11$, Table 8 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(33) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/33.log"
+   }
+  },
+  {
+   "label": "34.-1.a",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_2$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "34.-1.b",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_3$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "34.-1.c",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_1$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "34.-2.a",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_4$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "34.-15.a",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -15,
+    "disc": -15,
+    "lmfdb": "2.0.15.1",
+    "display": "Q(√-15)"
+   },
+   "j": {
+    "a": "-7319387769191/34359738368",
+    "b": "-53184785340479/34359738368",
+    "display": "(−53184785340479√−15 − 7319387769191)/34359738368"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_6$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "34.-15.b",
+   "N": 34,
+   "genus": 3,
+   "field": {
+    "d": -15,
+    "disc": -15,
+    "lmfdb": "2.0.15.1",
+    "display": "Q(√-15)"
+   },
+   "j": {
+    "a": "11779/8",
+    "b": "2041/8",
+    "display": "(2041√−15 + 11779)/8"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(34), $P_5$, Table 8.1 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(34) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/34.log"
+   }
+  },
+  {
+   "label": "35.5.a",
+   "N": 35,
+   "genus": 3,
+   "field": {
+    "d": 5,
+    "disc": 5,
+    "lmfdb": "2.2.5.1",
+    "display": "Q(√5)"
+   },
+   "j": {
+    "a": "-58982400",
+    "b": "-26378240",
+    "display": "−26378240√5 − 58982400"
+   },
+   "cm": -35,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(35), $P_1$, Table 9 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(35) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/35.log"
+   }
+  },
+  {
+   "label": "38.-2.a",
+   "N": 38,
+   "genus": 4,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(38), $P_3$, Table 8.2 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(38) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/38.log"
+   }
+  },
+  {
+   "label": "38.-3.a",
+   "N": 38,
+   "genus": 4,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(38), $P_1$, Table 8.2 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(38) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/38.log"
+   }
+  },
+  {
+   "label": "38.-3.b",
+   "N": 38,
+   "genus": 4,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(38), $P_2$, Table 8.2 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(38) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/38.log"
+   }
+  },
+  {
+   "label": "39.-3.a",
+   "N": 39,
+   "genus": 3,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(39), $P_1$, Table 10 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(39) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/39.log"
+   }
+  },
+  {
+   "label": "39.-3.b",
+   "N": 39,
+   "genus": 3,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(39), $P_2$, Table 10 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(39) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/39.log"
+   }
+  },
+  {
+   "label": "39.-7.a",
+   "N": 39,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "37303581492261/1099511627776",
+    "b": "167371429164111/1099511627776",
+    "display": "(167371429164111√−7 + 37303581492261)/1099511627776"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(39), $P_4$, Table 10 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(39) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/39.log"
+   }
+  },
+  {
+   "label": "39.-7.b",
+   "N": 39,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-24759/16",
+    "b": "284931/16",
+    "display": "(284931√−7 − 24759)/16"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(39), $P_3$, Table 10 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(39) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/39.log"
+   }
+  },
+  {
+   "label": "40.-1.a",
+   "N": 40,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(40), $P_1$, Table 11 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(40) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/40.log"
+   }
+  },
+  {
+   "label": "40.-1.b",
+   "N": 40,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(40), $P_2$, Table 11 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(40) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/40.log"
+   }
+  },
+  {
+   "label": "41.-1.a",
+   "N": 41,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "-16227/2",
+    "b": "-6561/2",
+    "display": "(−6561√−1 − 16227)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(41), $P_1$, Table 12 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(41) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/41.log"
+   }
+  },
+  {
+   "label": "41.-1.b",
+   "N": 41,
+   "genus": 3,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "58093572573/2097152",
+    "b": "-204153832161/2097152",
+    "display": "(−204153832161√−1 + 58093572573)/2097152"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(41), $P_2$, Table 12 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(41) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/41.log"
+   }
+  },
+  {
+   "label": "42.-3.a",
+   "N": 42,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(42), $P_2$, Table 8.3 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(42) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/42.log"
+   }
+  },
+  {
+   "label": "42.-3.b",
+   "N": 42,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(42), $P_1$, Table 8.3 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(42) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/42.log"
+   }
+  },
+  {
+   "label": "43.-71.a",
+   "N": 43,
+   "genus": 3,
+   "field": {
+    "d": -71,
+    "disc": -71,
+    "lmfdb": "2.0.71.1",
+    "display": "Q(√-71)"
+   },
+   "j": {
+    "a": "-977/4",
+    "b": "-49/4",
+    "display": "(−49√−71 − 977)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(43), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.1 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(43) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/43.log"
+   }
+  },
+  {
+   "label": "43.-71.b",
+   "N": 43,
+   "genus": 3,
+   "field": {
+    "d": -71,
+    "disc": -71,
+    "lmfdb": "2.0.71.1",
+    "display": "Q(√-71)"
+   },
+   "j": {
+    "a": "-22519853936617719563123/17592186044416",
+    "b": "5111948195521623101849/17592186044416",
+    "display": "(5111948195521623101849√−71 − 22519853936617719563123)/17592186044416"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(43), $P_4$, arXiv v3: Thm 1.1 and the table of Sec. 4.1 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(43) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/43.log"
+   }
+  },
+  {
+   "label": "43.-131.a",
+   "N": 43,
+   "genus": 3,
+   "field": {
+    "d": -131,
+    "disc": -131,
+    "lmfdb": "2.0.131.1",
+    "display": "Q(√-131)"
+   },
+   "j": {
+    "a": "-5588464515419225929913951/1641284836972685388135",
+    "b": "245508467396487686583118/1641284836972685388135",
+    "display": "(245508467396487686583118√−131 − 5588464515419225929913951)/1641284836972685388135"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(43), $P_2$, arXiv v3: Thm 1.1 and the table of Sec. 4.1 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(43) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/43.log"
+   }
+  },
+  {
+   "label": "43.-131.b",
+   "N": 43,
+   "genus": 3,
+   "field": {
+    "d": -131,
+    "disc": -131,
+    "lmfdb": "2.0.131.1",
+    "display": "Q(√-131)"
+   },
+   "j": {
+    "a": "70713216722735823130811605070229181/3410605131648480892181396484375",
+    "b": "2646379314349235349704820159442238/3410605131648480892181396484375",
+    "display": "(2646379314349235349704820159442238√−131 + 70713216722735823130811605070229181)/3410605131648480892181396484375"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(43), $P_1$, arXiv v3: Thm 1.1 and the table of Sec. 4.1 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(43) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/43.log"
+   }
+  },
+  {
+   "label": "44.-7.a",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_1$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "44.-7.b",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_4$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "44.-7.c",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_5$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "44.-7.d",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_6$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "44.-7.e",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_2$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "44.-7.f",
+   "N": 44,
+   "genus": 4,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(44), $P_3$, Table 8.4 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(44) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/44.log"
+   }
+  },
+  {
+   "label": "45.-11.a",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_1$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "45.-11.b",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_2$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "45.13.a",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": 13,
+    "disc": 13,
+    "lmfdb": "2.2.13.1",
+    "display": "Q(√13)"
+   },
+   "j": {
+    "a": "-1664219/4",
+    "b": "461373/4",
+    "display": "(461373√13 − 1664219)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_4$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "45.13.b",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": 13,
+    "disc": 13,
+    "lmfdb": "2.2.13.1",
+    "display": "Q(√13)"
+   },
+   "j": {
+    "a": "-4509238226399579/64",
+    "b": "1250637664527933/64",
+    "display": "(1250637664527933√13 − 4509238226399579)/64"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_3$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "45.-39.a",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": -39,
+    "disc": -39,
+    "lmfdb": "2.0.39.1",
+    "display": "Q(√-39)"
+   },
+   "j": {
+    "a": "-1556546639145161477/70368744177664",
+    "b": "-60355066783497695/70368744177664",
+    "display": "(−60355066783497695√−39 − 1556546639145161477)/70368744177664"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_6$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "45.-39.b",
+   "N": 45,
+   "genus": 3,
+   "field": {
+    "d": -39,
+    "disc": -39,
+    "lmfdb": "2.0.39.1",
+    "display": "Q(√-39)"
+   },
+   "j": {
+    "a": "43419758443/1024",
+    "b": "2734106225/1024",
+    "display": "(2734106225√−39 + 43419758443)/1024"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(45), $P_5$, Table 8.5 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(45) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/45.log"
+   }
+  },
+  {
+   "label": "46.-7.a",
+   "N": 46,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(46), $P_1$, Table 13 of arXiv v7 (not in the published Table 13)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(46) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/46.log"
+   }
+  },
+  {
+   "label": "46.-7.b",
+   "N": 46,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(46), $P_2$, Table 13 of arXiv v7 (not in the published Table 13)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 isolated points of X_0(46) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/46.log"
+   }
+  },
+  {
+   "label": "50.-1.a",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_1$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "50.-1.b",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_2$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "50.-7.a",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "72603/88",
+    "b": "28431/88",
+    "display": "(28431√−7 + 72603)/88"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_3$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "50.-7.b",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-16806177/484",
+    "b": "-6908733/484",
+    "display": "(−6908733√−7 − 16806177)/484"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_4$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "50.-7.c",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "9463109973897330819963/24769797950537728",
+    "b": "7572746868171081826671/24769797950537728",
+    "display": "(7572746868171081826671√−7 + 9463109973897330819963)/24769797950537728"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_5$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "50.-7.d",
+   "N": 50,
+   "genus": 2,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-4132246305732385702977/8120172544",
+    "b": "1893176349653024503587/8120172544",
+    "display": "(1893176349653024503587√−7 − 4132246305732385702977)/8120172544"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "families",
+   "sources": [
+    {
+     "key": "BN15",
+     "where": "X_0(50), $P_6$, Table 16 (published; same in arXiv v7)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 isolated point of X_0(50) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/50.log"
+   }
+  },
+  {
+   "label": "51.-2.a",
+   "N": 51,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(51), $P_1$, Table 8.6 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(51) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/51.log"
+   }
+  },
+  {
+   "label": "51.-2.b",
+   "N": 51,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(51), $P_2$, Table 8.6 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(51) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/51.log"
+   }
+  },
+  {
+   "label": "51.17.a",
+   "N": 51,
+   "genus": 5,
+   "field": {
+    "d": 17,
+    "disc": 17,
+    "lmfdb": "2.2.17.1",
+    "display": "Q(√17)"
+   },
+   "j": {
+    "a": "-2770550784",
+    "b": "-671956992",
+    "display": "−671956992√17 − 2770550784"
+   },
+   "cm": -51,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(51), $P_3$, Table 8.6 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(51) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/51.log"
+   }
+  },
+  {
+   "label": "52.-1.a",
+   "N": 52,
+   "genus": 5,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(52), $P_3$, Table 8.7 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(52) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/52.log"
+   }
+  },
+  {
+   "label": "52.-1.b",
+   "N": 52,
+   "genus": 5,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(52), $P_1$, Table 8.7 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(52) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/52.log"
+   }
+  },
+  {
+   "label": "52.-1.c",
+   "N": 52,
+   "genus": 5,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(52), $P_2$, Table 8.7 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(52) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/52.log"
+   }
+  },
+  {
+   "label": "52.-3.a",
+   "N": 52,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(52), $P_4$, Table 8.7 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(52) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/52.log"
+   }
+  },
+  {
+   "label": "52.-3.b",
+   "N": 52,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(52), $P_5$, Table 8.7 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(52) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/52.log"
+   }
+  },
+  {
+   "label": "54.-2.a",
+   "N": 54,
+   "genus": 4,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(54), $P_1$, Table 8.8 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(54) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/54.log"
+   }
+  },
+  {
+   "label": "55.-11.a",
+   "N": 55,
+   "genus": 5,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(55), $P_1$, Table 8.9 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/55.log"
+   }
+  },
+  {
+   "label": "55.-19.a",
+   "N": 55,
+   "genus": 5,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(55), $P_2$, Table 8.9 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/55.log"
+   }
+  },
+  {
+   "label": "55.-19.b",
+   "N": 55,
+   "genus": 5,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(55), $P_3$, Table 8.9 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/55.log"
+   }
+  },
+  {
+   "label": "55.-159.a",
+   "N": 55,
+   "genus": 5,
+   "field": {
+    "d": -159,
+    "disc": -159,
+    "lmfdb": "2.0.159.1",
+    "display": "Q(√-159)"
+   },
+   "j": {
+    "a": "-214625676177684264671/72057594037927936",
+    "b": "2595124295410999055/72057594037927936",
+    "display": "(2595124295410999055√−159 − 214625676177684264671)/72057594037927936"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(55), $P_5$, Table 8.9 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/55.log"
+   }
+  },
+  {
+   "label": "55.-159.b",
+   "N": 55,
+   "genus": 5,
+   "field": {
+    "d": -159,
+    "disc": -159,
+    "lmfdb": "2.0.159.1",
+    "display": "Q(√-159)"
+   },
+   "j": {
+    "a": "-1607809480031/4096",
+    "b": "-306924645775/4096",
+    "display": "(−306924645775√−159 − 1607809480031)/4096"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(55), $P_4$, Table 8.9 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(55) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/55.log"
+   }
+  },
+  {
+   "label": "56.-7.a",
+   "N": 56,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(56), $P_1$, Table 8.10 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(56) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/56.log"
+   }
+  },
+  {
+   "label": "56.-7.b",
+   "N": 56,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(56), $P_4$, Table 8.10 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(56) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/56.log"
+   }
+  },
+  {
+   "label": "56.-7.c",
+   "N": 56,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(56), $P_2$, Table 8.10 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(56) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/56.log"
+   }
+  },
+  {
+   "label": "56.-7.d",
+   "N": 56,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(56), $P_3$, Table 8.10 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(56) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/56.log"
+   }
+  },
+  {
+   "label": "57.-2.a",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_9$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-2.b",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_10$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-3.a",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_6$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-3.b",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_8$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-3.c",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-3.d",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_5$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.13.a",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": 13,
+    "disc": 13,
+    "lmfdb": "2.2.13.1",
+    "display": "Q(√13)"
+   },
+   "j": {
+    "a": "-61763/2",
+    "b": "-17787/2",
+    "display": "(−17787√13 − 61763)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_12$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.13.b",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": 13,
+    "disc": 13,
+    "lmfdb": "2.2.13.1",
+    "display": "Q(√13)"
+   },
+   "j": {
+    "a": "-12215205167504087643323/2",
+    "b": "3387888351672962316333/2",
+    "display": "(3387888351672962316333√13 − 12215205167504087643323)/2"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_11$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-23.a",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "4021/4",
+    "b": "343/4",
+    "display": "(343√−23 + 4021)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_1$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-23.b",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "-1518681643605456439979/288230376151711744",
+    "b": "152503825515346075337/288230376151711744",
+    "display": "(152503825515346075337√−23 − 1518681643605456439979)/288230376151711744"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
+  {
+   "label": "57.-23.c",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "-1008947/16",
+    "b": "201439/16",
+    "display": "(201439√−23 − 1008947)/16"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_2$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   },
+   "corrections": [
+    {
+     "column": "j",
+     "printed": "(402878θ + 2212325)/32, θ² = −23",
+     "note": "The table for X_0(57) in [Box21] prints j = (402878θ + 2212325)/32 (θ² = −23) for P_2. No point of X_0(57) over Q(√−23) has this j-invariant (Φ_3(j, Y) and Φ_19(j, Y) have no root there); the j-map at the printed coordinates gives (201439√−23 − 1008947)/16, which is also the 3-isogenous j-invariant of P_1, as w_3(P_1) = P_2."
+    }
+   ]
+  },
+  {
+   "label": "57.-23.d",
+   "N": 57,
+   "genus": 5,
+   "field": {
+    "d": -23,
+    "disc": -23,
+    "lmfdb": "2.0.23.1",
+    "display": "Q(√-23)"
+   },
+   "j": {
+    "a": "-102516814328210867/1048576",
+    "b": "-56278625425021601/1048576",
+    "display": "(−56278625425021601√−23 − 102516814328210867)/1048576"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(57), $P_4$, arXiv v3: Thm 1.1 and the table of Sec. 4.4 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(57) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/57.log"
+   }
+  },
   {
    "label": "58.-1.a",
    "N": 58,
@@ -250,6 +4907,316 @@
    }
   },
   {
+   "label": "62.-3.a",
+   "N": 62,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(62), Thm 3.2(a), j=0, Theorem 3.2(a) and its proof (arXiv v2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(62) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/62.log"
+   }
+  },
+  {
+   "label": "62.-3.b",
+   "N": 62,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(62), Thm 3.2(a), j=54000, Theorem 3.2(a) and its proof (arXiv v2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(62) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/62.log"
+   }
+  },
+  {
+   "label": "63.-3.a",
+   "N": 63,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(63), $P_1$, Table 8.11 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(63) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/63.log"
+   }
+  },
+  {
+   "label": "63.-3.b",
+   "N": 63,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 3,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(63), $P_2$, Table 8.11 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "3 points of X_0(63) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/63.log"
+   }
+  },
+  {
+   "label": "63.-3.c",
+   "N": 63,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 3,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(63), $P_3$, Table 8.11 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "3 points of X_0(63) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/63.log"
+   }
+  },
+  {
+   "label": "63.-3.d",
+   "N": 63,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 3,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(63), $P_4$, Table 8.11 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "3 points of X_0(63) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/63.log"
+   }
+  },
+  {
+   "label": "64.-7.a",
+   "N": 64,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(64), $P_1$, Table 8.12 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(64) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/64.log"
+   }
+  },
+  {
+   "label": "64.-7.b",
+   "N": 64,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(64), $P_3$, Table 8.12 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(64) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/64.log"
+   }
+  },
+  {
+   "label": "64.-7.c",
+   "N": 64,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(64), $P_2$, Table 8.12 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(64) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/64.log"
+   }
+  },
+  {
+   "label": "64.-7.d",
+   "N": 64,
+   "genus": 3,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(64), $P_4$, Table 8.12 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(64) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/64.log"
+   }
+  },
+  {
    "label": "66.-2.a",
    "N": 66,
    "genus": 9,
@@ -309,6 +5276,254 @@
     "status": "verified",
     "note": "2 closed points of X_0(66) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/66.log"
+   }
+  },
+  {
+   "label": "67.-2.a",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_1$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-3.a",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_4$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-3.b",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_2$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-3.c",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-7.a",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_5$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-7.b",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_6$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-11.a",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
+   }
+  },
+  {
+   "label": "67.-43.a",
+   "N": 67,
+   "genus": 5,
+   "field": {
+    "d": -43,
+    "disc": -43,
+    "lmfdb": "2.0.43.1",
+    "display": "Q(√-43)"
+   },
+   "j": {
+    "a": "-884736000",
+    "b": "0",
+    "display": "−884736000"
+   },
+   "cm": -43,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(67), $P_8$, arXiv v3: Thm 1.1 and the table of Sec. 4.6 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(67) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/67.log"
    }
   },
   {
@@ -402,6 +5617,416 @@
     "status": "verified",
     "note": "2 closed points of X_0(68) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/68.log"
+   }
+  },
+  {
+   "label": "69.-11.a",
+   "N": 69,
+   "genus": 7,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(69), Thm 3.2(b), j=-2^15, Theorem 3.2(b) and its proof (arXiv v2); errata item 4 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(69) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/69.log"
+   }
+  },
+  {
+   "label": "69.-11.b",
+   "N": 69,
+   "genus": 7,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(69), Thm 3.2(b), j=-2^15, Theorem 3.2(b) and its proof (arXiv v2); errata item 4 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(69) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/69.log"
+   }
+  },
+  {
+   "label": "73.-1.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_5$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-1.b",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_4$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-2.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_6$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-3.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_8$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-3.b",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_9$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-3.c",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_10$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   },
+   "corrections": [
+    {
+     "column": "field",
+     "printed": "θ² = −1",
+     "note": "The table for X_0(73) in [Box21] gives P_10 over the field with θ² = −1. The printed coordinates lie on the model only over Q(√−3), the CM discriminant −27 needs that field, and the code of [Box21] uses it."
+    }
+   ]
+  },
+  {
+   "label": "73.-19.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-31.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -31,
+    "disc": -31,
+    "lmfdb": "2.0.31.1",
+    "display": "Q(√-31)"
+   },
+   "j": {
+    "a": "1809/4",
+    "b": "-6561/4",
+    "display": "(−6561√−31 + 1809)/4"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_2$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-31.b",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -31,
+    "disc": -31,
+    "lmfdb": "2.0.31.1",
+    "display": "Q(√-31)"
+   },
+   "j": {
+    "a": "-75276530483988147885303471/18889465931478580854784",
+    "b": "-218623729131479023842537441/18889465931478580854784",
+    "display": "(−218623729131479023842537441√−31 − 75276530483988147885303471)/18889465931478580854784"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_1$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-67.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -67,
+    "disc": -67,
+    "lmfdb": "2.0.67.1",
+    "display": "Q(√-67)"
+   },
+   "j": {
+    "a": "-147197952000",
+    "b": "0",
+    "display": "−147197952000"
+   },
+   "cm": -67,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_11$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
+   }
+  },
+  {
+   "label": "73.-127.a",
+   "N": 73,
+   "genus": 5,
+   "field": {
+    "d": -127,
+    "disc": -127,
+    "lmfdb": "2.0.127.1",
+    "display": "Q(√-127)"
+   },
+   "j": {
+    "a": "81450017206599109708140525/18889465931478580854784",
+    "b": "14758692270140155157349165/18889465931478580854784",
+    "display": "(14758692270140155157349165√−127 + 81450017206599109708140525)/18889465931478580854784"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Box21",
+     "where": "X_0(73), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(73) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/73.log"
    }
   },
   {
@@ -715,6 +6340,113 @@
    }
   },
   {
+   "label": "75.5.a",
+   "N": 75,
+   "genus": 5,
+   "field": {
+    "d": 5,
+    "disc": 5,
+    "lmfdb": "2.2.5.1",
+    "display": "Q(√5)"
+   },
+   "j": {
+    "a": "-327201914880",
+    "b": "146329141248",
+    "display": "146329141248√5 − 327201914880"
+   },
+   "cm": -75,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(75), $P_1$, Table 8.14 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(75) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/75.log"
+   }
+  },
+  {
+   "label": "75.-11.a",
+   "N": 75,
+   "genus": 5,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(75), $P_2$, Table 8.14 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(75) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/75.log"
+   },
+   "corrections": [
+    {
+     "column": "j",
+     "printed": "-12288000",
+     "note": "The table for X_0(75) in [OS19] prints j = −12288000 for this point (the value of the X_0(63) table printed just before it). The j-map of X_0(75) at the printed coordinates gives −32768, the j-invariant of the printed CM discriminant −11; the Magma recheck confirms the count."
+    }
+   ]
+  },
+  {
+   "label": "75.-11.b",
+   "N": 75,
+   "genus": 5,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(75), $P_3$, Table 8.14 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(75) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/75.log"
+   },
+   "corrections": [
+    {
+     "column": "j",
+     "printed": "-12288000",
+     "note": "The table for X_0(75) in [OS19] prints j = −12288000 for this point (the value of the X_0(63) table printed just before it). The j-map of X_0(75) at the printed coordinates gives −32768, the j-invariant of the printed CM discriminant −11; the Magma recheck confirms the count."
+    }
+   ]
+  },
+  {
    "label": "76.-3.a",
    "N": 76,
    "genus": 8,
@@ -777,6 +6509,130 @@
    }
   },
   {
+   "label": "77.-7.a",
+   "N": 77,
+   "genus": 7,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Bal21",
+     "where": "X_0(77), $P_3$, arXiv:2111.11399v2, Thm 3.2 and the (unnumbered) table of quadratic points in \"Magma Output\", Sec. 3"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(77) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/77.log"
+   }
+  },
+  {
+   "label": "77.-7.b",
+   "N": 77,
+   "genus": 7,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Bal21",
+     "where": "X_0(77), $P_4$, arXiv:2111.11399v2, Thm 3.2 and the (unnumbered) table of quadratic points in \"Magma Output\", Sec. 3"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(77) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/77.log"
+   }
+  },
+  {
+   "label": "77.-19.a",
+   "N": 77,
+   "genus": 7,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Bal21",
+     "where": "X_0(77), $P_1$, arXiv:2111.11399v2, Thm 3.2 and the (unnumbered) table of quadratic points in \"Magma Output\", Sec. 3"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(77) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/77.log"
+   }
+  },
+  {
+   "label": "77.-19.b",
+   "N": 77,
+   "genus": 7,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Bal21",
+     "where": "X_0(77), $P_2$, arXiv:2111.11399v2, Thm 3.2 and the (unnumbered) table of quadratic points in \"Magma Output\", Sec. 3"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(77) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/77.log"
+   }
+  },
+  {
    "label": "78.-3.a",
    "N": 78,
    "genus": 11,
@@ -836,6 +6692,68 @@
     "status": "verified",
     "note": "1 closed point of X_0(78) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/78.log"
+   }
+  },
+  {
+   "label": "81.-2.a",
+   "N": 81,
+   "genus": 4,
+   "field": {
+    "d": -2,
+    "disc": -8,
+    "lmfdb": "2.0.8.1",
+    "display": "Q(√-2)"
+   },
+   "j": {
+    "a": "8000",
+    "b": "0",
+    "display": "8000"
+   },
+   "cm": -8,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(81), $P_1$, Table 8.15 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(81) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/81.log"
+   }
+  },
+  {
+   "label": "81.-11.a",
+   "N": 81,
+   "genus": 4,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "OS19",
+     "where": "X_0(81), $P_2$, Table 8.15 (arXiv v3)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(81) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/81.log"
    }
   },
   {
@@ -1301,14 +7219,7 @@
     "status": "verified",
     "note": "1 closed point of X_0(86) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/86.log"
-   },
-   "corrections": [
-    {
-     "column": "cm_printed",
-     "printed": "-3",
-     "note": "The table for X_0(86) in [NN26] prints CM discriminant −3; the j-invariant 54000 has CM by the order of discriminant −12."
-    }
-   ]
+   }
   },
   {
    "label": "86.-7.a",
@@ -1587,14 +7498,7 @@
     "status": "verified",
     "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/88.log"
-   },
-   "corrections": [
-    {
-     "column": "multiplicity",
-     "printed": "2",
-     "note": "The table for X_0(88) in [NN26] gives multiplicity 2 for j = 16581375. There are 4 such points (8 points over Q(√−7), in conjugate pairs): the Magma recheck finds them, and so does the file 88.m of the paper's repository (assert #CMpts eq 8). The cyclic subgroups of order 8 rational over Q(√−7) on a curve with j = 16581375 are the kernels of the 2-power isogenies through the curve with j = −3375 that do not backtrack (4 of them), and there are 2 choices of the 11-part."
-    }
-   ]
+   }
   },
   {
    "label": "88.-7.f",
@@ -1625,14 +7529,7 @@
     "status": "verified",
     "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/88.log"
-   },
-   "corrections": [
-    {
-     "column": "multiplicity",
-     "printed": "2",
-     "note": "The table for X_0(88) in [NN26] gives multiplicity 2 for j = 16581375. There are 4 such points (8 points over Q(√−7), in conjugate pairs): the Magma recheck finds them, and so does the file 88.m of the paper's repository (assert #CMpts eq 8). The cyclic subgroups of order 8 rational over Q(√−7) on a curve with j = 16581375 are the kernels of the 2-power isogenies through the curve with j = −3375 that do not backtrack (4 of them), and there are 2 choices of the 11-part."
-    }
-   ]
+   }
   },
   {
    "label": "88.-7.g",
@@ -1663,14 +7560,7 @@
     "status": "verified",
     "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/88.log"
-   },
-   "corrections": [
-    {
-     "column": "multiplicity",
-     "printed": "2",
-     "note": "The table for X_0(88) in [NN26] gives multiplicity 2 for j = 16581375. There are 4 such points (8 points over Q(√−7), in conjugate pairs): the Magma recheck finds them, and so does the file 88.m of the paper's repository (assert #CMpts eq 8). The cyclic subgroups of order 8 rational over Q(√−7) on a curve with j = 16581375 are the kernels of the 2-power isogenies through the curve with j = −3375 that do not backtrack (4 of them), and there are 2 choices of the 11-part."
-    }
-   ]
+   }
   },
   {
    "label": "88.-7.h",
@@ -1701,14 +7591,472 @@
     "status": "verified",
     "note": "4 closed points of X_0(88) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/88.log"
+   }
+  },
+  {
+   "label": "91.-3.a",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
    },
-   "corrections": [
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
     {
-     "column": "multiplicity",
-     "printed": "2",
-     "note": "The table for X_0(88) in [NN26] gives multiplicity 2 for j = 16581375. There are 4 such points (8 points over Q(√−7), in conjugate pairs): the Magma recheck finds them, and so does the file 88.m of the paper's repository (assert #CMpts eq 8). The cyclic subgroups of order 8 rational over Q(√−7) on a curve with j = 16581375 are the kernels of the 2-power isogenies through the curve with j = −3375 that do not backtrack (4 of them), and there are 2 choices of the 11-part."
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -3, Section 9, p. 216 (multiplicity 2)"
     }
-   ]
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-3.b",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -3, Section 9, p. 216 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-3.c",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -12, Section 9, p. 216 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-3.d",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -12, Section 9, p. 216 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-3.e",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -27, Section 9, p. 216 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-3.f",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of a rational point of X_0^+(91), D = -27, Section 9, p. 216 (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.13.a",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": 13,
+    "disc": 13,
+    "lmfdb": "2.2.13.1",
+    "display": "Q(√13)"
+   },
+   "j": {
+    "a": "-5179536506880",
+    "b": "1436544958464",
+    "display": "1436544958464√13 − 5179536506880"
+   },
+   "cm": -91,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Vuk22",
+     "where": "X_0(91), P, arXiv:2203.10672v1, Sec. 13.4-13.6 (point P with alpha = (17+5*sqrt(13))/18)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-87.a",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -87,
+    "disc": -87,
+    "lmfdb": "2.0.87.1",
+    "display": "Q(√-87)"
+   },
+   "j": {
+    "a": "8366877442964720618049886816125/4951760157141521099596496896",
+    "b": "32028251460268098916979319375/4951760157141521099596496896",
+    "display": "(32028251460268098916979319375√−87 + 8366877442964720618049886816125)/4951760157141521099596496896"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of the exceptional point (3/2, 7/8) of X_0^+(91), Section 9, p. 216"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "91.-87.b",
+   "N": 91,
+   "genus": 7,
+   "field": {
+    "d": -87,
+    "disc": -87,
+    "lmfdb": "2.0.87.1",
+    "display": "Q(√-87)"
+   },
+   "j": {
+    "a": "-27048390693611915236875/16384",
+    "b": "6098504215856136863625/16384",
+    "display": "(6098504215856136863625√−87 − 27048390693611915236875)/16384"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "Gal02",
+     "where": "X_0(91), pullback of the exceptional point (3, 7) of X_0^+(91), Section 9, p. 216"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(91) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/91.log"
+   }
+  },
+  {
+   "label": "92.-7.a",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=-3375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 4)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
+  },
+  {
+   "label": "92.-7.b",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=-3375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 4)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
+  },
+  {
+   "label": "92.-7.c",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=-3375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 4)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
+  },
+  {
+   "label": "92.-7.d",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "-3375",
+    "b": "0",
+    "display": "−3375"
+   },
+   "cm": -7,
+   "points_with_this_j": 4,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=-3375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 4)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "4 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
+  },
+  {
+   "label": "92.-7.e",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=16581375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
+  },
+  {
+   "label": "92.-7.f",
+   "N": 92,
+   "genus": 10,
+   "field": {
+    "d": -7,
+    "disc": -7,
+    "lmfdb": "2.0.7.1",
+    "display": "Q(√-7)"
+   },
+   "j": {
+    "a": "16581375",
+    "b": "0",
+    "display": "16581375"
+   },
+   "cm": -28,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(92), Thm 3.2(c), j=16581375, Theorem 3.2(c) and its proof (arXiv v2) (multiplicity 2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(92) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/92.log"
+   }
   },
   {
    "label": "93.-3.a",
@@ -1894,6 +8242,37 @@
     "status": "verified",
     "note": "2 closed points of X_0(93) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/93.log"
+   }
+  },
+  {
+   "label": "95.-19.a",
+   "N": 95,
+   "genus": 9,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(95), $P_1$, Section 9.5, table of all quadratic points on X_0(95) (unnumbered; arXiv v2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(95) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/95.log"
    }
   },
   {
@@ -2328,14 +8707,7 @@
     "status": "verified",
     "note": "1 point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
-   },
-   "corrections": [
-    {
-     "column": "j_printed",
-     "printed": "-32678",
-     "note": "The table for X_0(99) in [NN26] prints j = −32678, a misprint: that j-invariant has no CM, while the CM discriminant −11 printed in the same row belongs to j = −32768. The Magma recheck finds exactly one point of X_0(99) over Q(√−11) with j = −32768 and none with j = −32678."
-    }
-   ]
+   }
   },
   {
    "label": "99.33.a",
@@ -2366,14 +8738,7 @@
     "status": "verified",
     "note": "1 point of X_0(99) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/99.log"
-   },
-   "corrections": [
-    {
-     "column": "multiplicity",
-     "printed": "4",
-     "note": "The table for X_0(99) in [NN26] gives this point multiplicity 4. There is exactly one: the Magma recheck finds a single point of X_0(99) over Q(√33) above this j-invariant, and so does the file 99.m of the paper's repository (assert #CMpts eq 1)."
-    }
-   ]
+   }
   },
   {
    "label": "100.-1.a",
@@ -3306,6 +9671,68 @@
    }
   },
   {
+   "label": "119.-19.a",
+   "N": 119,
+   "genus": 11,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(119), $P_1$, Section 9.7, table of all quadratic points on X_0(119) (unnumbered; arXiv v2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(119) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/119.log"
+   }
+  },
+  {
+   "label": "119.-19.b",
+   "N": 119,
+   "genus": 11,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 2,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "NV23",
+     "where": "X_0(119), $P_2$, Section 9.7, table of all quadratic points on X_0(119) (unnumbered; arXiv v2)"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "2 points of X_0(119) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/119.log"
+   }
+  },
+  {
    "label": "121.-2.a",
    "N": 121,
    "genus": 6,
@@ -3458,6 +9885,161 @@
     "status": "verified",
     "note": "1 closed point of X_0(121) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/121.log"
+   }
+  },
+  {
+   "label": "125.-1.a",
+   "N": 125,
+   "genus": 8,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(125), $P_4$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/125.log"
+   }
+  },
+  {
+   "label": "125.-1.b",
+   "N": 125,
+   "genus": 8,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(125), $P_1$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/125.log"
+   }
+  },
+  {
+   "label": "125.-11.a",
+   "N": 125,
+   "genus": 8,
+   "field": {
+    "d": -11,
+    "disc": -11,
+    "lmfdb": "2.0.11.1",
+    "display": "Q(√-11)"
+   },
+   "j": {
+    "a": "-32768",
+    "b": "0",
+    "display": "−32768"
+   },
+   "cm": -11,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(125), $P_3$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/125.log"
+   }
+  },
+  {
+   "label": "125.-19.a",
+   "N": 125,
+   "genus": 8,
+   "field": {
+    "d": -19,
+    "disc": -19,
+    "lmfdb": "2.0.19.1",
+    "display": "Q(√-19)"
+   },
+   "j": {
+    "a": "-884736",
+    "b": "0",
+    "display": "−884736"
+   },
+   "cm": -19,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(125), $P_5$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/125.log"
+   }
+  },
+  {
+   "label": "125.509.a",
+   "N": 125,
+   "genus": 8,
+   "field": {
+    "d": 509,
+    "disc": 509,
+    "lmfdb": "2.2.509.1",
+    "display": "Q(√509)"
+   },
+   "j": {
+    "a": "-2140988208276499951039156514868631437312/161051",
+    "b": "94897633897841092841200334676012564480/161051",
+    "display": "(94897633897841092841200334676012564480√509 − 2140988208276499951039156514868631437312)/161051"
+   },
+   "cm": null,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(125), $P_2$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1; j_509 printed in Sec. 1 after Thm 1.5"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "1 point of X_0(125) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+    "log": "pipeline/logs/125.log"
    }
   },
   {
@@ -3676,6 +10258,168 @@
     "note": "1 closed point of X_0(127) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
     "log": "pipeline/logs/127.log"
    }
+  },
+  {
+   "label": "169.-1.a",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "1728",
+    "b": "0",
+    "display": "1728"
+   },
+   "cm": -4,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_2$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
+  },
+  {
+   "label": "169.-1.b",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -1,
+    "disc": -4,
+    "lmfdb": "2.0.4.1",
+    "display": "Q(√-1)"
+   },
+   "j": {
+    "a": "287496",
+    "b": "0",
+    "display": "287496"
+   },
+   "cm": -16,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_1$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
+  },
+  {
+   "label": "169.-3.a",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "0",
+    "b": "0",
+    "display": "0"
+   },
+   "cm": -3,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_4$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
+  },
+  {
+   "label": "169.-3.b",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "54000",
+    "b": "0",
+    "display": "54000"
+   },
+   "cm": -12,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_3$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
+  },
+  {
+   "label": "169.-3.c",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -3,
+    "disc": -3,
+    "lmfdb": "2.0.3.1",
+    "display": "Q(√-3)"
+   },
+   "j": {
+    "a": "-12288000",
+    "b": "0",
+    "display": "−12288000"
+   },
+   "cm": -27,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_5$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
+  },
+  {
+   "label": "169.-43.a",
+   "N": 169,
+   "genus": 8,
+   "field": {
+    "d": -43,
+    "disc": -43,
+    "lmfdb": "2.0.43.1",
+    "display": "Q(√-43)"
+   },
+   "j": {
+    "a": "-884736000",
+    "b": "0",
+    "display": "−884736000"
+   },
+   "cm": -43,
+   "points_with_this_j": 1,
+   "isolated": true,
+   "isolation": "finite",
+   "sources": [
+    {
+     "key": "BNP24",
+     "where": "X_0(169), $P_6$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.2"
+    }
+   ],
+   "verification": null
   }
  ]
 }

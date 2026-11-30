@@ -1,0 +1,31 @@
+{
+ "label": "43.-71.a",
+ "N": 43,
+ "genus": 3,
+ "field": {
+  "d": -71,
+  "disc": -71,
+  "lmfdb": "2.0.71.1",
+  "display": "Q(√-71)"
+ },
+ "j": {
+  "a": "-977/4",
+  "b": "-49/4",
+  "display": "(−49√−71 − 977)/4"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "families",
+ "sources": [
+  {
+   "key": "Box21",
+   "where": "X_0(43), $P_3$, arXiv v3: Thm 1.1 and the table of Sec. 4.1 (tables unnumbered; published version not seen)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 isolated point of X_0(43) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/43.log"
+ }
+}

@@ -16,7 +16,9 @@ definition, the level N, the genus of X_0(N), its source and the result of a rec
 | `pipeline/knowledge.py` | bibliography, and for each level its source and why its quadratic points are isolated |
 | `pipeline/sources/*.tsv` | the tables of the sources, extracted from their arXiv LaTeX by `pipeline/extract_tex_tables.py` |
 | `pipeline/seed_import.py` | the initial import of the TSV tables into `data/` (refuses to run again over existing data) |
-| `pipeline/verify.py`, `pipeline/magma/` | the Magma rechecks (`fibre_counts.m`, `cm_check.m`) |
+| `pipeline/sources/<KEY>/` | later sources (Bruin-Najman, Ozman-Siksek, Box, Najman-Vukorepa, and others): `points.tsv`, `levels.tsv`, `notes.md`, the extraction scripts and their Magma checks |
+| `pipeline/import_source.py` | adds the levels of one `pipeline/sources/<KEY>/` to `data/` (only levels not yet on the site) |
+| `pipeline/verify.py`, `pipeline/magma/` | the Magma rechecks (`fibre_counts.m`, `fibre_counts_v2.m` with the infinite families, `cm_check.m`) |
 | `pipeline/logs/` | the logs of the rechecks |
 | `pipeline/external/q100` | git submodule: <https://github.com/F-Najman/q100> at a fixed revision (models and j-maps of X_0(N), code of Adžaga et al.) |
 

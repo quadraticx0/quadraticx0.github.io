@@ -1,0 +1,13 @@
+N=35 genus=3 #ratpts=4
+GROUP N=35 order=48
+OTHER N=35 D=[ <1, 2> ]
+OTHER N=35 D=[ <1, 1>, <1, 1> ]
+OTHER N=35 D=[ <1, 1>, <1, 1> ]
+QPT N=35 d=5 x=1/2*(-w - 1) y=w + 3 xseq=[ -1/2, -1/2 ] yseq=[ 3, 1 ] xmin=$.1^2 + $.1 - 1 j=-26378240*w - 58982400 jseq=[ -58982400, -26378240 ] cm=-35
+OTHER N=35 D=[ <1, 2> ]
+OTHER N=35 D=[ <1, 1>, <1, 1> ]
+OTHER N=35 D=[ <1, 2> ]
+OTHER N=35 D=[ <1, 1>, <1, 1> ]
+OTHER N=35 D=[ <1, 2> ]
+TOTAL N=35 quadratic_points=1
+SEARCH_DONE

@@ -1,0 +1,4 @@
+LEVEL 69, K=Q(sqrt(-11)), j=-32768:
+  l=3: deg psi=4, factor degrees over K: [ 1, 1, 2 ] ; #factors of degree (l-1)/2=1: 2  (0.0s)
+  l=23: deg psi=264, factor degrees over K: [ 11, 11, 242 ] ; #factors of degree (l-1)/2=11: 2  (4.4s)
+DONE 69

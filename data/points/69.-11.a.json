@@ -1,0 +1,31 @@
+{
+ "label": "69.-11.a",
+ "N": 69,
+ "genus": 7,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "NV23",
+   "where": "X_0(69), Thm 3.2(b), j=-2^15, Theorem 3.2(b) and its proof (arXiv v2); errata item 4 (multiplicity 2)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(69) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/69.log"
+ }
+}

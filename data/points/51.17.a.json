@@ -1,0 +1,31 @@
+{
+ "label": "51.17.a",
+ "N": 51,
+ "genus": 5,
+ "field": {
+  "d": 17,
+  "disc": 17,
+  "lmfdb": "2.2.17.1",
+  "display": "Q(√17)"
+ },
+ "j": {
+  "a": "-2770550784",
+  "b": "-671956992",
+  "display": "−671956992√17 − 2770550784"
+ },
+ "cm": -51,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "OS19",
+   "where": "X_0(51), $P_3$, Table 8.6 (arXiv v3)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(51) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/51.log"
+ }
+}

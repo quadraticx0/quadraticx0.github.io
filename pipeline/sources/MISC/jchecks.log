@@ -1,0 +1,20 @@
+CM j=-884736 printed=-19 magma=true -19 ok=true
+CM j=-3375 printed=-7 magma=true -7 ok=true
+CM j=16581375 printed=-28 magma=true -28 ok=true
+CM j=287496 printed=-16 magma=true -16 ok=true
+CM j=-32768 printed=-11 magma=true -11 ok=true
+CM j=1728 printed=-4 magma=true -4 ok=true
+CM j=54000 printed=-12 magma=true -12 ok=true
+CM j=0 printed=-3 magma=true -3 ok=true
+CM j=-12288000 printed=-27 magma=true -27 ok=true
+CM j=-884736000 printed=-43 magma=true -43 ok=true
+H91 $.1^2 + 10359073013760*$.1 - 3845689020776448 classno=2
+H91ROOT a=-5179536506880 b=-1436544958464 (j = a + b*sqrt(13))
+H91ROOT a=-5179536506880 b=1436544958464 (j = a + b*sqrt(13))
+J509 numerator_sign=-(v3) integral=false reaches_conjugate=true n_endpoints=1
+J509 numerator_sign=+(v2) integral=false reaches_conjugate=false n_endpoints=0
+J91 2^14: integral=false via7then13=false via13then7=false
+J91 2^14: minpoly=$.1^2 + 270483906936119115236875/8192*$.1 + 298426665940578351258810167282134068352140625/1048576
+J91 2^92: integral=false via7then13=false via13then7=false
+J91 2^92: minpoly=$.1^2 + 8366877442964720618049886816125/2475880078570760549798248448*$.1 + 14155347047265716316426730683140625/4951760157141521099596496896
+SANITY 54000 via7then13 reaches 54000: true

@@ -1,0 +1,6 @@
+DBG d=-87 2^14: #K-roots Phi7=0 Phi13=0; factor degrees Phi7=[ 8 ] Phi13=[ 14 ]
+DBG v_p(j) at primes above 2: [ -7, -13 ]; above 7: [ 0, 0 ]; above 13: [ 0, 0 ]
+DBG d=-87 2^92: #K-roots Phi7=0 Phi13=0; factor degrees Phi7=[ 8 ] Phi13=[ 14 ]
+DBG v_p(j) at primes above 2: [ -1, -91 ]; above 7: [ 1, 4 ]; above 13: [ 0, 0 ]
+DBG d=87 2^14: #K-roots Phi7=0 Phi13=0; factor degrees Phi7=[ 8 ] Phi13=[ 14 ]
+DBG d=87 2^92: #K-roots Phi7=0 Phi13=0; factor degrees Phi7=[ 8 ] Phi13=[ 14 ]

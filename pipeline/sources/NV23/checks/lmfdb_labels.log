@@ -1,0 +1,12 @@
+Cremona 20a2   LMFDB 20.a3   ainvs [0, 1, 0, -1, 0]       rank 0  #torsion 6
+Cremona 62a1   LMFDB 62.a4   ainvs [1, -1, 1, -1, 1]      rank 0  #torsion 4
+Cremona 69a1   LMFDB 69.a2   ainvs [1, 0, 1, -1, -1]      rank 0  #torsion 2
+Cremona 79a1   LMFDB 79.a1   ainvs [1, 1, 1, -2, 0]       rank 1  #torsion 1
+Cremona 83a1   LMFDB 83.a1   ainvs [1, 1, 1, 1, 0]        rank 1  #torsion 1
+Cremona 89a1   LMFDB 89.a1   ainvs [1, 1, 1, -1, 0]       rank 1  #torsion 1
+Cremona 89b1   LMFDB 89.b2   ainvs [1, 1, 0, 4, 5]        rank 0  #torsion 2
+Cremona 92b1   LMFDB 92.a1   ainvs [0, 0, 0, -1, 1]       rank 1  #torsion 1
+Cremona 92a1   LMFDB 92.b2   ainvs [0, 1, 0, 2, 1]        rank 0  #torsion 3
+Cremona 94a1   LMFDB 94.a2   ainvs [1, -1, 1, 0, -1]      rank 0  #torsion 2
+Cremona 101a1  LMFDB 101.a1  ainvs [0, 1, 1, -1, -1]      rank 1  #torsion 1
+Cremona 131a1  LMFDB 131.a1  ainvs [0, -1, 1, 1, 0]       rank 1  #torsion 1

@@ -1,0 +1,31 @@
+{
+ "label": "46.-7.a",
+ "N": 46,
+ "genus": 5,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "-3375",
+  "b": "0",
+  "display": "−3375"
+ },
+ "cm": -7,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "families",
+ "sources": [
+  {
+   "key": "BN15",
+   "where": "X_0(46), $P_1$, Table 13 of arXiv v7 (not in the published Table 13)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 isolated points of X_0(46) over this field with this j-invariant (Magma V2.30-1, 2026-11-29)",
+  "log": "pipeline/logs/46.log"
+ }
+}

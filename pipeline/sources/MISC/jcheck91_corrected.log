@@ -1,0 +1,2 @@
+GAL91 j=(-27048390693611915236875 + 6098504215856136863625*sqrt(-87))/2^14: #K-roots Phi7=1 Phi13=1; 7-then-13 reaches conj=true; 13-then-7 reaches conj=true; j integral=false (so non-CM if false)
+GAL91 j=(8366877442964720618049886816125 + 32028251460268098916979319375*sqrt(-87))/2^92: #K-roots Phi7=1 Phi13=1; 7-then-13 reaches conj=true; 13-then-7 reaches conj=true; j integral=false (so non-CM if false)

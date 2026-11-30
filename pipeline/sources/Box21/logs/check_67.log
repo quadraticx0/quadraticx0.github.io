@@ -1,0 +1,28 @@
+Loading "github_src/quadraticpoints/ozmansiksek.m"
+Loading "points_paper.m"
+MODEL N=67 modeqns_time=624.110 genus=5
+MODEL N=67 computed_equations=[
+x_0*x_2 - x_1^2 - x_1*x_3 + 2*x_1*x_4 - 2*x_2^2 + 2*x_2*x_3 - x_3^2 + x_3*x_4 - x_4^2,
+x_0*x_3 - x_1*x_2 - x_1*x_3 - 3*x_2^2 + 8*x_2*x_3 - x_2*x_4 - 2*x_3*x_4 + x_4^2,
+x_0*x_4 - 4*x_1*x_3 + x_1*x_4 - 4*x_2^2 + 9*x_2*x_3 - 2*x_2*x_4 - x_3^2 + x_3*x_4
+]
+MODEL N=67 printed_equations_define_same_curve=false
+QUOTIENT N=67 w_67 genus_of_quotient=2
+POINT N=67 P_0 d=0 on_model=true j_computed=[-147197952000] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-67 CM_printed=-67
+POINT N=67 P_1 d=-2 on_model=true j_computed=[8000 + (0)*sqrt(-2)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-8 CM_printed=-8
+AL N=67 P_1 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_2 d=-3 on_model=true j_computed=[54000 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-12 CM_printed=-12
+AL N=67 P_2 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_3 d=-3 on_model=true j_computed=[-12288000 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-27 CM_printed=-27
+AL N=67 P_3 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_4 d=-3 on_model=true j_computed=[0 + (0)*sqrt(-3)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-3 CM_printed=-3
+AL N=67 P_4 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_5 d=-7 on_model=true j_computed=[-3375 + (0)*sqrt(-7)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-7 CM_printed=-7
+AL N=67 P_5 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_6 d=-7 on_model=true j_computed=[16581375 + (0)*sqrt(-7)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-28 CM_printed=-28
+AL N=67 P_6 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_7 d=-11 on_model=true j_computed=[-32768 + (0)*sqrt(-11)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-11 CM_printed=-11
+AL N=67 P_7 [ w_67:P^sigma ] Qcurve_printed=w67
+POINT N=67 P_8 d=-43 on_model=true j_computed=[-884736000 + (0)*sqrt(-43)] (num/den) j_equals_printed=true same_minpoly_as_printed=true CM_computed=-43 CM_printed=-43
+AL N=67 P_8 [ w_67:P^sigma ] Qcurve_printed=w67
+DONE N=67 total_time=624.140

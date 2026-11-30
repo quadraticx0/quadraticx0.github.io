@@ -1,0 +1,11 @@
+Loading "models_and_maps.m"
+GENUS 38 4
+BASESCHEME 38 0 6
+NOTE 38 base point [ 0, 0, 1/2*r, 1 ]: j evaluated at the conjugate point
+FIBRE 38 -2 8000 0 2 0 1 2
+ISOLATED 38 -2 8000 0 1 0
+FIBRE 38 -3 0 0 2 0 1 0
+ISOLATED 38 -3 0 0 1 0
+FIBRE 38 -3 54000 0 2 0 1 0
+ISOLATED 38 -3 54000 0 1 0
+DONE 38

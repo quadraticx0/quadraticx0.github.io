@@ -1,0 +1,6 @@
+N=71 genus=6 #ratpts=2
+GROUP N=71 order=35
+OTHER N=71 D=[ <1, 2> ]
+OTHER N=71 D=[ <1, 2> ]
+TOTAL N=71 quadratic_points=0
+SEARCH_DONE

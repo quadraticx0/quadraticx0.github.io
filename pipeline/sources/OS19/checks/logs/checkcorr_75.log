@@ -1,0 +1,25 @@
+Loading "os_modEqns_copy.m"
+Loading "os19_data.m"
+Loading "os19_corr.m"
+MODEL N=75 genus=5 n=25 cpu=4.380
+COMPUTED_EQNS N=75 [
+x_0*x_2 - x_1^2 - x_3^2 - 4*x_4^2,
+x_0*x_3 - x_1*x_2 + x_1*x_4 + x_3*x_4 - 3*x_4^2,
+x_0*x_4 - x_1*x_3 - x_2*x_4
+]
+PRINTED_MODEL_IN_IDEAL N=75 [ false, false, false ]
+MODEL_IDEALS_EQUAL N=75 false
+PT N=75 P_1 d=5 on_model=true dropped=0 j_computed=[-327201914880,146329141248] (a,b in a+b*sqrt(d), via direct) j_printed=[-327201914880,146329141248] match=true match_conj=false CM=-75 printedCM=-75
+PT N=75 P_2 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via direct) j_printed=[-12288000,0] match=false match_conj=false CM=-11 printedCM=-11
+PT N=75 P_3 d=-11 on_model=true dropped=0 j_computed=[-32768,0] (a,b in a+b*sqrt(d), via place) j_printed=[-12288000,0] match=false match_conj=false CM=-11 printedCM=-11
+DISTINCT N=75 checked 3 points
+AL N=75 P_1 w_3 -> [ P_1^sigma ]
+AL N=75 P_1 w_25 -> [ P_1^sigma ]
+AL N=75 P_1 w_75 -> [ P_1 ]
+AL N=75 P_2 w_3 -> [ P_3 ]
+AL N=75 P_2 w_25 -> [ P_3^sigma ]
+AL N=75 P_2 w_75 -> [ P_2^sigma ]
+AL N=75 P_3 w_3 -> [ P_2 ]
+AL N=75 P_3 w_25 -> [ P_2^sigma ]
+AL N=75 P_3 w_75 -> [ P_3^sigma ]
+CHECK_DONE N=75 cpu=4.590
