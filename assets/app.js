@@ -23,18 +23,45 @@
   }
   const minus = (s) => String(s).replace(/-/g, "−");
   const X0 = (N) => el("span", { class: "m" }, ["X", el("sub", null, "0"), "(" + N + ")"]);
-  const fieldText = (d) => "ℚ(√" + minus(d) + ")";
+  // a square root with a vinculum over the radicand
+  const sqrt = (r) => el("span", { class: "sqrt" }, ["√", el("span", { class: "rad" }, minus(r))]);
+  // plain text from the data (notes, sources, j-invariants) -> nodes: √33 and √−3 get a vinculum,
+  // X_0(N), P_13, w_91, Φ_3 get subscripts, X_0^+ and 2^15 superscripts, Q(√d) and Q(i) become ℚ(√d) and ℚ(i),
+  // and TeX dollars are dropped
+  function rich(s) {
+    const out = [];
+    const re = /√([−-]?\d+|[a-zA-Z])|(?<![A-Za-z0-9])([A-Za-zΑ-Ωα-ω])_\{?(\d+|[A-Za-z])\}?(?:\^\{?([+*])\}?(\([^()\s]*\))?)?|\^\{?([+*]|\d+)\}?|\bQ(?=\((?:√|i\)))/g;
+    const t = String(s).replace(/\$/g, "");
+    let last = 0, m;
+    while ((m = re.exec(t))) {
+      if (m.index > last) out.push(t.slice(last, m.index));
+      if (m[1] !== undefined) out.push(sqrt(m[1]));
+      else if (m[2] !== undefined && m[4] !== undefined)   // X_0^+(91): scripts stacked, no line break inside
+        out.push(el("span", { class: "nb" }, [m[2], el("span", { class: "ss" }, [el("span", null, m[4]), el("span", null, m[3])]), m[5] || ""]));
+      else if (m[2] !== undefined) out.push(m[2], el("sub", null, m[3]));
+      else if (m[6] !== undefined) out.push(el("sup", null, m[6]));
+      else out.push("ℚ");
+      last = re.lastIndex;
+    }
+    if (last < t.length) out.push(t.slice(last));
+    return out;
+  }
+  // the same for title attributes, which cannot hold markup: X_0(22) -> X₀(22), X_0^+ -> X₀⁺
+  const plain = (s) => String(s).replace(/\$/g, "").replace(/_\{?(\d+)\}?/g, (m, d) => d.split("").map((c) => "₀₁₂₃₄₅₆₇₈₉"[+c]).join(""))
+    .replace(/\^\{?\+\}?/g, "⁺");
+  const fieldText = (d) => "ℚ(√" + minus(d) + ")";   // plain text, for <option> and title attributes
+  const fieldNode = (d) => el("span", { class: "m" }, ["ℚ(", sqrt(d), ")"]);
   function fieldCell(f) {
-    return el("span", null, [el("span", { class: "m" }, fieldText(f.d)),
+    return el("span", null, [fieldNode(f.d),
       el("a", { class: "lmfdb", href: "https://beta.lmfdb.org/NumberField/" + f.lmfdb, title: "LMFDB " + f.lmfdb }, "LMFDB")]);
   }
-  function jText(p) { return minus(p.j.display); }
+  function jText(p) { return rich(minus(p.j.display)); }
   const cmText = (cm) => (cm === null || cm === undefined) ? "no" : minus(cm);
   function sourceLinks(srcs, sources) {
     return el("span", null, srcs.map((s, i) => {
       const S = sources[s.key] || {};
-      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: S.cite || s.key }, S.short || s.key),
-        s.where ? el("span", { class: "muted" }, " (" + s.where.replace(/\$/g, "") + ")") : null]);
+      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: plain(S.cite || s.key) }, S.short || s.key),
+        s.where ? el("span", { class: "muted" }, [" (", ...rich(s.where), ")"]) : null]);
     }));
   }
   // compact form for tables: "Adžaga et al. 2024, P₃"
@@ -47,7 +74,7 @@
     return el("span", null, srcs.map((s, i) => {
       const S = sources[s.key] || {};
       const pn = pointName(s.where);
-      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: (S.cite || s.key) + (s.where ? " — " + s.where.replace(/\$/g, "") : "") }, S.tag || S.short || s.key),
+      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: plain((S.cite || s.key) + (s.where ? " — " + s.where : "")) }, S.tag || S.short || s.key),
         pn ? ", " + pn : null]);
     }));
   }
@@ -61,7 +88,7 @@
   function isolationText(lv) {
     const C = X0(lv.N);
     if (lv.isolation === "finite") return ["The source proves that ", C, " has only finitely many quadratic points, so every quadratic point on it is isolated (", el("a", { href: "about.html#isolated" }, "why"), ")."];
-    if (lv.isolation === "families") return [C, " has infinitely many quadratic points: ", lv.families_text || "", ". The isolated quadratic points are the ones outside these families (", el("a", { href: "about.html#isolated" }, "why"), ")."];
+    if (lv.isolation === "families") return [C, " has infinitely many quadratic points: ", ...rich(lv.families_text || ""), ". The isolated quadratic points are the ones outside these families (", el("a", { href: "about.html#isolated" }, "why"), ")."];
     if (lv.isolation === "genus") return [C, " has genus " + lv.genus + ", so every quadratic point moves in a pencil (Riemann–Roch) and none is isolated."];
     if (lv.isolation === "rank") return [C, " has genus 2 and its Jacobian has positive rank over ℚ, so every quadratic point is AV-parametrized and none is isolated (", el("a", { href: "about.html#isolated" }, "why"), ")."];
     return [lv.isolation];
@@ -111,7 +138,7 @@
       el("td", { class: "poly" }, jText(p)),
       el("td", { class: "num" }, cmText(p.cm)),
       el("td", { class: "num", title: "closed points on this X₀(N) with the same field and j-invariant (up to conjugation)" }, String(p.points_with_this_j)),
-      el("td", null, [shortSources(p.sources, sources), p.corrections ? el("span", { class: "chip warn", title: p.corrections.map((c) => c.note).join(" ") }, "corrected") : null]),
+      el("td", null, [shortSources(p.sources, sources), p.corrections ? el("span", { class: "chip warn", title: plain(p.corrections.map((c) => c.note).join(" ")) }, "corrected") : null]),
     ]);
     tr.addEventListener("click", (ev) => { if (ev.target.tagName !== "A") location.href = "point.html?label=" + encodeURIComponent(p.label); });
     return tr;
@@ -157,9 +184,9 @@
         el("td", { class: "num" }, String(lv.genus)),
         el("td", { class: "num" }, String(lv.n_points)),
         el("td", { class: "num" }, String(lv.n_noncm)),
-        el("td", { title: lv.families_text || "" }, { finite: "finite", families: "families", genus: "genus ≤ 1", rank: "genus 2, rank > 0" }[lv.isolation] || lv.isolation),
-        el("td", null, lv.fields.map(fieldText).join(", ") || "—"),
-        el("td", null, el("a", { href: S0.url, title: S0.cite }, S0.tag || S0.short || lv.source)),
+        el("td", { title: plain(lv.families_text || "") }, { finite: "finite", families: "families", genus: "genus ≤ 1", rank: "genus 2, rank > 0" }[lv.isolation] || lv.isolation),
+        el("td", null, lv.fields.length ? lv.fields.map((d, i) => [i ? ", " : "", fieldNode(d)]).flat() : "—"),
+        el("td", null, el("a", { href: S0.url, title: plain(S0.cite || "") }, S0.tag || S0.short || lv.source)),
         el("td", null, lv.n_points ? statusChip(lv.verification) : el("span", { class: "muted" }, "—")),
       ]);
       tr.addEventListener("click", (ev) => { if (ev.target.tagName !== "A") location.href = "level.html?N=" + lv.N; });
@@ -184,10 +211,10 @@
       el("dl", { class: "facts" }, [
         el("dt", null, "genus"), el("dd", null, String(lv.genus)),
         el("dt", null, "isolated quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : (lv.isolation === "finite" ? "none (no non-cuspidal quadratic points at all)" : "none")),
-        el("dt", null, "source"), el("dd", null, [el("a", { href: S0.url }, S0.cite || lv.source), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.replace("https://", ""))]) : null]),
+        el("dt", null, "source"), el("dd", null, [el("a", { href: S0.url }, rich(S0.cite || lv.source)), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.replace("https://", ""))]) : null]),
         el("dt", null, "isolation"), el("dd", null, isolationText(lv)),
-        lv.note ? el("dt", null, "note") : null, lv.note ? el("dd", null, lv.note) : null,
-        el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, lv.verification.note || "") : null] : "—"),
+        lv.note ? el("dt", null, "note") : null, lv.note ? el("dd", null, rich(lv.note)) : null,
+        el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, rich(lv.verification.note || "")) : null] : "—"),
       ]));
     if (!pts.length) return;
     const table = el("table", { class: "data" }, [el("thead", null, el("tr", null, ["label", "field", "j-invariant", "CM", "same j", "source"].map((h) => el("th", null, h)))),
@@ -211,7 +238,7 @@
       el("dl", { class: "facts" }, [
         el("dt", null, "curve"), el("dd", null, [X0(p.N), ", genus " + p.genus]),
         el("dt", null, "field of definition"), el("dd", null, fieldCell(p.field)),
-        el("dt", null, "j-invariant"), el("dd", { class: "poly" }, [jText(p), p.j.b !== "0" ? el("span", { class: "muted" }, " (the Galois conjugate point has the conjugate j-invariant)") : null]),
+        el("dt", null, "j-invariant"), el("dd", { class: "poly" }, [...jText(p), p.j.b !== "0" ? el("span", { class: "muted" }, " (the Galois conjugate point has the conjugate j-invariant)") : null]),
         el("dt", null, "CM"), el("dd", null, p.cm === null ? "no" : ["yes, by the order of discriminant ", minus(p.cm)]),
         el("dt", null, "isolated"), el("dd", null, ["yes. ", ...isolationText(lv)]),
         el("dt", null, "same j-invariant"), el("dd", null, same.length > 1
@@ -221,8 +248,8 @@
           : "this is the only such point"),
         el("dt", null, "source"), el("dd", null, sourceLinks(p.sources, S.sources)),
         p.corrections ? el("dt", null, "correction") : null,
-        p.corrections ? el("dd", null, p.corrections.map((c) => c.note).join(" ")) : null,
-        el("dt", null, "recheck"), el("dd", null, [statusChip(p.verification), p.verification ? el("span", { class: "muted" }, " " + (p.verification.note || "")) : null]),
+        p.corrections ? el("dd", null, rich(p.corrections.map((c) => c.note).join(" "))) : null,
+        el("dt", null, "recheck"), el("dd", null, [statusChip(p.verification), p.verification ? el("span", { class: "muted" }, [" ", ...rich(p.verification.note || "")]) : null]),
       ]));
   }
 
@@ -230,7 +257,7 @@
   async function renderAbout() {
     const [P, S] = await Promise.all([load("points"), load("sources")]);
     const ul = document.getElementById("sources");
-    for (const [k, s] of Object.entries(S.sources)) ul.append(el("li", { id: "src-" + k }, ["[" + k + "] ", s.cite, " ", s.url ? el("a", { href: s.url }, s.url.replace("https://", "")) : null]));
+    for (const [k, s] of Object.entries(S.sources)) ul.append(el("li", { id: "src-" + k }, ["[" + k + "] ", ...rich(s.cite), " ", s.url ? el("a", { href: s.url }, s.url.replace("https://", "")) : null]));
     const cl = document.getElementById("corrections");
     const byNote = new Map();
     for (const p of P.points) for (const c of (p.corrections || [])) {
@@ -239,7 +266,7 @@
     }
     if (!byNote.size) cl.append(el("li", null, "none"));
     for (const [note, labels] of byNote)
-      cl.append(el("li", null, [...labels.map((l, i) => [i ? ", " : "", el("a", { href: "point.html?label=" + l }, l)]).flat(), ": ", note]));
+      cl.append(el("li", null, [...labels.map((l, i) => [i ? ", " : "", el("a", { href: "point.html?label=" + l }, l)]).flat(), ": ", ...rich(note)]));
   }
 
   chrome();

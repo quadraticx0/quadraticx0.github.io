@@ -154,11 +154,11 @@ def _family_tokens(spec):
             if parts[1] == 'nonAL':
                 text.append('the fibres of the hyperelliptic map (the hyperelliptic involution is not an Atkin–Lehner involution)')
             else:
-                text.append('the fibres of the hyperelliptic map X_0(N) → X_0(N)/%s ≅ ℙ¹' % parts[1].replace('w_', 'w'))
+                text.append('the fibres of the hyperelliptic map X_0(N) → X_0(N)/%s ≅ ℙ¹' % parts[1])
         elif parts[0] == 'ell':
             d = parts[1].replace('w_', '').replace('w', '')
             toks.append('w' + d)
-            text.append('the pullbacks of the rational points of X_0(N)/w%s, the elliptic curve %s of rank %s' % (d, parts[2], parts[3]))
+            text.append('the pullbacks of the rational points of X_0(N)/w_%s, the elliptic curve %s of rank %s' % (d, parts[2], parts[3]))
         else:
             raise ValueError(f)
     return toks, '; '.join(text)

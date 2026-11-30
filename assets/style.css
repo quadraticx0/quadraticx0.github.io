@@ -142,6 +142,23 @@ main p.wide { max-width: none; }
   font-style: normal;
   color: var(--fg);
 }
+/* square root with a vinculum: √ followed by the radicand under an overline */
+.sqrt { white-space: nowrap; }
+/* stacked superscript over subscript, as in X_0^+ */
+.nb { white-space: nowrap; }
+.ss {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: 0.5em;
+  font-size: 0.72em;
+  line-height: 1.12;
+  text-align: left;
+}
+.sqrt .rad {
+  border-top: 0.07em solid currentColor;
+  padding: 0 0.08em 0 0.06em;
+  margin-left: -0.04em;
+}
 code, pre { font-family: var(--mono); }
 p code, li code, td code, dd code {
   font-size: 0.9em;
