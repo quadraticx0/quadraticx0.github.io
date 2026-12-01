@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from common import field_info, genus_X0, j_display, write_json  # noqa: E402
 import knowledge  # noqa: E402
 
-SOURCE_FILES = ['AKMNOV24_tables.tsv', 'NN26_tables.tsv', 'NN26-93_tables.tsv']
+SOURCE_FILES = ['AKMNOV24_tables.tsv', 'NN26_tables.tsv']
 
 
 def parse_j(s, d):

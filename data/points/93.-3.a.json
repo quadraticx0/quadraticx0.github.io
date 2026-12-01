@@ -19,8 +19,8 @@
  "isolation": "finite",
  "sources": [
   {
-   "key": "NN26-93",
-   "where": "X_0(93), 93.m (multiplicity 2)"
+   "key": "NN26",
+   "where": "X_0(93), $P_1$ (multiplicity 2)"
   }
  ],
  "verification": {

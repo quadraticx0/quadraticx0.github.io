@@ -19,20 +19,10 @@ SOURCES = {
         "short": "Najman, Novak (2026)",
         "tag": "Najman–Novak 2026",
         "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, "
-                "Res. Number Theory 12 (2026), 23; corrected version arXiv:2508.14480v2.",
+                "Res. Number Theory 12 (2026), 23; the level N = 93 and the corrections are in arXiv:2508.14480v2.",
         "url": "https://arxiv.org/abs/2508.14480",
         "code": "https://github.com/F-Najman/q100",
         "theorem": "Section 4 and the tables in Section 5",
-    },
-    "NN26-93": {
-        "short": "Najman, Novak (2026), level 93",
-        "tag": "Najman–Novak 2026, 93.m",
-        "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, "
-                "Res. Number Theory 12 (2026), 23; the level N = 93, missing from the published version, is done in "
-                "the file 93.m of the paper's repository.",
-        "url": "https://github.com/F-Najman/q100/blob/501d421d7ebc26d8129d3fc4e4b1121e67688881/93.m",
-        "code": "https://github.com/F-Najman/q100",
-        "theorem": "the file 93.m",
     },
     "HS91": {
         "short": "Harris, Silverman (1991)",
@@ -52,21 +42,20 @@ SOURCES = {
 # quadratic point is isolated.  "finite" means: the source proves that X_0(N) has only finitely many
 # quadratic points, so every quadratic point is isolated (see about.html).
 _AKMNOV = [58, 68, 74, 76, 80, 85, 97, 98, 100, 103, 107, 109, 113, 121, 127]
-_NN = [66, 70, 78, 82, 84, 86, 87, 88, 90, 96, 99]
+_NN = [66, 70, 78, 82, 84, 86, 87, 88, 90, 93, 96, 99]
 
 LEVELS = {}
 for _N in _AKMNOV:
     LEVELS[_N] = {"source": "AKMNOV24", "isolation": "finite"}
 for _N in _NN:
     LEVELS[_N] = {"source": "NN26", "isolation": "finite"}
-LEVELS[93] = {"source": "NN26-93", "isolation": "finite"}
 
 # Corrections to the printed source tables.  seed_import.py checks the printed value against the
 # extracted table (pipeline/sources/*.tsv), applies the correction, and attaches the note to the points.
 CORRECTIONS = []
-# The Najman-Novak tables (pipeline/sources/NN26_tables.tsv) are extracted from the corrected version of the
-# paper (main_corrected.tex of the authors' Overleaf project, uploaded as arXiv:2508.14480v2), which fixes the
-# four misprints of arXiv v1 and of the published version; see pipeline/sources/NN26_notes.md.
+# The Najman-Novak tables (pipeline/sources/NN26_tables.tsv) are extracted from the source of arXiv:2508.14480v2,
+# which adds the level 93 (Table 12) and fixes the four misprints of arXiv v1 and of the published version;
+# see pipeline/sources/NN26_notes.md.
 
 
 # ---------------------------------------------------------------------------------------------------

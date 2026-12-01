@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:47:38Z",
+ "generated": "2026-12-01T06:42:34Z",
  "sources": {
   "AKMNOV24": {
    "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
@@ -13,18 +13,10 @@
   "NN26": {
    "short": "Najman, Novak (2026)",
    "tag": "Najman–Novak 2026",
-   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; corrected version arXiv:2508.14480v2.",
+   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; the level N = 93 and the corrections are in arXiv:2508.14480v2.",
    "url": "https://arxiv.org/abs/2508.14480",
    "code": "https://github.com/F-Najman/q100",
    "theorem": "Section 4 and the tables in Section 5"
-  },
-  "NN26-93": {
-   "short": "Najman, Novak (2026), level 93",
-   "tag": "Najman–Novak 2026, 93.m",
-   "cite": "F. Najman, I. Novak, Quadratic points on modular curves X_0(N) for N ≤ 100, Res. Number Theory 12 (2026), 23; the level N = 93, missing from the published version, is done in the file 93.m of the paper's repository.",
-   "url": "https://github.com/F-Najman/q100/blob/501d421d7ebc26d8129d3fc4e4b1121e67688881/93.m",
-   "code": "https://github.com/F-Najman/q100",
-   "theorem": "the file 93.m"
   },
   "HS91": {
    "short": "Harris, Silverman (1991)",
