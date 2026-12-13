@@ -1,0 +1,31 @@
+{
+ "label": "191.2036079533.a",
+ "N": 191,
+ "genus": 16,
+ "field": {
+  "d": 2036079533,
+  "disc": 2036079533,
+  "lmfdb": "2.2.2036079533.1",
+  "display": "Q(√2036079533)"
+ },
+ "j": {
+  "a": "2891249511562231668955764266428063102082570956800000",
+  "b": "64074939271375546714155254091066566840131584000",
+  "display": "64074939271375546714155254091066566840131584000√2036079533 + 2891249511562231668955764266428063102082570956800000"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(191), $P_5$, Adžaga, Chidambaram, Keller and Padurariu, Table 6"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(191) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/191.log"
+ }
+}

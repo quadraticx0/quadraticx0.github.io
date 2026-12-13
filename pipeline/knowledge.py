@@ -130,7 +130,25 @@ SOURCES.update({
     },
 })
 
-_STAGED = ["BN15", "NV23", "OS19", "MISC", "Box21"]
+SOURCES.update({
+    "N26": {
+        "short": "Najman 2026 (unpublished)",
+        "tag": "Najman 2026 (unpublished)",
+        "cite": "F. Najman, Quadratic points on X₀(N) through level 200, 2026 (unpublished).",
+        "url": "proofs/najman-2026.html",
+        "code": "proofs/najman-2026.zip",
+        "theorem": "Classification through level 200",
+    },
+    "MJN": {
+        "short": "Michaud-Jacobs and Najman",
+        "tag": "Michaud-Jacobs–Najman",
+        "cite": "P. Michaud-Jacobs and F. Najman, Quadratic points on X₀(163).",
+        "url": "https://arxiv.org/abs/2310.10432",
+        "theorem": "Theorem 1 and Table 1",
+    },
+})
+
+_STAGED = ["N26", "BN15", "NV23", "OS19", "MISC", "Box21"]
 
 
 def _family_tokens(spec):
@@ -221,3 +239,5 @@ SOURCES["genus01"] = {
 GENUS01 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 16, 18, 25, 11, 14, 15, 17, 19, 20, 21, 24, 27, 32, 36, 49]
 for _N in GENUS01:
     LEVELS[_N] = {"source": "genus01", "isolation": "genus", "families": [], "families_text": ""}
+
+LEVEL_NOTES.update({n: r["reason"] for n, r in LEVELS.items() if r["source"] == "N26"})

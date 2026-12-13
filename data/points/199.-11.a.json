@@ -1,0 +1,31 @@
+{
+ "label": "199.-11.a",
+ "N": 199,
+ "genus": 16,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(199), $P_2$, CM subgroup 199=(1,122)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(199) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/199.log"
+ }
+}

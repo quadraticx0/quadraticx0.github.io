@@ -1,0 +1,16 @@
+GENUS 145 13
+N genus degree m q-bound 145 13 180 10 421
+trial 1
+basis 228 0.210
+kernel 0.320 1 + 240*q + 2160*q^2 + 6720*q^3 + O(q^4)
+q - 24*q^2 + 252*q^3 + O(q^4)
+Time: 50.040
+relations 48 48 50.370
+Time: 10.320
+Time: 0.870
+1728 204 61.770
+FIBRE 145 -1 1728 0 4 0 2 0
+Time: 0.910
+287496 204 65.470
+FIBRE 145 -1 287496 0 4 0 2 0
+DONE 145

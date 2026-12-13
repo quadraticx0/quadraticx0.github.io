@@ -1,0 +1,31 @@
+{
+ "label": "123.41.a",
+ "N": 123,
+ "genus": 13,
+ "field": {
+  "d": 41,
+  "disc": 41,
+  "lmfdb": "2.2.41.1",
+  "display": "Q(√41)"
+ },
+ "j": {
+  "a": "-677073420288000",
+  "b": "105741103104000",
+  "display": "105741103104000√41 − 677073420288000"
+ },
+ "cm": -123,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(123), $P_3$, CM subgroup 3=(1,1) 41=(1,39)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(123) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/123.log"
+ }
+}

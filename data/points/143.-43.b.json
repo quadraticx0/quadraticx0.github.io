@@ -1,0 +1,31 @@
+{
+ "label": "143.-43.b",
+ "N": 143,
+ "genus": 13,
+ "field": {
+  "d": -43,
+  "disc": -43,
+  "lmfdb": "2.0.43.1",
+  "display": "Q(√-43)"
+ },
+ "j": {
+  "a": "-884736000",
+  "b": "0",
+  "display": "−884736000"
+ },
+ "cm": -43,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(143), $P_2$, CM subgroup 11=(0,1) 13=(1,6)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(143) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/143.log"
+ }
+}

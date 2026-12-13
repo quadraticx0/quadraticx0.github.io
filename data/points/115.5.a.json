@@ -1,0 +1,31 @@
+{
+ "label": "115.5.a",
+ "N": 115,
+ "genus": 11,
+ "field": {
+  "d": 5,
+  "disc": 5,
+  "lmfdb": "2.2.5.1",
+  "display": "Q(√5)"
+ },
+ "j": {
+  "a": "-213932305612800",
+  "b": "95673435586560",
+  "display": "95673435586560√5 − 213932305612800"
+ },
+ "cm": -115,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(115), $P_5$, CM subgroup 5=(1,3) 23=(1,21)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(115) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/115.log"
+ }
+}

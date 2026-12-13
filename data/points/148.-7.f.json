@@ -1,0 +1,31 @@
+{
+ "label": "148.-7.f",
+ "N": 148,
+ "genus": 17,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "16581375",
+  "b": "0",
+  "display": "16581375"
+ },
+ "cm": -28,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(148), $P_11$, CM subgroup 4=(1,1) 37=(1,24)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(148) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/148.log"
+ }
+}

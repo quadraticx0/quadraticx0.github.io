@@ -9,7 +9,8 @@ Usage:
   python3 -I pipeline/verify.py --cm                   # run cm_check.m on all j-invariants, log to pipeline/logs/cm.log
   python3 -I pipeline/verify.py --record-cm            # compare pipeline/logs/cm.log with the CM field of every point
 
-What is rechecked for a level N: the genus of the canonical model, and for every pair (K, j) occurring among
+For N26, MJN and N = 169 use the canonical pencil or the CM orbit computation in pipeline/magma.
+For the other sources we recheck the genus of the canonical model, and for every pair (K, j) occurring among
 the points of X_0(N), the number of closed quadratic points of X_0(N) above j, which must equal the number
 of points listed with that (K, j).  The model of X_0(N) and its j-map are computed with the code of
 [AKMNOV24] as shipped in the q100 repository (pipeline/external/q100).  Completeness of the list of
@@ -63,6 +64,10 @@ def run(N):
     log = os.path.join(ROOT, 'pipeline', 'logs', '%d.log' % N)
     fams = ','.join(knowledge.LEVELS[N].get('families', []))
     cmd = [MAGMA, '-b', 'N:=%d' % N, 'Groups:=%s' % gpath, 'Q100:=%s' % Q100, 'Families:=%s' % fams, SCRIPT]
+    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'MJN'):
+        canonical = {111, 118, 123, 133, 137, 141, 142, 143, 145, 147, 155, 159, 169, 178, 183, 185, 187, 191, 193}
+        script = 'fibres.m' if N in canonical else 'cm_orbits.m'
+        cmd = [MAGMA, '-b', 'LevelN:=%d' % N, 'Groups:=%s' % gpath, script]
     with open(log, 'w') as f:
         subprocess.run(cmd, cwd=os.path.join(ROOT, 'pipeline', 'magma'), stdout=f, stderr=subprocess.STDOUT, check=False)
 
@@ -92,6 +97,12 @@ def record(N, version):
     done = re.search(r'^DONE %d$' % N, text, re.M) is not None
     undetermined = re.findall(r'^UNDETERMINED .*$', text, re.M)
     rows, ok = [], done and not undetermined
+    method = None
+    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'MJN'):
+        assert 'error' not in text.lower() and '>>' not in text and done and genus
+        assert int(genus[1]) == points_of(N)[0][1]['genus']
+        assert set(g) == set(found)
+        method = 'CM orbits' if 'METHOD CM orbits' in text else 'canonical pencil'
     for (d, a, b), labels in g.items():
         n = found.get((d, a, b))
         rows.append(OrderedDict([('d', d), ('a', str(a)), ('b', str(b)), ('listed', len(labels)), ('found', n), ('labels', labels)]))
@@ -108,6 +119,9 @@ def record(N, version):
     v = OrderedDict([('N', N), ('status', status), ('note', note), ('date', date), ('magma', version),
                      ('genus_of_model', int(genus.group(1)) if genus else None), ('groups', rows),
                      ('log', 'pipeline/logs/%d.log' % N)])
+    if method:
+        v['method'] = method
+        v['note'] += ' (' + method + ')'
     write_json(os.path.join(ROOT, 'data', 'verification', '%d.json' % N), v)
     for fn, p in points_of(N):
         row = next(r for r in rows if p['label'] in r['labels'])
@@ -116,6 +130,8 @@ def record(N, version):
             ('note', ('%d %spoint%s of X_0(%d) over this field with this j-invariant (Magma %s, %s)'
                       % (row['found'], 'isolated ' if knowledge.LEVELS[N].get('families') else '', '' if row['found'] == 1 else 's', N, version, date)) if row['found'] is not None else note),
             ('log', 'pipeline/logs/%d.log' % N)])
+        if method:
+            p['verification']['note'] += ' (' + method + ')'
         write_json(fn, p)
     print('level %d: %s' % (N, status if ok else note))
 

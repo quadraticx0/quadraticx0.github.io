@@ -57,10 +57,13 @@
   }
   function jText(p) { return rich(minus(p.j.display)); }
   const cmText = (cm) => (cm === null || cm === undefined) ? "no" : minus(cm);
-  function sourceLinks(srcs, sources) {
+  function reference(S, N) {
+    return S.url === "proofs/najman-2026.html" ? S.url + "#N" + N : (S.url || "#");
+  }
+  function sourceLinks(srcs, sources, N) {
     return el("span", null, srcs.map((s, i) => {
       const S = sources[s.key] || {};
-      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: plain(S.cite || s.key) }, S.short || s.key),
+      return el("span", null, [i ? "; " : "", el("a", { href: reference(S, N), title: plain(S.cite || s.key) }, S.short || s.key),
         s.where ? el("span", { class: "muted" }, [" (", ...rich(s.where), ")"]) : null]);
     }));
   }
@@ -70,11 +73,11 @@
     const m = /\$P_\{?(\d+)\}?\$/.exec(where || "");
     return m ? "P" + m[1].split("").map((c) => SUB[+c]).join("") : null;
   }
-  function shortSources(srcs, sources) {
+  function shortSources(srcs, sources, N) {
     return el("span", null, srcs.map((s, i) => {
       const S = sources[s.key] || {};
       const pn = pointName(s.where);
-      return el("span", null, [i ? "; " : "", el("a", { href: S.url || "#", title: plain((S.cite || s.key) + (s.where ? " — " + s.where : "")) }, S.tag || S.short || s.key),
+      return el("span", null, [i ? "; " : "", el("a", { href: reference(S, N), title: plain((S.cite || s.key) + (s.where ? " — " + s.where : "")) }, S.tag || S.short || s.key),
         pn ? ", " + pn : null]);
     }));
   }
@@ -138,9 +141,9 @@
       el("td", { class: "poly" }, jText(p)),
       el("td", { class: "num" }, cmText(p.cm)),
       el("td", { class: "num", title: "closed points on this X₀(N) with the same field and j-invariant (up to conjugation)" }, String(p.points_with_this_j)),
-      el("td", null, [shortSources(p.sources, sources), p.corrections ? el("span", { class: "chip warn", title: plain(p.corrections.map((c) => c.note).join(" ")) }, "corrected") : null]),
+      el("td", null, [shortSources(p.sources, sources, p.N), p.corrections ? el("span", { class: "chip warn", title: plain(p.corrections.map((c) => c.note).join(" ")) }, "corrected") : null]),
     ]);
-    tr.addEventListener("click", (ev) => { if (ev.target.tagName !== "A") location.href = "point.html?label=" + encodeURIComponent(p.label); });
+    tr.addEventListener("click", (ev) => { if (!ev.target.closest("a")) location.href = "point.html?label=" + encodeURIComponent(p.label); });
     return tr;
   }
 
@@ -189,14 +192,16 @@
       const tr = el("tr", { class: "row-link" }, [
         el("td", { class: "num" }, el("a", { href: "level.html?N=" + lv.N }, [X0(lv.N)])),
         el("td", { class: "num" }, String(lv.genus)),
-        el("td", { class: "num" }, String(lv.n_points)),
+        el("td", { class: "num" }, lv.source === "N26" && !lv.n_points
+          ? el("a", { href: reference(S0, lv.N), title: "Proof that there are no non-cuspidal quadratic points at level " + lv.N }, "0")
+          : String(lv.n_points)),
         el("td", { class: "num" }, String(lv.n_noncm)),
         el("td", { title: plain(lv.families_text || "") }, { finite: "finite", families: "families", genus: "genus ≤ 1", rank: "genus 2, rank > 0" }[lv.isolation] || lv.isolation),
         el("td", null, lv.fields.length ? lv.fields.map((d, i) => [i ? ", " : "", fieldNode(d)]).flat() : "—"),
-        el("td", null, el("a", { href: S0.url, title: plain(S0.cite || "") }, S0.tag || S0.short || lv.source)),
+        el("td", null, el("a", { href: reference(S0, lv.N), title: plain(S0.cite || "") }, S0.tag || S0.short || lv.source)),
         el("td", null, lv.n_points ? statusChip(lv.verification) : el("span", { class: "muted" }, "—")),
       ]);
-      tr.addEventListener("click", (ev) => { if (ev.target.tagName !== "A") location.href = "level.html?N=" + lv.N; });
+      tr.addEventListener("click", (ev) => { if (!ev.target.closest("a")) location.href = "level.html?N=" + lv.N; });
       tbody.append(tr);
     }
   }
@@ -218,11 +223,13 @@
       el("dl", { class: "facts" }, [
         el("dt", null, "genus"), el("dd", null, String(lv.genus)),
         el("dt", null, "isolated quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : (lv.isolation === "finite" ? "none (no non-cuspidal quadratic points at all)" : "none")),
-        el("dt", null, "source"), el("dd", null, [el("a", { href: S0.url }, rich(S0.cite || lv.source)), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.replace("https://", ""))]) : null]),
+        el("dt", null, "source"), el("dd", null, [el("a", { href: reference(S0, N) }, rich(lv.source === "N26" ? S0.short : (S0.cite || lv.source))), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.endsWith(".zip") ? "computations and logs (ZIP)" : S0.code.replace("https://", ""))]) : null]),
         el("dt", null, "isolation"), el("dd", null, isolationText(lv)),
         lv.note ? el("dt", null, "note") : null, lv.note ? el("dd", null, rich(lv.note)) : null,
         el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, rich(lv.verification.note || "")) : null] : "—"),
       ]));
+    if (lv.source === "N26") main.append(el("p", { class: "page-nav" }, [
+      el("a", { href: reference(S0, N) }, "Read the proof for level " + N + " →")]));
     if (!pts.length) return;
     const table = el("table", { class: "data" }, [el("thead", null, el("tr", null, ["label", "field", "j-invariant", "CM", "same j", "source"].map((h) => el("th", null, h)))),
       el("tbody", null, pts.map((p) => pointRow(p, S.sources, false)))]);
@@ -238,7 +245,7 @@
     const main = document.querySelector("main");
     if (!p) { main.append(el("p", null, "No point with label " + label + ".")); return; }
     document.title = p.label + " · isolated quadratic points on X₀(N)";
-    const same = P.points.filter((q) => q.N === p.N && q.field.d === p.field.d && q.j.a === p.j.a && Math.abs(q.j.b) === Math.abs(p.j.b));
+    const same = P.points.filter((q) => q.N === p.N && q.field.d === p.field.d && q.j.a === p.j.a && q.j.b.replace(/^-/, "") === p.j.b.replace(/^-/, ""));
     main.append(el("p", { class: "page-nav" }, [el("a", { href: "points.html" }, "← all points"), el("span", { class: "sep" }, "·"),
       el("a", { href: "level.html?N=" + p.N }, ["all points on ", X0(p.N)])]),
       el("h2", null, ["Point ", el("code", null, p.label), " on ", X0(p.N)]),
@@ -253,7 +260,7 @@
              ...same.map((q, i) => [i ? ", " : "", el("a", { href: "point.html?label=" + q.label }, q.label)]).flat(),
              ". They differ in the cyclic subgroup of order " + p.N + "."]
           : "this is the only such point"),
-        el("dt", null, "source"), el("dd", null, sourceLinks(p.sources, S.sources)),
+        el("dt", null, "source"), el("dd", null, sourceLinks(p.sources, S.sources, p.N)),
         p.corrections ? el("dt", null, "correction") : null,
         p.corrections ? el("dd", null, rich(p.corrections.map((c) => c.note).join(" "))) : null,
         el("dt", null, "recheck"), el("dd", null, [statusChip(p.verification), p.verification ? el("span", { class: "muted" }, [" ", ...rich(p.verification.note || "")]) : null]),

@@ -4,6 +4,9 @@ Source of <https://quadraticx0.github.io/>: a list of the isolated quadratic poi
 for the levels N on which all quadratic points are known. Each point is given with its j-invariant, its field of
 definition, the level N, the genus of X_0(N), its source and the result of a recheck in Magma.
 
+For the results through level 200, see the [proof by level](https://quadraticx0.github.io/proofs/najman-2026.html#levels)
+and the [import and recheck notes](pipeline/sources/N26/notes.md).
+
 ## Layout
 
 | path | contents |
@@ -33,7 +36,8 @@ python3 pipeline/verify.py --cm && python3 pipeline/verify.py --record-cm       
 python3 pipeline/build.py
 ```
 
-The recheck of a level computes, for every field K and j-invariant occurring among its points, the number of
+For the N26 and MJN import and for level 169 the recheck uses a canonical pencil or CM orbits.
+For the earlier tables the recheck computes, for every field K and j-invariant occurring among its points, the number of
 quadratic points of X_0(N) above that j-invariant (all K-points of the fibre of the j-map on the canonical model,
 including those in the base locus of the j-map's defining equations), and compares it with the number of points
 listed. Completeness of the list of a level is the theorem of its source and is not rechecked.

@@ -1,0 +1,31 @@
+{
+ "label": "141.-11.a",
+ "N": 141,
+ "genus": 15,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(141), $P_1$, CM subgroup 3=(0,1) 47=(1,38)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(141) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/141.log"
+ }
+}

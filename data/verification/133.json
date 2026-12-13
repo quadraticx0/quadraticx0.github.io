@@ -1,0 +1,55 @@
+{
+ "N": 133,
+ "status": "verified",
+ "note": "Magma V2.30-1, 2026-12-13: the number of closed quadratic points above each (K, j) agrees with the list (canonical pencil)",
+ "date": "2026-12-13",
+ "magma": "V2.30-1",
+ "genus_of_model": 11,
+ "groups": [
+  {
+   "d": -19,
+   "a": "-884736",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "133.-19.a"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "0",
+   "b": "0",
+   "listed": 2,
+   "found": 2,
+   "labels": [
+    "133.-3.a",
+    "133.-3.b"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "54000",
+   "b": "0",
+   "listed": 2,
+   "found": 2,
+   "labels": [
+    "133.-3.c",
+    "133.-3.d"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "-12288000",
+   "b": "0",
+   "listed": 2,
+   "found": 2,
+   "labels": [
+    "133.-3.e",
+    "133.-3.f"
+   ]
+  }
+ ],
+ "log": "pipeline/logs/133.log",
+ "method": "canonical pencil"
+}

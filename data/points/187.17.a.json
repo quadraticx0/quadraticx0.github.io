@@ -1,0 +1,31 @@
+{
+ "label": "187.17.a",
+ "N": 187,
+ "genus": 17,
+ "field": {
+  "d": 17,
+  "disc": 17,
+  "lmfdb": "2.2.17.1",
+  "display": "Q(√17)"
+ },
+ "j": {
+  "a": "-2272668190894080000",
+  "b": "551203000178688000",
+  "display": "551203000178688000√17 − 2272668190894080000"
+ },
+ "cm": -187,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(187), $P_7$, CM subgroup 11=(1,9) 17=(1,15)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(187) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/187.log"
+ }
+}

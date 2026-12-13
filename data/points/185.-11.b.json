@@ -1,0 +1,31 @@
+{
+ "label": "185.-11.b",
+ "N": 185,
+ "genus": 17,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(185), $P_4$, CM subgroup 5=(1,1) 37=(1,29)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(185) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/185.log"
+ }
+}

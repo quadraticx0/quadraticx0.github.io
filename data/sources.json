@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:42:34Z",
+ "generated": "2026-12-13T15:50:15Z",
  "sources": {
   "AKMNOV24": {
    "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
@@ -89,6 +89,21 @@
    "doi": "https://doi.org/10.1090/mcom/3547",
    "code": "https://github.com/joshabox/quadraticpoints",
    "theorem": "Theorem 1.1 and the tables of Section 4 (arXiv v3)"
+  },
+  "N26": {
+   "short": "Najman 2026 (unpublished)",
+   "tag": "Najman 2026 (unpublished)",
+   "cite": "F. Najman, Quadratic points on X₀(N) through level 200, 2026 (unpublished).",
+   "url": "proofs/najman-2026.html",
+   "code": "proofs/najman-2026.zip",
+   "theorem": "Classification through level 200"
+  },
+  "MJN": {
+   "short": "Michaud-Jacobs and Najman",
+   "tag": "Michaud-Jacobs–Najman",
+   "cite": "P. Michaud-Jacobs and F. Najman, Quadratic points on X₀(163).",
+   "url": "https://arxiv.org/abs/2310.10432",
+   "theorem": "Theorem 1 and Table 1"
   },
   "genus01": {
    "short": "genus ≤ 1",

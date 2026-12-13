@@ -1,0 +1,31 @@
+{
+ "label": "118.-2.a",
+ "N": 118,
+ "genus": 14,
+ "field": {
+  "d": -2,
+  "disc": -8,
+  "lmfdb": "2.0.8.1",
+  "display": "Q(√-2)"
+ },
+ "j": {
+  "a": "8000",
+  "b": "0",
+  "display": "8000"
+ },
+ "cm": -8,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26",
+   "where": "X_0(118), $P_1$, CM subgroup 2=(0,1) 59=(1,18)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(118) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (canonical pencil)",
+  "log": "pipeline/logs/118.log"
+ }
+}

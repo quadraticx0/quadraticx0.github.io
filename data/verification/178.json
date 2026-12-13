@@ -1,0 +1,43 @@
+{
+ "N": 178,
+ "status": "verified",
+ "note": "Magma V2.30-1, 2026-12-13: the number of closed quadratic points above each (K, j) agrees with the list (canonical pencil)",
+ "date": "2026-12-13",
+ "magma": "V2.30-1",
+ "genus_of_model": 21,
+ "groups": [
+  {
+   "d": -1,
+   "a": "1728",
+   "b": "0",
+   "listed": 2,
+   "found": 2,
+   "labels": [
+    "178.-1.a",
+    "178.-1.b"
+   ]
+  },
+  {
+   "d": -1,
+   "a": "287496",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "178.-1.c"
+   ]
+  },
+  {
+   "d": -2,
+   "a": "8000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "178.-2.a"
+   ]
+  }
+ ],
+ "log": "pipeline/logs/178.log",
+ "method": "canonical pencil"
+}

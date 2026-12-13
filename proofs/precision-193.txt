@@ -1,0 +1,108 @@
+# Precision in the computation on X₀⁺(193)
+
+See §6 of the [proof](https://quadraticx0.github.io/proofs/najman-2026.html#N193).
+All valuations here are at 17, with v(17) = 1. The files named below are
+under recheck/. The full calculations with the extra output are qc4_17_26,
+qc5_17_30 and qc8_17_26 in logs/. The separate internal probes reproduce
+the steps up to the Hodge calculation for all three correspondences and
+through the Frobenius isomorphisms for the first one on each chart. The
+probes use the same choice of basis as the three additional runs.
+
+## Input and output of the precision calculation
+
+| Chart | Input | Correspondences | After Hodge | After Frobenius structure, first | Reported function precision | Height coefficients |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 26 | 20 | 16 | 14 | 13 | 14 |
+| 5 | 30 | 24 | 14 | 12 | 11 | 12 |
+| 8 | 26 | 20 | 16 | 13 | 12 | 13 |
+
+The function precision column gives the QCMod parameter Nend. This
+parameter should not be read as an absolute precision for each unscaled
+Taylor coefficient. For example, a quadratic coefficient on chart 4 is
+printed with error O(17^12). We only use the scaled residues described below.
+
+We use the precision analysis in [Balakrishnan et al., §4](https://arxiv.org/pdf/2101.01862)
+for QCMod and the corrected coefficient bounds in [Balakrishnan et al.,
+Proposition 2.19](https://arxiv.org/pdf/2501.07833). The following additional
+checks are specific to these equations and this prime.
+
+* The integral bases are checked in tuitman.m. The three holomorphic basis
+  changes in exact.m are nonsingular modulo 17. The matrix of T₁₇ on
+  holomorphic differentials, computed from q-expansions, agrees with the
+  corresponding block obtained from Frobenius modulo 17 to the powers 24,
+  28 and 24, respectively. See hecke.py also for the other six comparisons.
+* In the probes, the minimum valuations of the entries of Frobenius Φ,
+  its inverse, (Φ−1)⁻¹ and (Φ−17)⁻¹ are 0, −1, 0, −1. The determinant
+  of Φ has valuation seven. Magma prints the minimum and an index for each
+  call to Min. The Hecke splitting is integral and isotropic to the
+  precision used. The rank 42 of the commutator modulo 17 is important
+  because the characteristic polynomial has a repeated root modulo 17.
+  See disk.py for the calculation.
+* The Laurent parameter in hodge_data is a truncation length in a local
+  parameter at infinity. Its units are different from digits of 17-adic
+  precision. The returned loss in this revision of hodge.m is obtained
+  from a pole order. We checked the linear algebra separately. On charts
+  4, 5 and 8 the largest pole orders of the primitives are 4, 10 and 4.
+  The residue matrices have rank three and the principal part matrices
+  have ranks 21, 41 and 72, in characteristic zero and modulo 17. The
+  remaining one-dimensional freedom is removed by the base point.
+  The matrices of the principal parts are integral. The primitive
+  expansions through the long truncations have minimum coefficient
+  valuation −1, as can occur upon division by 17 in integration.
+  Even allowing this denominator twice costs at most two digits here,
+  covered by the respective allowances 4, 10 and 4. The resulting η, β
+  and γ are integral. Recomputing at lengths 30, 30 and 40, respectively,
+  gives the same Hodge data as at 15, 25 and 35 for every correspondence.
+  On chart 8, shorter expansions can miss a required Laurent coefficient.
+  The probe starts at 35. The main routine increases the length on failure.
+* The matrix L of logarithms has v(det L) = 7. The matrix L/17 is
+  invertible modulo 17 and inversion of L costs one digit in the entries.
+  Both factors in the global height are changed to this basis. The
+  matrix for the height fit has unit determinant and the vector of
+  heights has minimum valuation one. The AUDIT records in the full logs
+  are checked in disk.py.
+
+## Pole cutoff in Frobenius reduction
+
+In [the source](https://github.com/steffenmueller/QCMod/blob/cd7d336921c805e9a7eede8b87053d87c9fb6008/frobenius.m#L228-L240)
+the cutoff uses logₚ(e₀) on the right after moving p logₚ(j) to the left.
+In the inequality preceding Lemma 4.3 of the paper cited above the
+corresponding term is p logₚ(e₀). We compare the two cutoffs at the
+larger working precision Nmax used by the program. In the probes κ = 0
+and e₀ = 2. The paper's inequality is equivalent to
+
+    17^(j − 17 Nmax) ≤ (2j)^17.
+
+For the implementation the right hand side is 2 j^17. The left hand
+side grows faster for j ≥ 17 Nmax. Checking integers gives
+
+| Nmax | Last j in code | Last j with paper bound | floor(log₁₇(2j)) for both |
+|---:|---:|---:|---:|
+| 28 | 513 | 517 | 2 |
+| 32 | 582 | 586 | 2 |
+
+Thus the difference has no effect on the loss in these tests. The
+correction for additional poles at infinity uses −ord∞(W⁻¹) = 6, 6, 8
+and e∞ = 2. It contributes 0, 0, 1 respectively. This gives g₁ = 2, 2, 3.
+The separate infinity bounds on the first correspondence give g₂ = 1
+in all three cases. Run precision.py for the integer checks. We make no
+claim about other primes or curves.
+
+## Residues used for the upper bound
+
+In the coordinate t = x − x₀, let fⱼ denote the coefficient of tʲ.
+The three residues per function are f₀/17, f₁ and 17 f₂ modulo 17.
+Hence errors O(17²), O(17), O(1), respectively, suffice. The bounds in
+§6 give v(17^(j−1) fⱼ) ≥ j−2−2 floor(log₁₇ j) ≥ 1 for every j ≥ 3.
+The finite checks use the 32 supplied coefficients and their printed
+precisions. disk.py checks that after scaling all these coefficients
+have at least three reported digits and that the terms of degree 3
+through 31 vanish modulo 17. The bound for the infinite tail is needed
+regardless of the number of printed coefficients.
+
+We use the common zeros of the reductions, with a nonzero derivative
+of at least one of the equations at each surviving residue. This proof
+does not rely on exhaustiveness of the root lists returned by QCMod.
+The cross-chart calculation in overlap.py gives a separate check at
+493 lifts modulo 17^7. It is a consistency test. The construction of
+the Coleman integrals and the local height functions still uses QCMod.

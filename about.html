@@ -47,9 +47,9 @@
   <p class="wide"><b>4. Genus 0 or 1.</b> By Riemann–Roch an effective divisor of degree 2 on a curve of genus <span class="m">≤ 1</span> moves in a pencil, so no quadratic point is isolated.</p>
 
   <h3 id="complete">Levels for which the data is complete</h3>
-  <p class="wide">For each of the following <span id="complete-count">111</span> levels the site lists every isolated quadratic point on <span class="m">X₀(N)</span>, because the
-    sources determine all the quadratic points on these curves (<span id="complete-with">63</span> of these levels have isolated quadratic points, the others have none):</p>
-  <p class="wide m complete-list" id="complete-list">N = 1–101, 103, 107, 109, 113, 119, 121, 125, 127, 131, 169.</p>
+  <p class="wide">For each of the following <span id="complete-count">200</span> levels the site lists every isolated quadratic point on <span class="m">X₀(N)</span>, because the
+    sources determine all the quadratic points on these curves (<span id="complete-with">133</span> of these levels have isolated quadratic points, the others have none):</p>
+  <p class="wide m complete-list" id="complete-list">N = 1–200.</p>
   <p class="wide">For any other level the site makes no claim: it has not been entered yet, which does not mean that it has no isolated quadratic points.</p>
 
   <h3>Sources</h3>
@@ -64,9 +64,12 @@
     <li>Balçık [Bal21] (<span class="m">N = 77</span>), Vukorepa [Vuk22] with Galbraith [Gal02] (<span class="m">N = 91</span>), and Banwait, Najman and Padurariu [BNP24] (<span class="m">N = 125, 169</span>);</li>
     <li>Adžaga, Keller, Michaud-Jacobs, Najman, Ozman and Vukorepa [AKMNOV24]: <span class="m">N = 58, 68, 74, 76, 80, 85, 97, 98, 100, 103, 107, 109, 113, 121, 127</span>;</li>
     <li>Najman and Novak [NN26]: <span class="m">N = 66, 70, 78, 82, 84, 86, 87, 88, 90, 93, 96, 99</span>;</li>
+    <li>Michaud-Jacobs and Najman [MJN], <a href="https://arxiv.org/abs/2310.10432">Theorem 1 and Table 1</a>, for level 163.</li>
+    <li><a href="proofs/najman-2026.html">Najman 2026 (unpublished)</a> [N26] for the other 88 levels between 102 and 200.
+      The source column links to the argument for each level, including those with no non-cuspidal quadratic points.</li>
     <li>the levels of genus 0 and 1, which have no isolated quadratic points.</li>
   </ul>
-  <p class="wide">The tables were copied from the LaTeX sources of the papers on arXiv (the scripts, the extracted tables and notes on every interpretation are kept in
+  <p class="wide">The tables from published papers were extracted from their LaTeX sources on arXiv (the scripts, the extracted tables and notes on every interpretation are kept in
     <code>pipeline/sources/</code>). Where a source gives points by coordinates on a model, the <span class="m">j</span>-invariants were computed from the coordinates. Where a
     paper lists one row with a multiplicity <span class="m">m</span>, the site has <span class="m">m</span> points. Differences between published and arXiv versions, and misprints
     that do not change the data, are noted on the level pages.</p>
@@ -80,10 +83,13 @@
     <b>CM.</b> The discriminant of the endomorphism ring of the elliptic curve, or "no".<br>
     <b>Same j.</b> Several points of one curve, over one field, can have the same <span class="m">j</span>-invariant (they differ in the cyclic subgroup of order
     <span class="m">N</span>). This happens often for CM points; the column gives their number.<br>
-    <b>Genus.</b> Computed with the usual formula and checked against the canonical model.</p>
+    <b>Genus.</b> Computed with the usual genus formula.</p>
 
   <h3>Rechecks</h3>
-  <p class="wide">For every level with points we rechecked the following with Magma (V2.30-1), using the models of <span class="m">X₀(N)</span> and the equations of the
+  <p class="wide">For the levels from [N26] and [MJN] and for level 169 we checked every listed field and <span class="m">j</span>-invariant with Magma.
+    For 19 levels we counted points using a pencil on the canonical curve. At the other levels with points we enumerated cyclic subgroups for the CM orders over the given fields.
+    The <a href="proofs/najman-2026.html#checks">proof notes</a> give the methods and logs. We also checked all CM discriminants with Magma.</p>
+  <p class="wide">For the other levels with points we rechecked the following with Magma (V2.30-1), using the models of <span class="m">X₀(N)</span> and the equations of the
     <span class="m">j</span>-map computed with the code of [AKMNOV24], in the copy shipped with the repository of [NN26] (a git submodule at a fixed revision): canonical models,
     and Magma's <code>SmallModularCurve</code> models for the hyperelliptic levels.</p>
   <ul>
@@ -109,6 +115,6 @@
   <h3>References</h3>
   <ul id="sources"></ul>
 </main>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>
