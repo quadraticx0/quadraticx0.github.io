@@ -1,0 +1,31 @@
+{
+ "label": "247.-3.f",
+ "N": 247,
+ "genus": 21,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "-12288000",
+  "b": "0",
+  "display": "−12288000"
+ },
+ "cm": -27,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(247), $P_6$, CM subgroup 13=(1,4) 19=(1,14)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(247) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/247.log"
+ }
+}

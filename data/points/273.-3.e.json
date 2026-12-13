@@ -1,0 +1,31 @@
+{
+ "label": "273.-3.e",
+ "N": 273,
+ "genus": 33,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "54000",
+  "b": "0",
+  "display": "54000"
+ },
+ "cm": -12,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(273), $P_5$, CM subgroup 3=(0,1) 7=(1,3) 13=(1,2)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(273) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/273.log"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "label": "232.-7.h",
+ "N": 232,
+ "genus": 27,
+ "field": {
+  "d": -7,
+  "disc": -7,
+  "lmfdb": "2.0.7.1",
+  "display": "Q(√-7)"
+ },
+ "j": {
+  "a": "16581375",
+  "b": "0",
+  "display": "16581375"
+ },
+ "cm": -28,
+ "points_with_this_j": 4,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(232), $P_10$, CM subgroup 8=(1,3) 29=(1,27)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "4 points of X_0(232) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/232.log"
+ }
+}

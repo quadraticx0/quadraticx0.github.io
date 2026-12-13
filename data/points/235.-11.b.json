@@ -1,0 +1,31 @@
+{
+ "label": "235.-11.b",
+ "N": 235,
+ "genus": 23,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(235), $P_2$, CM subgroup 5=(1,1) 47=(1,40)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(235) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/235.log"
+ }
+}

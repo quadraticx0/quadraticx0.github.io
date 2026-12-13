@@ -7,6 +7,9 @@ definition, the level N, the genus of X_0(N), its source and the result of a rec
 For the results through level 200, see the [proof by level](https://quadraticx0.github.io/proofs/najman-2026.html#levels)
 and the [import and recheck notes](pipeline/sources/N26/notes.md).
 
+For levels 201–300, see the [proof by level](https://quadraticx0.github.io/proofs/najman-2026-300.html#levels)
+and the [import and recheck notes](pipeline/sources/N26b/notes.md).
+
 ## Layout
 
 | path | contents |

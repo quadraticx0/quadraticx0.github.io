@@ -1,0 +1,373 @@
+source	N	genus	point	d	a	b	cm	multiplicity	ref	note
+N26b	201	21	P_1	-3	0	0	-3	1	CM subgroup 3=(0,1) 67=(1,29)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	201	21	P_2	-3	0	0	-3	1	CM subgroup 3=(1,1) 67=(1,29)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	201	21	P_3	-2	8000	0	-8	1	CM subgroup 3=(1,1) 67=(1,10)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	201	21	P_4	-2	8000	0	-8	1	CM subgroup 3=(1,1) 67=(1,57)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	201	21	P_5	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 67=(1,8)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	201	21	P_6	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 67=(1,14)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	201	21	P_7	-3	54000	0	-12	1	CM subgroup 3=(0,1) 67=(1,25)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	201	21	P_8	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 67=(1,3)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	202	24	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 101=(1,10)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	202	24	P_2	-1	1728	0	-4	1	CM subgroup 2=(1,1) 101=(1,10)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	202	24	P_3	-1	287496	0	-16	1	CM subgroup 2=(0,1) 101=(1,5)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	203	19	P_1	-7	-3375	0	-7	1	CM subgroup 7=(1,5) 29=(1,18)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	203	19	P_2	-7	16581375	0	-28	1	CM subgroup 7=(0,1) 29=(1,2)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	205	19	P_1	-1	1728	0	-4	1	CM subgroup 5=(1,2) 41=(1,9)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	205	19	P_2	-1	1728	0	-4	1	CM subgroup 5=(1,2) 41=(1,32)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	205	19	P_3	-1	287496	0	-16	1	CM subgroup 5=(1,1) 41=(1,16)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	205	19	P_4	-1	287496	0	-16	1	CM subgroup 5=(1,1) 41=(1,25)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	206	25	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 103=(1,46)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	206	25	P_2	-3	54000	0	-12	1	CM subgroup 2=(1,1) 103=(1,31)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	207	21	P_1	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 23=(1,6)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	207	21	P_2	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 23=(1,9)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	209	19	P_1	-2	8000	0	-8	1	CM subgroup 11=(1,4) 19=(1,3)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	209	19	P_2	-2	8000	0	-8	1	CM subgroup 11=(1,4) 19=(1,16)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	209	19	P_3	-19	-884736	0	-19	1	CM subgroup 11=(1,6) 19=(1,17)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	211	17	P_1	-3	0	0	-3	1	CM subgroup 211=(1,14)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	211	17	P_2	-7	-3375	0	-7	1	CM subgroup 211=(1,10)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	211	17	P_3	-2	8000	0	-8	1	CM subgroup 211=(1,59)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	211	17	P_4	-3	54000	0	-12	1	CM subgroup 211=(1,80)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	211	17	P_5	-3	-12288000	0	-27	1	CM subgroup 211=(1,54)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	211	17	P_6	-7	16581375	0	-28	1	CM subgroup 211=(1,36)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	211	17	P_7	-67	-147197952000	0	-67	1	CM subgroup 211=(1,81)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	212	25	P_1	-1	1728	0	-4	1	CM subgroup 4=(1,1) 53=(1,23)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	212	25	P_2	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 53=(1,7)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	212	25	P_3	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 53=(1,19)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	212	25	P_4	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 53=(1,7)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	212	25	P_5	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 53=(1,19)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	212	25	P_6	-1	287496	0	-16	1	CM subgroup 4=(0,1) 53=(1,15)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	212	25	P_7	-1	287496	0	-16	1	CM subgroup 4=(2,1) 53=(1,15)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	212	25	P_8	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 53=(1,11)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	212	25	P_9	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 53=(1,42)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	213	23	P_1	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 71=(1,52)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	213	23	P_2	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 71=(1,66)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	214	26	P_1	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 107=(1,24)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	214	26	P_2	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 107=(1,29)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	214	26	P_3	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 107=(1,24)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	214	26	P_4	-2	8000	0	-8	1	CM subgroup 2=(0,1) 107=(1,38)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	214	26	P_5	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 107=(1,32)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	215	21	P_1	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 43=(1,20)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	215	21	P_2	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 43=(1,40)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	217	19	P_1	-3	0	0	-3	1	CM subgroup 7=(1,2) 31=(1,5)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	217	19	P_2	-3	0	0	-3	1	CM subgroup 7=(1,2) 31=(1,25)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	217	19	P_3	-3	54000	0	-12	1	CM subgroup 7=(1,3) 31=(1,14)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	217	19	P_4	-3	54000	0	-12	1	CM subgroup 7=(1,3) 31=(1,17)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	217	19	P_5	-3	-12288000	0	-27	1	CM subgroup 7=(0,1) 31=(1,2)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	217	19	P_6	-3	-12288000	0	-27	1	CM subgroup 7=(0,1) 31=(1,20)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	218	26	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 109=(1,45)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	218	26	P_2	-1	1728	0	-4	1	CM subgroup 2=(0,1) 109=(1,33)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	218	26	P_3	-1	1728	0	-4	1	CM subgroup 2=(1,1) 109=(1,33)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	218	26	P_4	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 109=(1,69)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	218	26	P_5	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 109=(1,94)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	218	26	P_6	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 109=(1,69)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	218	26	P_7	-3	54000	0	-12	1	CM subgroup 2=(1,1) 109=(1,6)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	218	26	P_8	-1	287496	0	-16	1	CM subgroup 2=(0,1) 109=(1,38)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	218	26	P_9	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 109=(1,24)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	219	23	P_1	-3	0	0	-3	1	CM subgroup 3=(0,1) 73=(1,8)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	219	23	P_2	-3	0	0	-3	1	CM subgroup 3=(1,1) 73=(1,8)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	219	23	P_3	-2	8000	0	-8	1	CM subgroup 3=(1,1) 73=(1,6)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	219	23	P_4	-2	8000	0	-8	1	CM subgroup 3=(1,1) 73=(1,67)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	219	23	P_5	-3	54000	0	-12	1	CM subgroup 3=(0,1) 73=(1,30)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	219	23	P_6	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 73=(1,14)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	221	19	P_1	-1	1728	0	-4	1	CM subgroup 13=(1,5) 17=(1,4)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	221	19	P_2	-1	1728	0	-4	1	CM subgroup 13=(1,5) 17=(1,13)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	221	19	P_3	-1	287496	0	-16	1	CM subgroup 13=(1,4) 17=(1,2)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	221	19	P_4	-1	287496	0	-16	1	CM subgroup 13=(1,4) 17=(1,15)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	221	19	P_5	-43	-884736000	0	-43	1	CM subgroup 13=(1,1) 17=(1,9)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	221	19	P_6	-43	-884736000	0	-43	1	CM subgroup 13=(1,1) 17=(1,11)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	222	35	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 3=(1,1) 37=(1,10)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	222	35	P_2	-3	54000	0	-12	1	CM subgroup 2=(1,1) 3=(0,1) 37=(1,7)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	223	18	P_1	-3	0	0	-3	1	CM subgroup 223=(1,39)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	223	18	P_2	-11	-32768	0	-11	1	CM subgroup 223=(1,132)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	223	18	P_3	-3	54000	0	-12	1	CM subgroup 223=(1,48)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	223	18	P_4	-3	-12288000	0	-27	1	CM subgroup 223=(1,206)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	223	18	P_5	-67	-147197952000	0	-67	1	CM subgroup 223=(1,22)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	223	18	P_6	-163	-262537412640768000	0	-163	1	CM subgroup 223=(1,103)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	224	25	P_1	-7	-3375	0	-7	1	CM subgroup 32=(1,13) 7=(1,5)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	224	25	P_2	-7	-3375	0	-7	1	CM subgroup 32=(1,29) 7=(1,5)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	224	25	P_3	-7	16581375	0	-28	1	CM subgroup 32=(1,3) 7=(0,1)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	224	25	P_4	-7	16581375	0	-28	1	CM subgroup 32=(1,13) 7=(0,1)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	225	19	P_1	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 25=(1,11)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	225	19	P_2	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 25=(1,22)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	226	27	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 113=(1,15)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	226	27	P_2	-1	1728	0	-4	1	CM subgroup 2=(1,1) 113=(1,15)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	226	27	P_3	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 113=(1,21)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	226	27	P_4	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 113=(1,35)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	226	27	P_5	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 113=(1,21)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	226	27	P_6	-2	8000	0	-8	1	CM subgroup 2=(0,1) 113=(1,13)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	226	27	P_7	-1	287496	0	-16	1	CM subgroup 2=(0,1) 113=(1,49)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	226	27	P_8	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 113=(1,4)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	227	19	P_1	-2	8000	0	-8	1	CM subgroup 227=(1,106)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	227	19	P_2	-67	-147197952000	0	-67	1	CM subgroup 227=(1,121)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	227	19	P_3	-163	-262537412640768000	0	-163	1	CM subgroup 227=(1,25)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	228	35	P_1	-3	54000	0	-12	1	CM subgroup 4=(1,1) 3=(0,1) 19=(1,5)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	228	35	P_2	-3	54000	0	-12	1	CM subgroup 4=(1,1) 3=(0,1) 19=(1,14)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	229	18	P_1	-3	0	0	-3	1	CM subgroup 229=(1,94)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	229	18	P_2	-1	1728	0	-4	1	CM subgroup 229=(1,107)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	229	18	P_3	-11	-32768	0	-11	1	CM subgroup 229=(1,110)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	229	18	P_4	-3	54000	0	-12	1	CM subgroup 229=(1,63)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	229	18	P_5	-1	287496	0	-16	1	CM subgroup 229=(1,61)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	229	18	P_6	-19	-884736	0	-19	1	CM subgroup 229=(1,201)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	229	18	P_7	-3	-12288000	0	-27	1	CM subgroup 229=(1,123)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	229	18	P_8	-43	-884736000	0	-43	1	CM subgroup 229=(1,35)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	232	27	P_1	-7	-3375	0	-7	1	CM subgroup 8=(1,1) 29=(1,18)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	232	27	P_2	-7	-3375	0	-7	1	CM subgroup 8=(1,1) 29=(1,25)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	232	27	P_3	-7	-3375	0	-7	1	CM subgroup 8=(1,5) 29=(1,18)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	232	27	P_4	-7	-3375	0	-7	1	CM subgroup 8=(1,5) 29=(1,25)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	232	27	P_5	-1	287496	0	-16	1	CM subgroup 8=(2,1) 29=(1,6)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	232	27	P_6	-1	287496	0	-16	1	CM subgroup 8=(2,1) 29=(1,23)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	232	27	P_7	-7	16581375	0	-28	1	CM subgroup 8=(1,1) 29=(1,2)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	232	27	P_8	-7	16581375	0	-28	1	CM subgroup 8=(1,1) 29=(1,27)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	232	27	P_9	-7	16581375	0	-28	1	CM subgroup 8=(1,3) 29=(1,2)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	232	27	P_10	-7	16581375	0	-28	1	CM subgroup 8=(1,3) 29=(1,27)	CM subgroup number 10 in cm_subgroups.tsv
+N26b	233	19	P_1	-1	1728	0	-4	1	CM subgroup 233=(1,89)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	233	19	P_2	-7	-3375	0	-7	1	CM subgroup 233=(1,15)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	233	19	P_3	-2	8000	0	-8	1	CM subgroup 233=(1,62)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	233	19	P_4	-1	287496	0	-16	1	CM subgroup 233=(1,72)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	233	19	P_5	-19	-884736	0	-19	1	CM subgroup 233=(1,153)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	233	19	P_6	-7	16581375	0	-28	1	CM subgroup 233=(1,42)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	235	23	P_1	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 47=(1,38)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	235	23	P_2	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 47=(1,40)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	235	23	P_3	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 47=(1,8)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	235	23	P_4	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 47=(1,20)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	235	23	P_5	5	-411588709724712960000	184068066743177379840	-235	1	CM subgroup 5=(1,3) 47=(1,45)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	237	25	P_1	-3	0	0	-3	1	CM subgroup 3=(0,1) 79=(1,23)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	237	25	P_2	-3	0	0	-3	1	CM subgroup 3=(1,1) 79=(1,23)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	237	25	P_3	-3	54000	0	-12	1	CM subgroup 3=(0,1) 79=(1,37)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	237	25	P_4	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 79=(1,10)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	239	20	P_1	-7	-3375	0	-7	1	CM subgroup 239=(1,36)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	239	20	P_2	-19	-884736	0	-19	1	CM subgroup 239=(1,198)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	239	20	P_3	-7	16581375	0	-28	1	CM subgroup 239=(1,89)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	239	20	P_4	-43	-884736000	0	-43	1	CM subgroup 239=(1,184)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	241	19	P_1	-3	0	0	-3	1	CM subgroup 241=(1,15)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	241	19	P_2	-1	1728	0	-4	1	CM subgroup 241=(1,64)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	241	19	P_3	-2	8000	0	-8	1	CM subgroup 241=(1,19)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	241	19	P_4	-3	54000	0	-12	1	CM subgroup 241=(1,70)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	241	19	P_5	-1	287496	0	-16	1	CM subgroup 241=(1,32)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	241	19	P_6	-3	-12288000	0	-27	1	CM subgroup 241=(1,41)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	241	19	P_7	-67	-147197952000	0	-67	1	CM subgroup 241=(1,151)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	242	22	P_1	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 121=(1,68)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	242	22	P_2	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 121=(1,113)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	242	22	P_3	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 121=(1,68)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	242	22	P_4	-2	8000	0	-8	1	CM subgroup 2=(0,1) 121=(1,51)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	242	22	P_5	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 121=(1,39)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	243	19	P_1	-2	8000	0	-8	1	CM subgroup 243=(1,11)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	243	19	P_2	-11	-32768	0	-11	1	CM subgroup 243=(1,167)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	244	29	P_1	-1	1728	0	-4	1	CM subgroup 4=(1,1) 61=(1,11)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	244	29	P_2	-3	54000	0	-12	1	CM subgroup 4=(1,1) 61=(1,9)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	244	29	P_3	-3	54000	0	-12	1	CM subgroup 4=(1,1) 61=(1,52)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	244	29	P_4	-1	287496	0	-16	1	CM subgroup 4=(0,1) 61=(1,25)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	244	29	P_5	-1	287496	0	-16	1	CM subgroup 4=(2,1) 61=(1,25)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	245	21	P_1	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 49=(1,3)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	245	21	P_2	-19	-884736	0	-19	1	CM subgroup 5=(0,1) 49=(1,36)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	246	39	P_1	-2	8000	0	-8	1	CM subgroup 2=(0,1) 3=(1,1) 41=(1,15)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	246	39	P_2	-2	8000	0	-8	1	CM subgroup 2=(0,1) 3=(1,1) 41=(1,26)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	247	21	P_1	-3	0	0	-3	1	CM subgroup 13=(1,3) 19=(1,7)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	247	21	P_2	-3	0	0	-3	1	CM subgroup 13=(1,3) 19=(1,11)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	247	21	P_3	-3	54000	0	-12	1	CM subgroup 13=(1,2) 19=(1,5)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	247	21	P_4	-3	54000	0	-12	1	CM subgroup 13=(1,2) 19=(1,14)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	247	21	P_5	-3	-12288000	0	-27	1	CM subgroup 13=(1,4) 19=(1,13)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	247	21	P_6	-3	-12288000	0	-27	1	CM subgroup 13=(1,4) 19=(1,14)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	249	27	P_1	-2	8000	0	-8	1	CM subgroup 3=(1,1) 83=(1,37)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	249	27	P_2	-2	8000	0	-8	1	CM subgroup 3=(1,1) 83=(1,46)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	250	28	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 125=(1,57)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	250	28	P_2	-1	1728	0	-4	1	CM subgroup 2=(1,1) 125=(1,57)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	250	28	P_3	-1	287496	0	-16	1	CM subgroup 2=(0,1) 125=(1,34)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	251	21	P_1	-2	8000	0	-8	1	CM subgroup 251=(1,80)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	251	21	P_2	-11	-32768	0	-11	1	CM subgroup 251=(1,183)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	251	21	P_3	-19	-884736	0	-19	1	CM subgroup 251=(1,140)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	251	21	P_4	-43	-884736000	0	-43	1	CM subgroup 251=(1,47)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	251	21	P_5	-163	-262537412640768000	0	-163	1	CM subgroup 251=(1,18)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	253	23	P_1	-7	-3375	0	-7	1	CM subgroup 11=(1,2) 23=(1,16)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	253	23	P_2	-7	-3375	0	-7	1	CM subgroup 11=(1,2) 23=(1,18)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	253	23	P_3	-11	-32768	0	-11	1	CM subgroup 11=(1,9) 23=(1,6)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	253	23	P_4	-19	-884736	0	-19	1	CM subgroup 11=(1,6) 23=(1,2)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	253	23	P_5	-19	-884736	0	-19	1	CM subgroup 11=(1,6) 23=(1,7)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	253	23	P_6	-7	16581375	0	-28	1	CM subgroup 11=(1,5) 23=(1,6)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	253	23	P_7	-7	16581375	0	-28	1	CM subgroup 11=(1,5) 23=(1,17)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	253	23	P_8	-43	-884736000	0	-43	1	CM subgroup 11=(0,1) 23=(1,8)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	253	23	P_9	-43	-884736000	0	-43	1	CM subgroup 11=(0,1) 23=(1,17)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	254	31	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 127=(1,19)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	254	31	P_2	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 127=(1,11)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	254	31	P_3	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 127=(1,52)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	254	31	P_4	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 127=(1,11)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	254	31	P_5	-3	54000	0	-12	1	CM subgroup 2=(1,1) 127=(1,13)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	254	31	P_6	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 127=(1,48)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	256	21	P_1	-7	-3375	0	-7	1	CM subgroup 256=(1,45)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	256	21	P_2	-7	-3375	0	-7	1	CM subgroup 256=(1,173)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	256	21	P_3	-7	16581375	0	-28	1	CM subgroup 256=(1,29)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	256	21	P_4	-7	16581375	0	-28	1	CM subgroup 256=(1,99)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	257	21	P_1	-1	1728	0	-4	1	CM subgroup 257=(1,16)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	257	21	P_2	-2	8000	0	-8	1	CM subgroup 257=(1,34)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	257	21	P_3	-11	-32768	0	-11	1	CM subgroup 257=(1,53)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	257	21	P_4	-1	287496	0	-16	1	CM subgroup 257=(1,8)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	257	21	P_5	-67	-147197952000	0	-67	1	CM subgroup 257=(1,16)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	258	41	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 3=(1,1) 43=(1,6)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	258	41	P_2	-2	8000	0	-8	1	CM subgroup 2=(0,1) 3=(1,1) 43=(1,8)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	258	41	P_3	-2	8000	0	-8	1	CM subgroup 2=(0,1) 3=(1,1) 43=(1,35)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	258	41	P_4	-3	54000	0	-12	1	CM subgroup 2=(1,1) 3=(0,1) 43=(1,10)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	259	23	P_1	-3	0	0	-3	1	CM subgroup 7=(1,2) 37=(1,10)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	259	23	P_2	-3	0	0	-3	1	CM subgroup 7=(1,2) 37=(1,26)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	259	23	P_3	-7	-3375	0	-7	1	CM subgroup 7=(1,5) 37=(1,4)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	259	23	P_4	-3	54000	0	-12	1	CM subgroup 7=(1,3) 37=(1,7)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	259	23	P_5	-3	54000	0	-12	1	CM subgroup 7=(1,3) 37=(1,30)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	259	23	P_6	-3	-12288000	0	-27	1	CM subgroup 7=(0,1) 37=(1,6)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	259	23	P_7	-3	-12288000	0	-27	1	CM subgroup 7=(0,1) 37=(1,15)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	259	23	P_8	-7	16581375	0	-28	1	CM subgroup 7=(0,1) 37=(1,13)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	260	37	P_1	-1	1728	0	-4	1	CM subgroup 4=(1,1) 5=(1,2) 13=(1,5)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	260	37	P_2	-1	1728	0	-4	1	CM subgroup 4=(1,1) 5=(1,2) 13=(1,8)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	260	37	P_3	-1	287496	0	-16	1	CM subgroup 4=(0,1) 5=(1,1) 13=(1,4)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	260	37	P_4	-1	287496	0	-16	1	CM subgroup 4=(0,1) 5=(1,1) 13=(1,9)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	260	37	P_5	-1	287496	0	-16	1	CM subgroup 4=(2,1) 5=(1,1) 13=(1,4)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	260	37	P_6	-1	287496	0	-16	1	CM subgroup 4=(2,1) 5=(1,1) 13=(1,9)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	262	32	P_1	-2	8000	0	-8	1	CM subgroup 2=(0,1) 131=(1,14)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	263	22	P_1	-7	-3375	0	-7	1	CM subgroup 263=(1,193)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	263	22	P_2	-19	-884736	0	-19	1	CM subgroup 263=(1,135)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	263	22	P_3	-7	16581375	0	-28	1	CM subgroup 263=(1,115)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	263	22	P_4	-67	-147197952000	0	-67	1	CM subgroup 263=(1,70)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	263	22	P_5	-163	-262537412640768000	0	-163	1	CM subgroup 263=(1,215)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	265	25	P_1	-1	1728	0	-4	1	CM subgroup 5=(1,2) 53=(1,23)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	265	25	P_2	-1	1728	0	-4	1	CM subgroup 5=(1,2) 53=(1,30)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	265	25	P_3	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 53=(1,4)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	265	25	P_4	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 53=(1,31)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	265	25	P_5	-1	287496	0	-16	1	CM subgroup 5=(1,1) 53=(1,15)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	265	25	P_6	-1	287496	0	-16	1	CM subgroup 5=(1,1) 53=(1,38)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	266	37	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 7=(1,2) 19=(1,7)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	266	37	P_2	-3	0	0	-3	1	CM subgroup 2=(0,1) 7=(1,2) 19=(1,11)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	266	37	P_3	-3	54000	0	-12	1	CM subgroup 2=(1,1) 7=(1,3) 19=(1,5)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	266	37	P_4	-3	54000	0	-12	1	CM subgroup 2=(1,1) 7=(1,3) 19=(1,14)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	267	29	P_1	-2	8000	0	-8	1	CM subgroup 3=(1,1) 89=(1,20)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	267	29	P_2	-2	8000	0	-8	1	CM subgroup 3=(1,1) 89=(1,69)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	267	29	P_3	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 89=(1,12)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	267	29	P_4	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 89=(1,47)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	267	29	P_5	89	-9841545927039744000000	1043201781864732672000	-267	1	CM subgroup 3=(1,1) 89=(1,87)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	268	32	P_1	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 67=(1,39)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	268	32	P_2	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 67=(1,61)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	268	32	P_3	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 67=(1,39)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	268	32	P_4	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 67=(1,61)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	268	32	P_5	-3	54000	0	-12	1	CM subgroup 4=(1,1) 67=(1,25)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	268	32	P_6	-3	54000	0	-12	1	CM subgroup 4=(1,1) 67=(1,42)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	268	32	P_7	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 67=(1,32)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	268	32	P_8	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 67=(1,35)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	269	22	P_1	-1	1728	0	-4	1	CM subgroup 269=(1,82)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	269	22	P_2	-11	-32768	0	-11	1	CM subgroup 269=(1,21)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	269	22	P_3	-1	287496	0	-16	1	CM subgroup 269=(1,41)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	269	22	P_4	-43	-884736000	0	-43	1	CM subgroup 269=(1,88)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	269	22	P_5	-67	-147197952000	0	-67	1	CM subgroup 269=(1,178)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	271	22	P_1	-3	0	0	-3	1	CM subgroup 271=(1,28)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	271	22	P_2	-3	54000	0	-12	1	CM subgroup 271=(1,19)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	271	22	P_3	-19	-884736	0	-19	1	CM subgroup 271=(1,117)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	271	22	P_4	-3	-12288000	0	-27	1	CM subgroup 271=(1,167)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	271	22	P_5	-43	-884736000	0	-43	1	CM subgroup 271=(1,202)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	273	33	P_1	-3	0	0	-3	1	CM subgroup 3=(0,1) 7=(1,2) 13=(1,3)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	273	33	P_2	-3	0	0	-3	1	CM subgroup 3=(0,1) 7=(1,2) 13=(1,9)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	273	33	P_3	-3	0	0	-3	1	CM subgroup 3=(1,1) 7=(1,2) 13=(1,3)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	273	33	P_4	-3	0	0	-3	1	CM subgroup 3=(1,1) 7=(1,2) 13=(1,9)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	273	33	P_5	-3	54000	0	-12	1	CM subgroup 3=(0,1) 7=(1,3) 13=(1,2)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	273	33	P_6	-3	54000	0	-12	1	CM subgroup 3=(0,1) 7=(1,3) 13=(1,11)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	273	33	P_7	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 7=(0,1) 13=(1,4)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	273	33	P_8	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 7=(0,1) 13=(1,7)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	274	33	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 137=(1,37)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	274	33	P_2	-1	1728	0	-4	1	CM subgroup 2=(1,1) 137=(1,37)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	274	33	P_3	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 137=(1,8)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	274	33	P_4	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 137=(1,60)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	274	33	P_5	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 137=(1,8)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	274	33	P_6	-2	8000	0	-8	1	CM subgroup 2=(0,1) 137=(1,43)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	274	33	P_7	-1	287496	0	-16	1	CM subgroup 2=(0,1) 137=(1,50)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	274	33	P_8	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 137=(1,54)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	275	25	P_1	-11	-32768	0	-11	1	CM subgroup 25=(1,11) 11=(1,9)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	275	25	P_2	-19	-884736	0	-19	1	CM subgroup 25=(1,19) 11=(1,6)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	275	25	P_3	-19	-884736	0	-19	1	CM subgroup 25=(1,19) 11=(1,7)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	277	22	P_1	-3	0	0	-3	1	CM subgroup 277=(1,116)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	277	22	P_2	-1	1728	0	-4	1	CM subgroup 277=(1,60)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	277	22	P_3	-7	-3375	0	-7	1	CM subgroup 277=(1,150)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	277	22	P_4	-3	54000	0	-12	1	CM subgroup 277=(1,107)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	277	22	P_5	-1	287496	0	-16	1	CM subgroup 277=(1,30)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	277	22	P_6	-19	-884736	0	-19	1	CM subgroup 277=(1,52)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	277	22	P_7	-3	-12288000	0	-27	1	CM subgroup 277=(1,129)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	277	22	P_8	-7	16581375	0	-28	1	CM subgroup 277=(1,112)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	277	22	P_9	-67	-147197952000	0	-67	1	CM subgroup 277=(1,4)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	278	34	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 139=(1,42)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	278	34	P_2	-2	8000	0	-8	1	CM subgroup 2=(0,1) 139=(1,25)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	278	34	P_3	-3	54000	0	-12	1	CM subgroup 2=(1,1) 139=(1,18)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	279	29	P_1	-3	0	0	-3	1	CM subgroup 9=(1,1) 31=(1,5)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	279	29	P_2	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 31=(1,3)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	279	29	P_3	-11	-32768	0	-11	1	CM subgroup 9=(1,5) 31=(1,7)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	279	29	P_4	-3	-12288000	0	-27	1	CM subgroup 9=(1,1) 31=(1,2)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	279	29	P_5	-3	-12288000	0	-27	1	CM subgroup 9=(1,1) 31=(1,20)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	279	29	P_6	-3	-12288000	0	-27	1	CM subgroup 9=(1,7) 31=(1,2)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	281	23	P_1	-1	1728	0	-4	1	CM subgroup 281=(1,53)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	281	23	P_2	-7	-3375	0	-7	1	CM subgroup 281=(1,157)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	281	23	P_3	-2	8000	0	-8	1	CM subgroup 281=(1,126)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	281	23	P_4	-1	287496	0	-16	1	CM subgroup 281=(1,114)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	281	23	P_5	-7	16581375	0	-28	1	CM subgroup 281=(1,130)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	281	23	P_6	-43	-884736000	0	-43	1	CM subgroup 281=(1,5)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	281	23	P_7	-163	-262537412640768000	0	-163	1	CM subgroup 281=(1,75)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	283	23	P_1	-3	0	0	-3	1	CM subgroup 283=(1,44)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	283	23	P_2	-2	8000	0	-8	1	CM subgroup 283=(1,78)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	283	23	P_3	-3	54000	0	-12	1	CM subgroup 283=(1,124)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	283	23	P_4	-19	-884736	0	-19	1	CM subgroup 283=(1,133)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	283	23	P_5	-3	-12288000	0	-27	1	CM subgroup 283=(1,19)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	283	23	P_6	-43	-884736000	0	-43	1	CM subgroup 283=(1,230)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	283	23	P_7	-67	-147197952000	0	-67	1	CM subgroup 283=(1,255)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	284	34	P_1	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 71=(1,51)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	284	34	P_2	-7	-3375	0	-7	1	CM subgroup 4=(0,1) 71=(1,55)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	284	34	P_3	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 71=(1,51)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	284	34	P_4	-7	-3375	0	-7	1	CM subgroup 4=(1,1) 71=(1,55)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	284	34	P_5	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 71=(1,9)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	284	34	P_6	-7	16581375	0	-28	1	CM subgroup 4=(1,1) 71=(1,62)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	289	17	P_1	-1	1728	0	-4	1	CM subgroup 289=(1,38)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	289	17	P_2	-2	8000	0	-8	1	CM subgroup 289=(1,12)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	289	17	P_3	-1	287496	0	-16	1	CM subgroup 289=(1,19)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	289	17	P_4	-19	-884736	0	-19	1	CM subgroup 289=(1,74)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	289	17	P_5	-43	-884736000	0	-43	1	CM subgroup 289=(1,147)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	289	17	P_6	-67	-147197952000	0	-67	1	CM subgroup 289=(1,271)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	290	41	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 5=(1,2) 29=(1,12)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	290	41	P_2	-1	1728	0	-4	1	CM subgroup 2=(0,1) 5=(1,2) 29=(1,17)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	290	41	P_3	-1	1728	0	-4	1	CM subgroup 2=(1,1) 5=(1,2) 29=(1,12)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	290	41	P_4	-1	1728	0	-4	1	CM subgroup 2=(1,1) 5=(1,2) 29=(1,17)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	290	41	P_5	-1	287496	0	-16	1	CM subgroup 2=(0,1) 5=(1,1) 29=(1,6)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	290	41	P_6	-1	287496	0	-16	1	CM subgroup 2=(0,1) 5=(1,1) 29=(1,23)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	291	31	P_1	-3	0	0	-3	1	CM subgroup 3=(0,1) 97=(1,35)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	291	31	P_2	-3	0	0	-3	1	CM subgroup 3=(1,1) 97=(1,35)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	291	31	P_3	-2	8000	0	-8	1	CM subgroup 3=(1,1) 97=(1,40)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	291	31	P_4	-2	8000	0	-8	1	CM subgroup 3=(1,1) 97=(1,57)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	291	31	P_5	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 97=(1,42)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	291	31	P_6	-11	-32768	0	-11	1	CM subgroup 3=(0,1) 97=(1,87)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	291	31	P_7	-3	54000	0	-12	1	CM subgroup 3=(0,1) 97=(1,41)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	291	31	P_8	-3	-12288000	0	-27	1	CM subgroup 3=(1,1) 97=(1,29)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	292	35	P_1	-1	1728	0	-4	1	CM subgroup 4=(1,1) 73=(1,27)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	292	35	P_2	-3	54000	0	-12	1	CM subgroup 4=(1,1) 73=(1,30)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	292	35	P_3	-3	54000	0	-12	1	CM subgroup 4=(1,1) 73=(1,43)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	292	35	P_4	-1	287496	0	-16	1	CM subgroup 4=(0,1) 73=(1,23)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	292	35	P_5	-1	287496	0	-16	1	CM subgroup 4=(2,1) 73=(1,23)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	293	24	P_1	-1	1728	0	-4	1	CM subgroup 293=(1,138)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	293	24	P_2	-1	287496	0	-16	1	CM subgroup 293=(1,69)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	293	24	P_3	-43	-884736000	0	-43	1	CM subgroup 293=(1,33)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	293	24	P_4	-67	-147197952000	0	-67	1	CM subgroup 293=(1,99)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	294	41	P_1	-3	0	0	-3	1	CM subgroup 2=(0,1) 3=(1,1) 49=(1,18)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	294	41	P_2	-3	54000	0	-12	1	CM subgroup 2=(1,1) 3=(0,1) 49=(1,4)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	295	29	P_1	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 59=(1,17)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	295	29	P_2	-11	-32768	0	-11	1	CM subgroup 5=(1,1) 59=(1,22)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	296	35	P_1	-7	-3375	0	-7	1	CM subgroup 8=(1,1) 37=(1,4)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	296	35	P_2	-7	-3375	0	-7	1	CM subgroup 8=(1,1) 37=(1,14)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	296	35	P_3	-7	-3375	0	-7	1	CM subgroup 8=(1,5) 37=(1,4)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	296	35	P_4	-7	-3375	0	-7	1	CM subgroup 8=(1,5) 37=(1,14)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	296	35	P_5	-1	287496	0	-16	1	CM subgroup 8=(2,1) 37=(1,3)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	296	35	P_6	-1	287496	0	-16	1	CM subgroup 8=(2,1) 37=(1,34)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	296	35	P_7	-7	16581375	0	-28	1	CM subgroup 8=(1,1) 37=(1,13)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	296	35	P_8	-7	16581375	0	-28	1	CM subgroup 8=(1,1) 37=(1,24)	CM subgroup number 8 in cm_subgroups.tsv
+N26b	296	35	P_9	-7	16581375	0	-28	1	CM subgroup 8=(1,3) 37=(1,13)	CM subgroup number 9 in cm_subgroups.tsv
+N26b	296	35	P_10	-7	16581375	0	-28	1	CM subgroup 8=(1,3) 37=(1,24)	CM subgroup number 10 in cm_subgroups.tsv
+N26b	297	31	P_1	-2	8000	0	-8	1	CM subgroup 27=(1,11) 11=(1,4)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	297	31	P_2	-2	8000	0	-8	1	CM subgroup 27=(1,11) 11=(1,7)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	297	31	P_3	-11	-32768	0	-11	1	CM subgroup 27=(1,5) 11=(1,9)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	298	36	P_1	-1	1728	0	-4	1	CM subgroup 2=(0,1) 149=(1,44)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	298	36	P_2	-1	1728	0	-4	1	CM subgroup 2=(1,1) 149=(1,44)	CM subgroup number 2 in cm_subgroups.tsv
+N26b	298	36	P_3	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 149=(1,17)	CM subgroup number 3 in cm_subgroups.tsv
+N26b	298	36	P_4	-7	-3375	0	-7	1	CM subgroup 2=(0,1) 149=(1,57)	CM subgroup number 4 in cm_subgroups.tsv
+N26b	298	36	P_5	-7	-3375	0	-7	1	CM subgroup 2=(1,0) 149=(1,17)	CM subgroup number 5 in cm_subgroups.tsv
+N26b	298	36	P_6	-1	287496	0	-16	1	CM subgroup 2=(0,1) 149=(1,22)	CM subgroup number 6 in cm_subgroups.tsv
+N26b	298	36	P_7	-7	16581375	0	-28	1	CM subgroup 2=(1,1) 149=(1,54)	CM subgroup number 7 in cm_subgroups.tsv
+N26b	299	27	P_1	-43	-884736000	0	-43	1	CM subgroup 13=(1,1) 23=(1,8)	CM subgroup number 1 in cm_subgroups.tsv
+N26b	299	27	P_2	-43	-884736000	0	-43	1	CM subgroup 13=(1,1) 23=(1,17)	CM subgroup number 2 in cm_subgroups.tsv

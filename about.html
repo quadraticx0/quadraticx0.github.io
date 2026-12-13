@@ -47,9 +47,9 @@
   <p class="wide"><b>4. Genus 0 or 1.</b> By Riemann–Roch an effective divisor of degree 2 on a curve of genus <span class="m">≤ 1</span> moves in a pencil, so no quadratic point is isolated.</p>
 
   <h3 id="complete">Levels for which the data is complete</h3>
-  <p class="wide">For each of the following <span id="complete-count">200</span> levels the site lists every isolated quadratic point on <span class="m">X₀(N)</span>, because the
-    sources determine all the quadratic points on these curves (<span id="complete-with">133</span> of these levels have isolated quadratic points, the others have none):</p>
-  <p class="wide m complete-list" id="complete-list">N = 1–200.</p>
+  <p class="wide">For each of the following <span id="complete-count">300</span> levels the site lists every isolated quadratic point on <span class="m">X₀(N)</span>, because the
+    sources determine all the quadratic points on these curves (<span id="complete-with">207</span> of these levels have isolated quadratic points, the others have none):</p>
+  <p class="wide m complete-list" id="complete-list">N = 1–300.</p>
   <p class="wide">For any other level the site makes no claim: it has not been entered yet, which does not mean that it has no isolated quadratic points.</p>
 
   <h3>Sources</h3>
@@ -67,6 +67,9 @@
     <li>Michaud-Jacobs and Najman [MJN], <a href="https://arxiv.org/abs/2310.10432">Theorem 1 and Table 1</a>, for level 163.</li>
     <li><a href="proofs/najman-2026.html">Najman 2026 (unpublished)</a> [N26] for the other 88 levels between 102 and 200.
       The source column links to the argument for each level, including those with no non-cuspidal quadratic points.</li>
+    <li><a href="proofs/najman-2026-300.html">Najman 2026 (unpublished)</a> [N26b] for the 100 listed levels between 201 and 300.
+      The proof includes the <a href="proofs/cm-201-300.tsv">CM subgroups</a> and a separate
+      <a href="proofs/cusps-201-300.tsv">list of quadratic cusps</a>.</li>
     <li>the levels of genus 0 and 1, which have no isolated quadratic points.</li>
   </ul>
   <p class="wide">The tables from published papers were extracted from their LaTeX sources on arXiv (the scripts, the extracted tables and notes on every interpretation are kept in
@@ -86,9 +89,9 @@
     <b>Genus.</b> Computed with the usual genus formula.</p>
 
   <h3>Rechecks</h3>
-  <p class="wide">For the levels from [N26] and [MJN] and for level 169 we checked every listed field and <span class="m">j</span>-invariant with Magma.
+  <p class="wide">For the levels from [N26], [N26b] and [MJN] and for level 169 we checked every listed field and <span class="m">j</span>-invariant with Magma.
     For 19 levels we counted points using a pencil on the canonical curve. At the other levels with points we enumerated cyclic subgroups for the CM orders over the given fields.
-    The <a href="proofs/najman-2026.html#checks">proof notes</a> give the methods and logs. We also checked all CM discriminants with Magma.</p>
+    The notes <a href="proofs/najman-2026.html#checks">through 200</a> and <a href="proofs/najman-2026-300.html#checks">for 201–300</a> give the methods and logs. We also checked all CM discriminants with Magma.</p>
   <p class="wide">For the other levels with points we rechecked the following with Magma (V2.30-1), using the models of <span class="m">X₀(N)</span> and the equations of the
     <span class="m">j</span>-map computed with the code of [AKMNOV24], in the copy shipped with the repository of [NN26] (a git submodule at a fixed revision): canonical models,
     and Magma's <code>SmallModularCurve</code> models for the hyperelliptic levels.</p>

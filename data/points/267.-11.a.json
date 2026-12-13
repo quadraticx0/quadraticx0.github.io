@@ -1,0 +1,31 @@
+{
+ "label": "267.-11.a",
+ "N": 267,
+ "genus": 29,
+ "field": {
+  "d": -11,
+  "disc": -11,
+  "lmfdb": "2.0.11.1",
+  "display": "Q(√-11)"
+ },
+ "j": {
+  "a": "-32768",
+  "b": "0",
+  "display": "−32768"
+ },
+ "cm": -11,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(267), $P_3$, CM subgroup 3=(0,1) 89=(1,12)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(267) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/267.log"
+ }
+}

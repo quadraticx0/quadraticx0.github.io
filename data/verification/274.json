@@ -1,0 +1,65 @@
+{
+ "N": 274,
+ "status": "verified",
+ "note": "Magma V2.30-1, 2026-12-13: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+ "date": "2026-12-13",
+ "magma": "V2.30-1",
+ "genus_of_model": 33,
+ "groups": [
+  {
+   "d": -1,
+   "a": "1728",
+   "b": "0",
+   "listed": 2,
+   "found": 2,
+   "labels": [
+    "274.-1.a",
+    "274.-1.b"
+   ]
+  },
+  {
+   "d": -1,
+   "a": "287496",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "274.-1.c"
+   ]
+  },
+  {
+   "d": -2,
+   "a": "8000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "274.-2.a"
+   ]
+  },
+  {
+   "d": -7,
+   "a": "-3375",
+   "b": "0",
+   "listed": 3,
+   "found": 3,
+   "labels": [
+    "274.-7.a",
+    "274.-7.b",
+    "274.-7.c"
+   ]
+  },
+  {
+   "d": -7,
+   "a": "16581375",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "274.-7.d"
+   ]
+  }
+ ],
+ "log": "pipeline/logs/274.log",
+ "method": "CM orbits"
+}

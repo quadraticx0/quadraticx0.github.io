@@ -1,0 +1,31 @@
+{
+ "label": "218.-1.c",
+ "N": 218,
+ "genus": 26,
+ "field": {
+  "d": -1,
+  "disc": -4,
+  "lmfdb": "2.0.4.1",
+  "display": "Q(√-1)"
+ },
+ "j": {
+  "a": "287496",
+  "b": "0",
+  "display": "287496"
+ },
+ "cm": -16,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26b",
+   "where": "X_0(218), $P_8$, CM subgroup 2=(0,1) 109=(1,38)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(218) over this field with this j-invariant (Magma V2.30-1, 2026-12-13) (CM orbits)",
+  "log": "pipeline/logs/218.log"
+ }
+}

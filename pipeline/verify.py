@@ -9,7 +9,7 @@ Usage:
   python3 -I pipeline/verify.py --cm                   # run cm_check.m on all j-invariants, log to pipeline/logs/cm.log
   python3 -I pipeline/verify.py --record-cm            # compare pipeline/logs/cm.log with the CM field of every point
 
-For N26, MJN and N = 169 use the canonical pencil or the CM orbit computation in pipeline/magma.
+For N26, N26b, MJN and N = 169 use the canonical pencil or the CM orbit computation in pipeline/magma.
 For the other sources we recheck the genus of the canonical model, and for every pair (K, j) occurring among
 the points of X_0(N), the number of closed quadratic points of X_0(N) above j, which must equal the number
 of points listed with that (K, j).  The model of X_0(N) and its j-map are computed with the code of
@@ -64,7 +64,7 @@ def run(N):
     log = os.path.join(ROOT, 'pipeline', 'logs', '%d.log' % N)
     fams = ','.join(knowledge.LEVELS[N].get('families', []))
     cmd = [MAGMA, '-b', 'N:=%d' % N, 'Groups:=%s' % gpath, 'Q100:=%s' % Q100, 'Families:=%s' % fams, SCRIPT]
-    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'MJN'):
+    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'N26b', 'MJN'):
         canonical = {111, 118, 123, 133, 137, 141, 142, 143, 145, 147, 155, 159, 169, 178, 183, 185, 187, 191, 193}
         script = 'fibres.m' if N in canonical else 'cm_orbits.m'
         cmd = [MAGMA, '-b', 'LevelN:=%d' % N, 'Groups:=%s' % gpath, script]
@@ -98,7 +98,7 @@ def record(N, version):
     undetermined = re.findall(r'^UNDETERMINED .*$', text, re.M)
     rows, ok = [], done and not undetermined
     method = None
-    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'MJN'):
+    if N == 169 or knowledge.LEVELS[N]['source'] in ('N26', 'N26b', 'MJN'):
         assert 'error' not in text.lower() and '>>' not in text and done and genus
         assert int(genus[1]) == points_of(N)[0][1]['genus']
         assert set(g) == set(found)
