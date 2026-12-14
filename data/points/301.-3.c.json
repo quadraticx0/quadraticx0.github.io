@@ -1,0 +1,31 @@
+{
+ "label": "301.-3.c",
+ "N": 301,
+ "genus": 27,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "54000",
+  "b": "0",
+  "display": "54000"
+ },
+ "cm": -12,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(301), $P_4$, CM subgroup 7=(1,3) 43=(1,10)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(301) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (CM orbits)",
+  "log": "pipeline/logs/301.log"
+ }
+}

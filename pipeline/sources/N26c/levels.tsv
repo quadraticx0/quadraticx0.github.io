@@ -1,0 +1,101 @@
+source	N	genus	finite	families	n_isolated	reason	ref
+N26c	301	27	yes	-	10	Projection to level 43 and sieve on fibres of w_43.	Najman 2026 (unpublished), level 301
+N26c	302	37	yes	-	6	Projection to level 151.	Najman 2026 (unpublished), level 302
+N26c	303	33	yes	-	0	Projection to level 101 and sieve on fibres of w_101.	Najman 2026 (unpublished), level 303
+N26c	304	35	yes	-	0	Projection to level 152.	Najman 2026 (unpublished), level 304
+N26c	305	29	yes	-	6	Projection to level 61 and sieve on fibres of w_61.	Najman 2026 (unpublished), level 305
+N26c	306	47	yes	-	2	Projection to level 153.	Najman 2026 (unpublished), level 306
+N26c	307	25	yes	-	7	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 307
+N26c	308	43	yes	-	6	Projection to level 154.	Najman 2026 (unpublished), level 308
+N26c	309	33	yes	-	6	Projection to level 103.	Najman 2026 (unpublished), level 309
+N26c	310	45	yes	-	0	Projection to level 155.	Najman 2026 (unpublished), level 310
+N26c	311	26	yes	-	4	Prime-level sieve and known rational points on the Fricke quotient.	Najman 2026 (unpublished), level 311
+N26c	312	49	yes	-	0	Projection to level 156.	Najman 2026 (unpublished), level 312
+N26c	313	25	yes	-	9	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 313
+N26c	314	38	yes	-	5	Projection to level 157.	Najman 2026 (unpublished), level 314
+N26c	315	41	yes	-	0	Projection to level 105.	Najman 2026 (unpublished), level 315
+N26c	316	38	yes	-	8	Projection to level 158.	Najman 2026 (unpublished), level 316
+N26c	317	26	yes	-	7	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 317
+N26c	318	51	yes	-	0	Projection to level 159.	Najman 2026 (unpublished), level 318
+N26c	319	29	yes	-	4	Projection to level 29 and sieve on fibres of w_29.	Najman 2026 (unpublished), level 319
+N26c	320	37	yes	-	0	Projection to level 160.	Najman 2026 (unpublished), level 320
+N26c	321	35	yes	-	2	Projection to level 107.	Najman 2026 (unpublished), level 321
+N26c	322	45	yes	-	4	Projection to level 161.	Najman 2026 (unpublished), level 322
+N26c	323	29	yes	-	5	Sieve on the symmetric square and the Fricke quotient.	Najman 2026 (unpublished), level 323
+N26c	324	37	yes	-	0	Projection to level 162.	Najman 2026 (unpublished), level 324
+N26c	325	29	yes	-	4	Two projections to level 65.	Najman 2026 (unpublished), level 325
+N26c	326	40	yes	-	7	Projection to level 163.	Najman 2026 (unpublished), level 326
+N26c	327	35	yes	-	4	Projection to level 109.	Najman 2026 (unpublished), level 327
+N26c	328	39	yes	-	2	Projection to level 164.	Najman 2026 (unpublished), level 328
+N26c	329	31	yes	-	2	Projection to level 47 and sieve on fibres of w_47.	Najman 2026 (unpublished), level 329
+N26c	330	65	yes	-	0	Projection to level 165.	Najman 2026 (unpublished), level 330
+N26c	331	27	yes	-	7	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 331
+N26c	332	40	yes	-	0	Projection to level 166.	Najman 2026 (unpublished), level 332
+N26c	333	35	yes	-	6	Projection to level 111.	Najman 2026 (unpublished), level 333
+N26c	334	41	yes	-	0	Projection to level 167.	Najman 2026 (unpublished), level 334
+N26c	335	33	yes	-	2	Projection to level 67.	Najman 2026 (unpublished), level 335
+N26c	336	53	yes	-	0	Projection to level 168.	Najman 2026 (unpublished), level 336
+N26c	337	27	yes	-	9	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 337
+N26c	338	32	yes	-	5	Projection to level 169.	Najman 2026 (unpublished), level 338
+N26c	339	37	yes	-	4	Projection to level 113.	Najman 2026 (unpublished), level 339
+N26c	340	49	yes	-	6	Projection to level 170.	Najman 2026 (unpublished), level 340
+N26c	341	31	yes	-	3	Projection to level 31 and sieve on fibres of w_31.	Najman 2026 (unpublished), level 341
+N26c	342	53	yes	-	2	Projection to level 171.	Najman 2026 (unpublished), level 342
+N26c	343	26	yes	-	4	Sieve on the symmetric square and descent to level 49.	Najman 2026 (unpublished), level 343
+N26c	344	41	yes	-	8	Projection to level 172.	Najman 2026 (unpublished), level 344
+N26c	345	45	yes	-	4	Projection to level 115.	Najman 2026 (unpublished), level 345
+N26c	346	42	yes	-	3	Projection to level 173.	Najman 2026 (unpublished), level 346
+N26c	347	29	yes	-	5	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 347
+N26c	348	55	yes	-	0	Projection to level 174.	Najman 2026 (unpublished), level 348
+N26c	349	28	yes	-	7	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 349
+N26c	350	49	yes	-	0	Projection to level 175.	Najman 2026 (unpublished), level 350
+N26c	351	37	yes	-	3	Projection to level 117.	Najman 2026 (unpublished), level 351
+N26c	352	41	yes	-	8	Projection to level 176.	Najman 2026 (unpublished), level 352
+N26c	353	29	yes	-	6	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 353
+N26c	354	57	yes	-	2	Projection to level 177.	Najman 2026 (unpublished), level 354
+N26c	355	35	yes	-	2	Projection to level 71 and sieve on fibres of w_71.	Najman 2026 (unpublished), level 355
+N26c	356	43	yes	-	3	Projection to level 178.	Najman 2026 (unpublished), level 356
+N26c	357	45	yes	-	0	Projection to level 119.	Najman 2026 (unpublished), level 357
+N26c	358	44	yes	-	5	Projection to level 179.	Najman 2026 (unpublished), level 358
+N26c	359	30	yes	-	6	Prime-level sieve and known rational points on the Fricke quotient.	Najman 2026 (unpublished), level 359
+N26c	360	57	yes	-	0	Projection to level 180.	Najman 2026 (unpublished), level 360
+N26c	361	22	yes	-	5	Sieve on the symmetric square and the Fricke quotient.	Najman 2026 (unpublished), level 361
+N26c	362	44	yes	-	5	Projection to level 181.	Najman 2026 (unpublished), level 362
+N26c	363	33	yes	-	2	Projection to level 121.	Najman 2026 (unpublished), level 363
+N26c	364	51	yes	-	4	Projection to level 182.	Najman 2026 (unpublished), level 364
+N26c	365	35	yes	-	6	Projection to level 73.	Najman 2026 (unpublished), level 365
+N26c	366	59	yes	-	2	Projection to level 183.	Najman 2026 (unpublished), level 366
+N26c	367	30	yes	-	7	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 367
+N26c	368	43	yes	-	8	Projection to level 184.	Najman 2026 (unpublished), level 368
+N26c	369	39	yes	-	2	Projection to level 123.	Najman 2026 (unpublished), level 369
+N26c	370	53	yes	-	6	Projection to level 185.	Najman 2026 (unpublished), level 370
+N26c	371	35	yes	-	2	Projection to level 53 and sieve on fibres of w_53.	Najman 2026 (unpublished), level 371
+N26c	372	59	yes	-	2	Projection to level 186.	Najman 2026 (unpublished), level 372
+N26c	373	30	yes	-	8	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 373
+N26c	374	51	yes	-	2	Projection to level 187.	Najman 2026 (unpublished), level 374
+N26c	375	41	yes	-	2	Projection to level 75.	Najman 2026 (unpublished), level 375
+N26c	376	45	yes	-	0	Projection to level 188.	Najman 2026 (unpublished), level 376
+N26c	377	33	yes	-	4	Projection to level 29 and sieve on fibres of w_29.	Najman 2026 (unpublished), level 377
+N26c	378	61	yes	-	0	Projection to level 189.	Najman 2026 (unpublished), level 378
+N26c	379	31	yes	-	9	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 379
+N26c	380	55	yes	-	0	Projection to level 190.	Najman 2026 (unpublished), level 380
+N26c	381	41	yes	-	4	Projection to level 127.	Najman 2026 (unpublished), level 381
+N26c	382	47	yes	-	4	Projection to level 191.	Najman 2026 (unpublished), level 382
+N26c	383	32	yes	-	2	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 383
+N26c	384	49	yes	-	0	Projection to level 192.	Najman 2026 (unpublished), level 384
+N26c	385	45	yes	-	4	Projection to level 77.	Najman 2026 (unpublished), level 385
+N26c	386	47	yes	-	10	Projection to level 193.	Najman 2026 (unpublished), level 386
+N26c	387	41	yes	-	6	Projection to level 129.	Najman 2026 (unpublished), level 387
+N26c	388	47	yes	-	5	Projection to level 194.	Najman 2026 (unpublished), level 388
+N26c	389	32	yes	-	7	Sieve on the symmetric square and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 389
+N26c	390	77	yes	-	0	Projection to level 195.	Najman 2026 (unpublished), level 390
+N26c	391	35	yes	-	6	Projection to level 23 and sieve on fibres of w_23.	Najman 2026 (unpublished), level 391
+N26c	392	41	yes	-	0	Projection to level 196.	Najman 2026 (unpublished), level 392
+N26c	393	43	yes	-	2	Projection to level 131 and sieve on fibres of w_131.	Najman 2026 (unpublished), level 393
+N26c	394	48	yes	-	7	Projection to level 197.	Najman 2026 (unpublished), level 394
+N26c	395	39	yes	-	0	Projection to level 79 and sieve on fibres of w_79.	Najman 2026 (unpublished), level 395
+N26c	396	61	yes	-	0	Projection to level 198.	Najman 2026 (unpublished), level 396
+N26c	397	32	yes	-	10	Prime-level sieve and quadratic Chabauty on the Fricke quotient.	Najman 2026 (unpublished), level 397
+N26c	398	49	yes	-	2	Projection to level 199.	Najman 2026 (unpublished), level 398
+N26c	399	49	yes	-	8	Projection to level 133.	Najman 2026 (unpublished), level 399
+N26c	400	43	yes	-	0	Projection to level 200.	Najman 2026 (unpublished), level 400

@@ -10,6 +10,9 @@ and the [import and recheck notes](pipeline/sources/N26/notes.md).
 For levels 201–300, see the [proof by level](https://quadraticx0.github.io/proofs/najman-2026-300.html#levels)
 and the [import and recheck notes](pipeline/sources/N26b/notes.md).
 
+For levels 301–400, see the [proof by level](https://quadraticx0.github.io/proofs/najman-2026-400.html#levels)
+and the [import and recheck notes](pipeline/sources/N26c/notes.md).
+
 ## Layout
 
 | path | contents |

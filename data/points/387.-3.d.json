@@ -1,0 +1,31 @@
+{
+ "label": "387.-3.d",
+ "N": 387,
+ "genus": 41,
+ "field": {
+  "d": -3,
+  "disc": -3,
+  "lmfdb": "2.0.3.1",
+  "display": "Q(√-3)"
+ },
+ "j": {
+  "a": "-12288000",
+  "b": "0",
+  "display": "−12288000"
+ },
+ "cm": -27,
+ "points_with_this_j": 3,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(387), $P_6$, CM subgroup 9=(1,7) 43=(1,15)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "3 points of X_0(387) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (CM orbits)",
+  "log": "pipeline/logs/387.log"
+ }
+}

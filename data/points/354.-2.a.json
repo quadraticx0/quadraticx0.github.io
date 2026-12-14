@@ -1,0 +1,31 @@
+{
+ "label": "354.-2.a",
+ "N": 354,
+ "genus": 57,
+ "field": {
+  "d": -2,
+  "disc": -8,
+  "lmfdb": "2.0.8.1",
+  "display": "Q(√-2)"
+ },
+ "j": {
+  "a": "8000",
+  "b": "0",
+  "display": "8000"
+ },
+ "cm": -8,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(354), $P_1$, CM subgroup 2=(0,1) 3=(1,1) 59=(1,18)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(354) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (CM orbits)",
+  "log": "pipeline/logs/354.log"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "label": "323.-67.a",
+ "N": 323,
+ "genus": 29,
+ "field": {
+  "d": -67,
+  "disc": -67,
+  "lmfdb": "2.0.67.1",
+  "display": "Q(√-67)"
+ },
+ "j": {
+  "a": "-147197952000",
+  "b": "0",
+  "display": "−147197952000"
+ },
+ "cm": -67,
+ "points_with_this_j": 2,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(323), $P_4$, CM subgroup 17=(0,1) 19=(1,1)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "2 points of X_0(323) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (CM orbits)",
+  "log": "pipeline/logs/323.log"
+ }
+}

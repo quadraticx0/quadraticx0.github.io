@@ -1,0 +1,31 @@
+{
+ "label": "311.39816211853.a",
+ "N": 311,
+ "genus": 26,
+ "field": {
+  "d": 39816211853,
+  "disc": 39816211853,
+  "lmfdb": "2.2.39816211853.1",
+  "display": "Q(√39816211853)"
+ },
+ "j": {
+  "a": "31244183594433270730990985793058589729152601677824000000",
+  "b": "156581053899805171539733968949219503507755126784000",
+  "display": "156581053899805171539733968949219503507755126784000√39816211853 + 31244183594433270730990985793058589729152601677824000000"
+ },
+ "cm": null,
+ "points_with_this_j": 1,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(311), $P_4$, Galbraith point, with corrected j-invariant"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "1 point of X_0(311) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (canonical pencil)",
+  "log": "pipeline/logs/311.log"
+ }
+}

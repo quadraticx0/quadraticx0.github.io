@@ -58,7 +58,7 @@
   function jText(p) { return rich(minus(p.j.display)); }
   const cmText = (cm) => (cm === null || cm === undefined) ? "no" : minus(cm);
   function reference(S, N) {
-    return ["proofs/najman-2026.html", "proofs/najman-2026-300.html"].includes(S.url) ? S.url + "#N" + N : (S.url || "#");
+    return ["proofs/najman-2026.html", "proofs/najman-2026-300.html", "proofs/najman-2026-400.html"].includes(S.url) ? S.url + "#N" + N : (S.url || "#");
   }
   function sourceLinks(srcs, sources, N) {
     return el("span", null, srcs.map((s, i) => {
@@ -192,7 +192,7 @@
       const tr = el("tr", { class: "row-link" }, [
         el("td", { class: "num" }, el("a", { href: "level.html?N=" + lv.N }, [X0(lv.N)])),
         el("td", { class: "num" }, String(lv.genus)),
-        el("td", { class: "num" }, ["N26", "N26b"].includes(lv.source) && !lv.n_points
+        el("td", { class: "num" }, ["N26", "N26b", "N26c"].includes(lv.source) && !lv.n_points
           ? el("a", { href: reference(S0, lv.N), title: "Proof that there are no non-cuspidal quadratic points at level " + lv.N }, "0")
           : String(lv.n_points)),
         el("td", { class: "num" }, String(lv.n_noncm)),
@@ -223,12 +223,12 @@
       el("dl", { class: "facts" }, [
         el("dt", null, "genus"), el("dd", null, String(lv.genus)),
         el("dt", null, "isolated quadratic points"), el("dd", null, lv.n_points ? (lv.n_points + " (up to Galois conjugation), " + lv.n_noncm + " of them non-CM") : (lv.isolation === "finite" ? "none (no non-cuspidal quadratic points at all)" : "none")),
-        el("dt", null, "source"), el("dd", null, [el("a", { href: reference(S0, N) }, rich(["N26", "N26b"].includes(lv.source) ? S0.short : (S0.cite || lv.source))), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.endsWith(".zip") ? "computations and logs (ZIP)" : S0.code.replace("https://", ""))]) : null]),
+        el("dt", null, "source"), el("dd", null, [el("a", { href: reference(S0, N) }, rich(["N26", "N26b", "N26c"].includes(lv.source) ? S0.short : (S0.cite || lv.source))), S0.code ? el("span", null, [" Code: ", el("a", { href: S0.code }, S0.code.endsWith(".zip") ? "computations and logs (ZIP)" : S0.code.replace("https://", ""))]) : null]),
         el("dt", null, "isolation"), el("dd", null, isolationText(lv)),
         lv.note ? el("dt", null, "note") : null, lv.note ? el("dd", null, rich(lv.note)) : null,
         el("dt", null, "recheck"), el("dd", null, lv.n_points ? [statusChip(lv.verification), " ", lv.verification ? el("span", { class: "muted" }, rich(lv.verification.note || "")) : null] : "—"),
       ]));
-    if (["N26", "N26b"].includes(lv.source)) main.append(el("p", { class: "page-nav" }, [
+    if (["N26", "N26b", "N26c"].includes(lv.source)) main.append(el("p", { class: "page-nav" }, [
       el("a", { href: reference(S0, N) }, "Read the proof for level " + N + " →")]));
     if (!pts.length) return;
     const table = el("table", { class: "data" }, [el("thead", null, el("tr", null, ["label", "field", "j-invariant", "CM", "same j", "source"].map((h) => el("th", null, h)))),

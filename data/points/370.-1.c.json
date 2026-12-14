@@ -1,0 +1,31 @@
+{
+ "label": "370.-1.c",
+ "N": 370,
+ "genus": 53,
+ "field": {
+  "d": -1,
+  "disc": -4,
+  "lmfdb": "2.0.4.1",
+  "display": "Q(√-1)"
+ },
+ "j": {
+  "a": "1728",
+  "b": "0",
+  "display": "1728"
+ },
+ "cm": -4,
+ "points_with_this_j": 4,
+ "isolated": true,
+ "isolation": "finite",
+ "sources": [
+  {
+   "key": "N26c",
+   "where": "X_0(370), $P_3$, CM subgroup 2=(1,1) 5=(1,2) 37=(1,6)"
+  }
+ ],
+ "verification": {
+  "status": "verified",
+  "note": "4 points of X_0(370) over this field with this j-invariant (Magma V2.30-1, 2026-12-14) (CM orbits)",
+  "log": "pipeline/logs/370.log"
+ }
+}

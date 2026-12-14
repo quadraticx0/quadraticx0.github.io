@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:35:18Z",
+ "generated": "2026-12-14T15:52:51Z",
  "levels": [
   {
    "N": 1,
@@ -5753,6 +5753,1945 @@
    "families": [],
    "families_text": "",
    "note": "Projection to level 150.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 301,
+   "genus": 27,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 43 and sieve on fibres of w_43.",
+   "n_points": 10,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -7,
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 302,
+   "genus": 37,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 151.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 303,
+   "genus": 33,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 101 and sieve on fibres of w_101.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 304,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 152.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 305,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 61 and sieve on fibres of w_61.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 306,
+   "genus": 47,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 153.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 307,
+   "genus": 25,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -43,
+    -67,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 308,
+   "genus": 43,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 154.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 309,
+   "genus": 33,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 103.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 310,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 155.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 311,
+   "genus": 26,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and known rational points on the Fricke quotient.",
+   "n_points": 4,
+   "n_noncm": 1,
+   "fields": [
+    -11,
+    -19,
+    -43,
+    39816211853
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (canonical pencil)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 312,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 156.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 313,
+   "genus": 25,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 9,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -2,
+    -3,
+    -11,
+    -19,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 314,
+   "genus": 38,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 157.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 315,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 105.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 316,
+   "genus": 38,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 158.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 317,
+   "genus": 26,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -7,
+    -11,
+    -43,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 318,
+   "genus": 51,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 159.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 319,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 29 and sieve on fibres of w_29.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 320,
+   "genus": 37,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 160.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 321,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 107.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 322,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 161.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 323,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Sieve on the symmetric square and the Fricke quotient.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -19,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 324,
+   "genus": 37,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 162.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 325,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Two projections to level 65.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 326,
+   "genus": 40,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 163.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 327,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 109.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 328,
+   "genus": 39,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 164.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 329,
+   "genus": 31,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 47 and sieve on fibres of w_47.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 330,
+   "genus": 65,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 165.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 331,
+   "genus": 27,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -7,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 332,
+   "genus": 40,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 166.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 333,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 111.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 334,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 167.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 335,
+   "genus": 33,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 67.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 336,
+   "genus": 53,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 168.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 337,
+   "genus": 27,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 9,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -2,
+    -3,
+    -7,
+    -43
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 338,
+   "genus": 32,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 169.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 339,
+   "genus": 37,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 113.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 340,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 170.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 341,
+   "genus": 31,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 31 and sieve on fibres of w_31.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -11,
+    -43
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 342,
+   "genus": 53,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 171.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 343,
+   "genus": 26,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Sieve on the symmetric square and descent to level 49.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 344,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 172.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 345,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 115.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 346,
+   "genus": 42,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 173.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 347,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -7,
+    -19,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 348,
+   "genus": 55,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 174.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 349,
+   "genus": 28,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3,
+    -19,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 350,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 175.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 351,
+   "genus": 37,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 117.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 352,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 176.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 353,
+   "genus": 29,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -2,
+    -11,
+    -19,
+    -43
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 354,
+   "genus": 57,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 177.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 355,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 71 and sieve on fibres of w_71.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 356,
+   "genus": 43,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 178.",
+   "n_points": 3,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 357,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 119.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 358,
+   "genus": 44,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 179.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 359,
+   "genus": 30,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and known rational points on the Fricke quotient.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -7,
+    -19,
+    -43,
+    -67,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 360,
+   "genus": 57,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 180.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 361,
+   "genus": 22,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Sieve on the symmetric square and the Fricke quotient.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 362,
+   "genus": 44,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 181.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 363,
+   "genus": 33,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 121.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 364,
+   "genus": 51,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 182.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 365,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 73.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 366,
+   "genus": 59,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 183.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 367,
+   "genus": 30,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -3,
+    -11,
+    -19,
+    -43,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 368,
+   "genus": 43,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 184.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 369,
+   "genus": 39,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 123.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 370,
+   "genus": 53,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 185.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 371,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 53 and sieve on fibres of w_53.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 372,
+   "genus": 59,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 186.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 373,
+   "genus": 30,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3,
+    -7,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 374,
+   "genus": 51,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 187.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 375,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 75.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -11
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 376,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 188.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 377,
+   "genus": 33,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 29 and sieve on fibres of w_29.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -1
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 378,
+   "genus": 61,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 189.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 379,
+   "genus": 31,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 9,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3,
+    -7,
+    -11,
+    -43,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 380,
+   "genus": 55,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 190.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 381,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 127.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 382,
+   "genus": 47,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 191.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 383,
+   "genus": 32,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -11,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 384,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 192.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 385,
+   "genus": 45,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 77.",
+   "n_points": 4,
+   "n_noncm": 0,
+   "fields": [
+    -19
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 386,
+   "genus": 47,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 193.",
+   "n_points": 10,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -2,
+    -3,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 387,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 129.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -2,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 388,
+   "genus": 47,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 194.",
+   "n_points": 5,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 389,
+   "genus": 32,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Sieve on the symmetric square and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -7,
+    -11,
+    -19,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 390,
+   "genus": 77,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 195.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 391,
+   "genus": 35,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 23 and sieve on fibres of w_23.",
+   "n_points": 6,
+   "n_noncm": 0,
+   "fields": [
+    -19,
+    -43,
+    -67
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 392,
+   "genus": 41,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 196.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 393,
+   "genus": 43,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 131 and sieve on fibres of w_131.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -2
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 394,
+   "genus": 48,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 197.",
+   "n_points": 7,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -7
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 395,
+   "genus": 39,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 79 and sieve on fibres of w_79.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 396,
+   "genus": 61,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 198.",
+   "n_points": 0,
+   "n_noncm": 0,
+   "fields": [],
+   "verification": null
+  },
+  {
+   "N": 397,
+   "genus": 32,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Prime-level sieve and quadratic Chabauty on the Fricke quotient.",
+   "n_points": 10,
+   "n_noncm": 0,
+   "fields": [
+    -1,
+    -3,
+    -11,
+    -19,
+    -43,
+    -67,
+    -163
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 398,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 199.",
+   "n_points": 2,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 399,
+   "genus": 49,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 133.",
+   "n_points": 8,
+   "n_noncm": 0,
+   "fields": [
+    -3
+   ],
+   "verification": {
+    "status": "verified",
+    "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "N": 400,
+   "genus": 43,
+   "source": "N26c",
+   "complete": true,
+   "isolation": "finite",
+   "families": [],
+   "families_text": "",
+   "note": "Projection to level 200.",
    "n_points": 0,
    "n_noncm": 0,
    "fields": [],

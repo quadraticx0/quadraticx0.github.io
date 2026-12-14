@@ -1,0 +1,112 @@
+{
+ "N": 397,
+ "status": "verified",
+ "note": "Magma V2.30-1, 2026-12-14: the number of closed quadratic points above each (K, j) agrees with the list (CM orbits)",
+ "date": "2026-12-14",
+ "magma": "V2.30-1",
+ "genus_of_model": 32,
+ "groups": [
+  {
+   "d": -1,
+   "a": "1728",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-1.a"
+   ]
+  },
+  {
+   "d": -1,
+   "a": "287496",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-1.b"
+   ]
+  },
+  {
+   "d": -11,
+   "a": "-32768",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-11.a"
+   ]
+  },
+  {
+   "d": -163,
+   "a": "-262537412640768000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-163.a"
+   ]
+  },
+  {
+   "d": -19,
+   "a": "-884736",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-19.a"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "0",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-3.a"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "54000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-3.b"
+   ]
+  },
+  {
+   "d": -3,
+   "a": "-12288000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-3.c"
+   ]
+  },
+  {
+   "d": -43,
+   "a": "-884736000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-43.a"
+   ]
+  },
+  {
+   "d": -67,
+   "a": "-147197952000",
+   "b": "0",
+   "listed": 1,
+   "found": 1,
+   "labels": [
+    "397.-67.a"
+   ]
+  }
+ ],
+ "log": "pipeline/logs/397.log",
+ "method": "CM orbits"
+}

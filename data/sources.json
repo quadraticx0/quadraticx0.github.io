@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:35:18Z",
+ "generated": "2026-12-14T15:52:51Z",
  "sources": {
   "AKMNOV24": {
    "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
@@ -96,6 +96,14 @@
    "cite": "F. Najman, Quadratic points on X₀(N) for levels 201–300, 2026 (unpublished).",
    "url": "proofs/najman-2026-300.html",
    "code": "proofs/najman-2026-300.zip",
+   "theorem": "Classification at the indicated level"
+  },
+  "N26c": {
+   "short": "Najman 2026 (unpublished)",
+   "tag": "Najman 2026 (unpublished)",
+   "cite": "F. Najman, Quadratic points on X₀(N) for levels 301–400, 2026 (unpublished).",
+   "url": "proofs/najman-2026-400.html",
+   "code": "proofs/najman-2026-400.zip",
    "theorem": "Classification at the indicated level"
   },
   "N26": {
