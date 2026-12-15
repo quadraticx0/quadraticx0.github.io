@@ -113,6 +113,11 @@ SOURCES.update({
         "url": "https://arxiv.org/abs/2206.08891", "doi": "https://doi.org/10.1090/mcom/3894",
         "theorem": "Theorem 1.5 and Tables 7.1, 7.2 (arXiv v3)",
     },
+    "Gal99": {
+        "short": "Galbraith (1999)", "tag": "Galbraith 1999",
+        "cite": "S. D. Galbraith, Rational points on X_0^+(p), Experiment. Math. 8 (1999), 311-318.",
+        "url": "https://doi.org/10.1080/10586458.1999.10504621",
+    },
     "Gal02": {
         "short": "Galbraith (2002)", "tag": "Galbraith 2002",
         "cite": "S. D. Galbraith, Rational points on X_0^+(N) and quadratic Q-curves, J. Théor. Nombres Bordeaux 14 (2002), 205-219.",
@@ -257,3 +262,5 @@ for _N in GENUS01:
     LEVELS[_N] = {"source": "genus01", "isolation": "genus", "families": [], "families_text": ""}
 
 LEVEL_NOTES.update({n: r["reason"] for n, r in LEVELS.items() if r["source"] in ("N26", "N26b", "N26c")})
+LEVEL_NOTES[311] += (" The j-invariant of the non-CM point is the one printed by Galbraith [Gal99, Table 1]; "
+                     "§5.1 of arXiv:2105.04811, which quotes it, prints the coefficient of √39816211853 ten times too large.")

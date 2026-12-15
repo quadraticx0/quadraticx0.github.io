@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:52:51Z",
+ "generated": "2026-12-15T07:10:20Z",
  "sources": {
   "AKMNOV24": {
    "short": "Adžaga, Keller, Michaud-Jacobs, Najman, Ozman, Vukorepa (2024)",
@@ -74,6 +74,12 @@
    "url": "https://arxiv.org/abs/2206.08891",
    "doi": "https://doi.org/10.1090/mcom/3894",
    "theorem": "Theorem 1.5 and Tables 7.1, 7.2 (arXiv v3)"
+  },
+  "Gal99": {
+   "short": "Galbraith (1999)",
+   "tag": "Galbraith 1999",
+   "cite": "S. D. Galbraith, Rational points on X_0^+(p), Experiment. Math. 8 (1999), 311-318.",
+   "url": "https://doi.org/10.1080/10586458.1999.10504621"
   },
   "Gal02": {
    "short": "Galbraith (2002)",

@@ -21,6 +21,10 @@
   {
    "key": "AKMNOV24",
    "where": "X_0(103), $P_7$"
+  },
+  {
+   "key": "Gal99",
+   "where": "X_0(103), pullback of the exceptional point of X_0^+(103), Table 1, p. 316"
   }
  ],
  "verification": {

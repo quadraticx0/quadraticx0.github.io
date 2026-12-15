@@ -21,6 +21,10 @@
   {
    "key": "Box21",
    "where": "X_0(73), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+  },
+  {
+   "key": "Gal99",
+   "where": "X_0(73), pullback of the exceptional point of X_0^+(73), Table 1, p. 316"
   }
  ],
  "verification": {

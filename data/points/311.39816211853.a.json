@@ -21,6 +21,10 @@
   {
    "key": "N26c",
    "where": "X_0(311), $P_4$, Galbraith point, with corrected j-invariant"
+  },
+  {
+   "key": "Gal99",
+   "where": "X_0(311), pullback of the exceptional point of X_0^+(311), Table 1, p. 316"
   }
  ],
  "verification": {

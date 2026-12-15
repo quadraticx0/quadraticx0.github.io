@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:52:51Z",
+ "generated": "2026-12-15T07:10:20Z",
  "levels": [
   {
    "N": 1,
@@ -5957,7 +5957,7 @@
    "isolation": "finite",
    "families": [],
    "families_text": "",
-   "note": "Prime-level sieve and known rational points on the Fricke quotient.",
+   "note": "Prime-level sieve and known rational points on the Fricke quotient. The j-invariant of the non-CM point is the one printed by Galbraith [Gal99, Table 1]; §5.1 of arXiv:2105.04811, which quotes it, prints the coefficient of √39816211853 ten times too large.",
    "n_points": 4,
    "n_noncm": 1,
    "fields": [

@@ -21,6 +21,10 @@
   {
    "key": "N26",
    "where": "X_0(137), $P_8$, Adžaga et al., arXiv 2105.04811, section 5.1"
+  },
+  {
+   "key": "Gal99",
+   "where": "X_0(137), pullback of the exceptional point of X_0^+(137), Table 1, p. 316"
   }
  ],
  "verification": {

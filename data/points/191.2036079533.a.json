@@ -21,6 +21,10 @@
   {
    "key": "N26",
    "where": "X_0(191), $P_5$, Adžaga, Chidambaram, Keller and Padurariu, Table 6"
+  },
+  {
+   "key": "Gal99",
+   "where": "X_0(191), pullback of the exceptional point of X_0^+(191), Table 1, p. 316"
   }
  ],
  "verification": {

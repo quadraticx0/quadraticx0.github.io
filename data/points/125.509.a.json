@@ -21,6 +21,10 @@
   {
    "key": "BNP24",
    "where": "X_0(125), $P_2$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1; j_509 printed in Sec. 1 after Thm 1.5"
+  },
+  {
+   "key": "Gal02",
+   "where": "X_0(125), pullback of the exceptional point of X_0^+(125), Section 10, p. 218"
   }
  ],
  "verification": {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:52:51Z",
+ "generated": "2026-12-15T07:10:20Z",
  "points": [
   {
    "label": "22.-2.a",
@@ -6021,6 +6021,10 @@
     {
      "key": "Box21",
      "where": "X_0(73), $P_7$, arXiv v3: Thm 1.1 and the table of Sec. 4.7 (tables unnumbered; published version not seen)"
+    },
+    {
+     "key": "Gal99",
+     "where": "X_0(73), pullback of the exceptional point of X_0^+(73), Table 1, p. 316"
     }
    ],
    "verification": {
@@ -9104,6 +9108,10 @@
     {
      "key": "AKMNOV24",
      "where": "X_0(103), $P_7$"
+    },
+    {
+     "key": "Gal99",
+     "where": "X_0(103), pullback of the exceptional point of X_0^+(103), Table 1, p. 316"
     }
    ],
    "verification": {
@@ -11708,6 +11716,10 @@
     {
      "key": "BNP24",
      "where": "X_0(125), $P_2$, arXiv:2206.08891v3 (final version; Math. Comp. 93 (2024) 841-862), Thm 1.5 and Table 7.1; j_509 printed in Sec. 1 after Thm 1.5"
+    },
+    {
+     "key": "Gal02",
+     "where": "X_0(125), pullback of the exceptional point of X_0^+(125), Section 10, p. 218"
     }
    ],
    "verification": {
@@ -13227,6 +13239,10 @@
     {
      "key": "N26",
      "where": "X_0(137), $P_8$, Adžaga et al., arXiv 2105.04811, section 5.1"
+    },
+    {
+     "key": "Gal99",
+     "where": "X_0(137), pullback of the exceptional point of X_0^+(137), Table 1, p. 316"
     }
    ],
    "verification": {
@@ -19520,6 +19536,10 @@
     {
      "key": "N26",
      "where": "X_0(191), $P_5$, Adžaga, Chidambaram, Keller and Padurariu, Table 6"
+    },
+    {
+     "key": "Gal99",
+     "where": "X_0(191), pullback of the exceptional point of X_0^+(191), Table 1, p. 316"
     }
    ],
    "verification": {
@@ -33625,6 +33645,10 @@
     {
      "key": "N26c",
      "where": "X_0(311), $P_4$, Galbraith point, with corrected j-invariant"
+    },
+    {
+     "key": "Gal99",
+     "where": "X_0(311), pullback of the exceptional point of X_0^+(311), Table 1, p. 316"
     }
    ],
    "verification": {
