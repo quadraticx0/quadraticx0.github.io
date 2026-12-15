@@ -101,14 +101,14 @@ At 389 we have already reduced to the Fricke quotient. For the other 15 primes p
 
 Outside the invariant set only indices $\pm2$ survive, with the additional possibility $\pm1$ at $307,313,331,337,349,367,373,379,397$. The first two indices occur only at the two doubled rational cusps, where rank two gives uniqueness. For $k=\pm1$ apply the degree-three pencil argument above at 3. The bound of 30 points over $\mathbb F_9$ contradicts the respective counts $68,68,70,66,66,74,66,78,76$. Index zero gives $D=wD$ by nonhyperellipticity. Thus a non-CM quadratic point gives an exceptional rational point of $X_0^+(N)$. Conversely any such rational point gives a quadratic pair, since there is no non-CM rational point at these levels.
 
-At 311 and 359 the rational points are determined by [Adžaga, Arul, Beneish, Chen, Chidambaram, Keller and Wen](https://arxiv.org/pdf/2105.04811). There is one exceptional point at 311, found by Galbraith, and none at 359.
+At 311 and 359 the rational points are determined by [Adžaga, Arul, Beneish, Chen, Chidambaram, Keller and Wen](https://arxiv.org/pdf/2105.04811). There is one exceptional point at 311, found by [Galbraith](https://doi.org/10.1080/10586458.1999.10504621), and none at 359.
 
 ### The exceptional pair at 311 {#galbraith}
 
 Put $D=39816211853$ and $j=a+b\sqrt D$, with
 $$a=31244183594433270730990985793058589729152601677824000000,$$
 $$b=156581053899805171539733968949219503507755126784000.$$
-The coefficient of $\sqrt D$ in [§5.1 of the arXiv version](https://arxiv.org/pdf/2105.04811#page=12) is $10b$. The distinction can be checked directly. The classical modular polynomial does not vanish at that printed pair. At the pair above we obtain
+This is the $j$-invariant in [Galbraith, Table 1, p. 316](https://doi.org/10.1080/10586458.1999.10504621). The coefficient of $\sqrt D$ quoted in [§5.1 of the arXiv version of Adžaga et al.](https://arxiv.org/pdf/2105.04811#page=12) is $10b$. The distinction can be checked directly. The classical modular polynomial does not vanish at that printed pair. At the pair above we obtain
 $$\Phi_{311}(j,j^\sigma)=0,\qquad
 \partial_Y\Phi_{311}(j,j^\sigma)\ne0.$$
 See **check311.gp** for both evaluations over the exact quadratic field, and **check311.m** for the squarefree and non-CM checks. The simple root gives a unique cyclic subgroup with target invariant $j^\sigma$. Galois over $\mathbb Q(j)$ fixes this subgroup. Its dual gives the conjugate by uniqueness, so the pair maps to the exceptional rational point. The completeness theorem on the quotient is used only for the upper bound.
@@ -317,7 +317,7 @@ Apply [going down](#finite) to [level 155](../level.html?N=155). The lower list 
 
 ### Level 311 {#N311}
 
-The [prime sieve](#prime) reduces the question to the Fricke quotient. [Adžaga et al.](https://arxiv.org/pdf/2105.04811) determine its rational points. The [corrected invariant](#galbraith) gives the unique [non-CM pair](../point.html?label=311.39816211853.a).
+The [prime sieve](#prime) reduces the question to the Fricke quotient. [Adžaga et al.](https://arxiv.org/pdf/2105.04811) determine its rational points. [Galbraith's invariant](#galbraith) gives the unique [non-CM pair](../point.html?label=311.39816211853.a).
 
 [4 noncuspidal quadratic points](../level.html?N=311). CM discriminants with multiplicities in parentheses are $-11$ (1), $-19$ (1), $-43$ (1).
 

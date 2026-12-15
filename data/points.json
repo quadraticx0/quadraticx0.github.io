@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:10:20Z",
+ "generated": "2026-12-15T11:08:59Z",
  "points": [
   {
    "label": "22.-2.a",
@@ -13238,7 +13238,7 @@
    "sources": [
     {
      "key": "N26",
-     "where": "X_0(137), $P_8$, Adžaga et al., arXiv 2105.04811, section 5.1"
+     "where": "X_0(137), $P_8$, Galbraith 1999, Table 1, also in Adžaga et al., arXiv 2105.04811, section 5.1"
     },
     {
      "key": "Gal99",
@@ -19535,7 +19535,7 @@
    "sources": [
     {
      "key": "N26",
-     "where": "X_0(191), $P_5$, Adžaga, Chidambaram, Keller and Padurariu, Table 6"
+     "where": "X_0(191), $P_5$, Galbraith 1999, Table 1, also in Adžaga, Chidambaram, Keller and Padurariu, Table 6"
     },
     {
      "key": "Gal99",
@@ -33644,7 +33644,7 @@
    "sources": [
     {
      "key": "N26c",
-     "where": "X_0(311), $P_4$, Galbraith point, with corrected j-invariant"
+     "where": "X_0(311), $P_4$, Galbraith 1999, Table 1, misprinted in arXiv 2105.04811, section 5.1"
     },
     {
      "key": "Gal99",

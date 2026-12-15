@@ -94,7 +94,7 @@ N26	137	11	P_4	-11	-32768	0	-11	1	CM subgroup 137=(1,26)	CM subgroup number 4 in
 N26	137	11	P_5	-1	287496	0	-16	1	CM subgroup 137=(1,50)	CM subgroup number 5 in cm_subgroups.tsv
 N26	137	11	P_6	-19	-884736	0	-19	1	CM subgroup 137=(1,25)	CM subgroup number 6 in cm_subgroups.tsv
 N26	137	11	P_7	-7	16581375	0	-28	1	CM subgroup 137=(1,54)	CM subgroup number 7 in cm_subgroups.tsv
-N26	137	11	P_8	-31159	-423554849102365349285527612080396097711989843/348449143727040986586495598010130648530944	9281040308790916967443095886224534005155665/348449143727040986586495598010130648530944	no	1	Adžaga et al., arXiv 2105.04811, section 5.1	One conjugate pair, exchanged by the Fricke involution.
+N26	137	11	P_8	-31159	-423554849102365349285527612080396097711989843/348449143727040986586495598010130648530944	9281040308790916967443095886224534005155665/348449143727040986586495598010130648530944	no	1	Galbraith 1999, Table 1, also in Adžaga et al., arXiv 2105.04811, section 5.1	One conjugate pair, exchanged by the Fricke involution.
 N26	139	11	P_1	-3	0	0	-3	1	CM subgroup 139=(1,42)	CM subgroup number 1 in cm_subgroups.tsv
 N26	139	11	P_2	-2	8000	0	-8	1	CM subgroup 139=(1,25)	CM subgroup number 2 in cm_subgroups.tsv
 N26	139	11	P_3	-3	54000	0	-12	1	CM subgroup 139=(1,18)	CM subgroup number 3 in cm_subgroups.tsv
@@ -291,7 +291,7 @@ N26	191	16	P_1	-7	-3375	0	-7	1	CM subgroup 191=(1,105)	CM subgroup number 1 in c
 N26	191	16	P_2	-11	-32768	0	-11	1	CM subgroup 191=(1,145)	CM subgroup number 2 in cm_subgroups.tsv
 N26	191	16	P_3	-19	-884736	0	-19	1	CM subgroup 191=(1,69)	CM subgroup number 3 in cm_subgroups.tsv
 N26	191	16	P_4	-7	16581375	0	-28	1	CM subgroup 191=(1,49)	CM subgroup number 4 in cm_subgroups.tsv
-N26	191	16	P_5	2036079533	2891249511562231668955764266428063102082570956800000	64074939271375546714155254091066566840131584000	no	1	Adžaga, Chidambaram, Keller and Padurariu, Table 6	One conjugate pair, exchanged by the Fricke involution.
+N26	191	16	P_5	2036079533	2891249511562231668955764266428063102082570956800000	64074939271375546714155254091066566840131584000	no	1	Galbraith 1999, Table 1, also in Adžaga, Chidambaram, Keller and Padurariu, Table 6	One conjugate pair, exchanged by the Fricke involution.
 N26	193	15	P_1	-3	0	0	-3	1	CM subgroup 193=(1,84)	CM subgroup number 1 in cm_subgroups.tsv
 N26	193	15	P_2	-1	1728	0	-4	1	CM subgroup 193=(1,81)	CM subgroup number 2 in cm_subgroups.tsv
 N26	193	15	P_3	-7	-3375	0	-7	1	CM subgroup 193=(1,133)	CM subgroup number 3 in cm_subgroups.tsv

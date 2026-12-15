@@ -8,7 +8,7 @@
 
 **Theorem.** For $1\leq N\leq 200$ there are, up to Galois conjugation, 665 isolated noncuspidal quadratic points on the curves $X_0(N)$, of which 570 are CM and 95 are non-CM. The [table of points](../points.html) gives all of them. There are also 88 isolated quadratic cusps.
 
-The earlier list contained 336 points on 111 levels. Of the remaining 89 levels, $N=163$ is due to [Michaud-Jacobs and Najman](https://arxiv.org/abs/2310.10432). We treat the other 88 levels here. Of the 329 points added to the list, only two are non-CM. Both come from known exceptional rational points on Fricke quotients, one at 137 and one at 191. We show in particular that $X_0^+(193)$ has precisely eleven rational points.
+The earlier list contained 336 points on 111 levels. Of the remaining 89 levels, $N=163$ is due to [Michaud-Jacobs and Najman](https://arxiv.org/abs/2310.10432). We treat the other 88 levels here. Of the 329 points added to the list, only two are non-CM. Both come from exceptional rational points on Fricke quotients found by [Galbraith](https://doi.org/10.1080/10586458.1999.10504621), one at 137 and one at 191. We show in particular that $X_0^+(193)$ has precisely eleven rational points.
 
 A point means a closed point of degree two over $\mathbb Q$. We follow the [database](https://quadraticx0.github.io/) in counting noncuspidal points up to conjugation. Two different cyclic subgroups can give distinct points with the same $j$. For each row of **isolated.tsv**, the residue field and the two values of the source invariant are
 $$K=\mathbb Q(\sqrt d),\qquad j=a\pm b\sqrt d.$$
@@ -20,8 +20,8 @@ For the two additional non-CM points the fields and references are given below.
 
 | $N$ | $d$ | CM pairs at this level | Source of the exceptional $j$ |
 |---:|---:|---:|:---|
-| 137 | $-31159$ | 7 | [Adžaga et al., §5.1](https://arxiv.org/pdf/2105.04811) |
-| 191 | $2036079533$ | 4 | [Adžaga–Chidambaram–Keller–Padurariu, Table 6](https://people.math.wisc.edu/~chidambaram3/papers/QCHyperellipticQuotients.pdf) |
+| 137 | $-31159$ | 7 | [Galbraith, Table 1](https://doi.org/10.1080/10586458.1999.10504621), also in [Adžaga et al., §5.1](https://arxiv.org/pdf/2105.04811) |
+| 191 | $2036079533$ | 4 | [Galbraith, Table 1](https://doi.org/10.1080/10586458.1999.10504621), also in [Adžaga–Chidambaram–Keller–Padurariu, Table 6](https://people.math.wisc.edu/~chidambaram3/papers/QCHyperellipticQuotients.pdf) |
 
 The two PARI/GP files evaluate $\Phi_N(j,j^\sigma)$ exactly and give zero. **cm_j.m** verifies that both $j$'s are non-CM. The cyclic kernel is unique since the geometric Hom group has rank one. Thus it descends over $K$, and conjugation takes the isogeny to its dual. These two pairs arise from known rational points of the Fricke quotients. We exclude further pairs off these quotients in §5.
 
